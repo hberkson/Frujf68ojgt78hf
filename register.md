@@ -108,4 +108,4 @@ F-94 — DEFECT — OPEN. Pointer 7 — light fixed in writing before the build,
 F-95 — DEFECT — OPEN. Pointer 7 — one standing set, reused and recorded, never re-invented.
 F-96 — DEFECT — OPEN. Pointer 0 — warn before compaction, land everything, move chat, archive the old.
 
-COVERAGE. Six numbers are dead in production and four are reconstructions. Everything below F-09 is second-hand. The register was recoverable only because a production chat still held a session summary; it had no store file. F-09 to F-12 are re-confirmed or re-worded by the chief before any verbatim quote.
+COVERAGE. Thirty-nine numbers are dead in production — F-07 F-08 F-13 F-15 F-16 F-17 and F-28 to F-60 — and four are reconstructions. F-01 to F-08 are second-hand. The register held no store file until 1.2 and was recoverable only from a production chat session summary; it is a store file now, and it is quoted rather than a chat. F-09 to F-12 are re-confirmed or re-worded by the chief before any verbatim quote. Corrected at F-97..
