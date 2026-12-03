@@ -394,7 +394,7 @@ BALANCE CHECK: a failed job refunds. If the balance does not move, the job did n
 
 11. VERSION LOG
 
-1.4 — 1.0 fixed rules added before Rule Zero; 1B reference discipline added; camera-as-law, orientation and hand rule added as craft conventions (1C); Appendix A (vulva) and Appendix B (fluid) added after the zone library; 5b widened to standing or kneeling, knees not seat, with the 5a-plus-grab substitute; sourcing reality added to 1A; the tone rule written at A3 and cited from 1B rather than restated; 1B confirmed per-shot. F-18 and F-22 close. 1.4-c adds the whitespace leg at 1.0 and 0A; 1.4-d adds Appendix C and its pointer at 1.0. No other craft change.
+1.4 — 1.0 fixed rules added before Rule Zero; 1B reference discipline added; camera-as-law, orientation and hand rule added as craft conventions (1C); Appendix A (vulva) and Appendix B (fluid) added after the zone library; 5b widened to standing or kneeling, knees not seat, with the 5a-plus-grab substitute; sourcing reality added to 1A; the tone rule written at A3 and cited from 1B rather than restated; 1B confirmed per-shot. F-18, F-22, F-99 and F-100 close. 1.4-c adds the whitespace leg at 1.0 and 0A; 1.4-d adds Appendix C and its pointer at 1.0. No other craft change.
 
   1.3 — #5 vulva slot added to 1A at two scales, 5b standing primary and 5a close-up supplement, with the framing, weight-period, grooming and incomplete-set rules; folds in the uncommitted 1.2; F-04, F-05, F-06 close. No other craft change.
   1.2 — #5 vulva slot added to 1A. Never committed; carried whole into 1.3. [RECONSTRUCTED — baseline was never written to the store; wording set at 1.3, not verbatim.]
