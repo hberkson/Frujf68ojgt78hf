@@ -98,6 +98,10 @@ No chapter generates until the full set exists and passes. Five images per perfo
 
 5b IS THE PRIMARY — standing or kneeling, either, front-on, feet or knees apart, vulva centred and unoccluded, mons, hood, labia and grooming readable in one frame, same weight period as #1, nothing crossing it: no hand, no thigh, no strap. Knees, not seat — a seated frame reads passive. Labia closed unless the source is naturally open. 5a is a close-up supplement and never replaces 5b; a set with only 5a has no position reference. Grooming is stated in the intake and matched here, not left to the engine. #5 carries anatomy only, never the face, the build or the chest. A set with no #5 is incomplete; 5a plus a stated grooming line is the logged fallback. Where no clean 5b exists, 5a plus an explicit grab substitutes.
 
+#6 Cock — his asset, fixed. Shape, length against girth, curve, dorsal line, head. Three scales: 6a side profile, primary; 6b dorsal, supplement; 6c head close-up, supplement. One cock across all three — same head, same curve, same veins — and never a second source carrying it.
+
+6a IS THE PRIMARY — hard, side-on, the whole shaft in frame from base to tip with an inch of air past the tip, shaft free of the body, dorsal line to camera. 6b is dorsal, from above the head, slit and coronal ridge readable. 6c is the head close-up. Hard in all three: a soft or semi frame cannot carry length or head and is reshot, not kept. Ground and light are the set's — black ground, hard flash, no hand, nothing crossing the shaft. A different cock between scales fails the slot; the three are one asset, not three candidates.
+
 SOURCING REALITY (real performers only): much material is aesthetic rather than explicit and slots will simply be absent. Mark the slot NOT IN MATERIAL, and substitute per mandatory slot rather than leaving it blank.
 
 SHOOTING RULES: front-on, eyes to camera, neutral expression, one consistent lighting setup across all five, plain background, watermarks cropped, nothing era-wrong in frame.
