@@ -22,7 +22,7 @@ GO: [what will be spent]
 
 Two messages in a row returned and the gate has lapsed: re-read the whole of this file from the top before anything else.
 
-Findings are quoted from register.md and from nowhere else. A chapter not on the rebuild list is untracked and treated as unbuilt.
+Findings are quoted from register.md and from nowhere else. A chapter not on the rebuild list at rebuild.md is untracked and treated as unbuilt.
 
 A paste is a claim; the commit is the fact. Nothing is verified on a paste — fetch the committed file and read it back before anything follows.
 
