@@ -1,5 +1,5 @@
-VERSION: 1.3
-HASH: m01-1.3-a
+VERSION: 1.4
+HASH: m01-1.4-a
 
 # M-01 — VALERIE
 
@@ -19,7 +19,7 @@ Accepted against the spec as it stood, not against a corrected spec. Where the f
 
 Slot / frame / status / note
 
-#1 — accepted frame — FROZEN — face and hair, primary identity, chest in frame at the base
+#1 — accepted frame — FROZEN — ACCEPTED-WITH-FAULT (F-115) — face and hair, primary identity; barbells in frame, hair unsettled, retouch pending
 
 #2 — waist-up three-quarter — DRAFT — build, skin tone, shoulder width
 
@@ -49,11 +49,11 @@ Pale skin, cool-toned, even. Matte finish — texture and fine hair visible, no 
 
 Heavy freckling across the nose, cheeks, forehead, chest and shoulders. A defining mark, not a variant: density does not swing between frames.
 
-Strawberry blonde, long, thick, with a slight wave. The copper runs strong and reads copper-gold; never brassy, never platinum, never ginger.
+Strawberry blonde, long, thick, with a slight wave. Copper-gold at the root, paling to gold through the length. Never flat ginger, never platinum.
 
 Face: strong bone structure closer to Kayden than Heather — defined jaw, high cheekbones — but softened, not severe. Deep blue eyes. Full pink lips, naturally pink; in the frozen frame they read coral-pink, never red or terracotta. Neck slightly long. Stands slightly toes-in.
 
-Navel bar or small earrings only. No nipple bars, no clusters, nothing facial. No tattoos.
+Navel bar or small earrings only. No nipple bars, no clusters, nothing facial. Two small tattoos, one on each inner forearm — the left a soft dark smudge, the right smaller and lower. Below the elbow only, and the only marks on her.
 
 VOICE — low for the frame, light smoker's grain, close and unhurried. Consonants soft, vowels long, short sentences left to land. Moans start low and stay low. The scream is held 3s or longer, open throat, ragged at the top, breaking to breath rather than tapering.
 
@@ -75,7 +75,7 @@ No jewellery except possibly a plain chain. No watch.
 
 ## NEVER
 
-Tan, platinum blonde, ginger, severe or gaunt face, small pale areolae, thick waist, glossed or plastic skin, clustered or facial piercing, nipple bars, bush.
+Extra tattoos beyond the two forearm marks, tan, platinum blonde, ginger, severe or gaunt face, small pale areolae, thick waist, glossed or plastic skin, clustered or facial piercing, nipple bars, bush.
 
 ## READS AS
 
@@ -97,6 +97,6 @@ CLOSER — FIXED. The close is the name's single use: "Now it's your turn, Howar
 
 ## PASS CRITERIA
 
-Full size, against the spec, on all of: bone structure, eye colour, lip shape and colour, hair colour and length, freckle density, skin finish, bust shape, waist taper, labia length and character, grooming, and the piercing rule.
+Full size, against the spec, on all of: bone structure, eye colour, lip shape and colour, hair colour and length, freckle density, skin finish, bust shape, waist taper, labia length and character, grooming, the piercing rule, and the two forearm marks only, no additions.
 
 Any single miss is a fail. A candidate that is beautiful and off-spec is a fail.
