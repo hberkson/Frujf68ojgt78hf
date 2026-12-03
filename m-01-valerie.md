@@ -69,11 +69,15 @@ Underneath: teddy, French-cut knickers.
 
 No jewellery except possibly a plain chain. No watch.
 
+
+
 ## NEVER
 
 Tattoos, tan, platinum blonde, ginger, severe or gaunt face, small pale areolae, thick waist, glossed or plastic skin, clustered or facial piercing, nipple bars, bush.
 
 ## READS AS
+
+CLOSER — FIXED. The close is the name's single use: "Now it's your turn, Howard." Low, unhurried, on the last half-second, eyes to camera. No other line in the scene uses his name.
 
 Mid-2000s Penthouse — glossy, studio-lit, warm, softly explicit. Not contemporary natural, not retro. Warmth is in the light and the grade, never in a tan.
 
