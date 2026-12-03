@@ -1,8 +1,5 @@
-VERSION: 1.5
-HASH: fruj-1.5-a
-CRAFT — 1.4 — PART A of D (§0–§2)
-DELIBERATE SPLIT for paste size, not a truncation. Parts B, C and D follow as separate pastes. Nothing starts until all four parts are present and whole. If a part is missing or cut, ask for it.
-PAIRED WITH: PROCESS 1.4. The pair is Craft + Process at matching version. Neither half runs without the other present.
+LIKENESS — CONDITIONAL, NOT DEFAULT (real performers only).
+Run the face-alteration pass only if the unaltered set fails the pass/fail gate or the identity drifts in use. An unaltered set that holds is the better set; alteration costs fidelity and closes engines (see below). Never alter pre-emptively.
 
 0. HOW TO USE
 
