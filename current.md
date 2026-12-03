@@ -333,6 +333,20 @@ B9 Translucency — PROVISIONAL: off-white, faintly warm; translucency exists on
 
 CANNOT-ANSWER, marked not papered over: a millilitre figure per pulse (unmeasurable in practice); whether a reference's own translucency transfers reliably (untested).
 
+APPENDIX C — VIEWING
+
+C1 Full size means the image at native resolution, alone, filling the view. Not a thumbnail, not a contact sheet, not a strip, not a grid. One image, one look, at the size it was made.
+
+C2 Do it before describing, ranking or naming for deletion. A verdict formed on a thumbnail is a verdict on a different image.
+
+C3 A thumbnail does not lose resolution evenly — it loses what verdicts are made of: lip, seam and edge quality; finger count and finger ends; organ orientation; areola edge and nipple length; labia length against hang; whether a strand connects or merely hangs near; watermarks, specks, compression blocks; sharpness at jaw and eye.
+
+C4 THE TELL. A verdict that uses only composition words — good, strong, clean, works — and never names a detail is a thumbnail verdict. Naming the detail is the proof.
+
+C5 RE-VIEW, DON'T RECALL. Images do not persist between turns. If a verdict rests on an earlier turn's image, pull it again at full size. Memory keeps the impression and drops the detail.
+
+C6 ONE AT A TIME. View, verdict, next. Ranking a set seen only small orders impressions, not images.
+
   CRAFT — 1.4 — PART D of D (§8–§11, final)
 Last part. Completes Craft 1.4. PROCESS 1.4 follows in this same paste. Parts A, B and C are held.
 
@@ -349,7 +363,7 @@ Facing her is the default. Back and ass shots are second loads only.
 CUM REALISM, NON-NEGOTIABLE:
   Thick, tacky, glossy, like warm gel. Faintly off-white, never bright white or milky.
   Blobs land raised on the skin. Strands taper DOWNWARD from the blobs.
-  Her mouth is EMPTY before the shot, or it reads as coming out of her.
+  Her mouth is EMPTY before the shot, or to prevent it reading as coming out of her.
   A clear pre-cum bead at the start is the viscosity reference.
   Never: cream pie, bukkake, cum worked in and out of the mouth, bubble blowing.
 
