@@ -65,8 +65,7 @@ The register is a store file, register.md. It is quoted, never a chat and never 
 
 One sequence for all performers. Numeric order, never renumbered, never skipped. Dead numbers keep their slot and are never reused. Sort on the STATUS field.
 
-Every entry carries ID, version, section, what is wrong, status. No prose entries.
-
+Every entry carries ID, version, section, what is wrong, status. No prose entries. One entry per pass. An entry is broken at the sentence, one sentence to a line, never left as one long line. Before the commit, read the last three words of the final line back against the block; a mismatch is returned and the entry re-sent.
 RECONSTRUCTED entries may not be quoted verbatim until re-confirmed.
 
 Arithmetic comes from the register, never from a running count in chat: the next free number is the highest number plus one, and the count is the length of the number set. Where arithmetic and the register disagree, request a commit rather than guess.
