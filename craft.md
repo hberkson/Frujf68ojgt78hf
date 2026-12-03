@@ -104,7 +104,7 @@ No chapter generates until the full set exists and passes. Five images per perfo
 
 SOURCING REALITY (real performers only): much material is aesthetic rather than explicit and slots will simply be absent. Mark the slot NOT IN MATERIAL, and substitute per mandatory slot rather than leaving it blank.
 
-SHOOTING RULES: front-on, eyes to camera, neutral expression, one consistent lighting setup across all five, plain background, watermarks cropped, nothing era-wrong in frame.
+SHOOTING RULES: front-on, eyes to camera, neutral expression, one consistent lighting setup across the set, plain background, watermarks cropped, nothing era-wrong in frame.
 
 CREATED PERFORMER — FORK. Where the performer is authored rather than sourced, 1A inverts: the set is built from the spec (2), never hunted. The face freezes at the first accepted candidate and is never re-generated; every later frame derives from the frozen face. Every slot is always available, so SOURCING REALITY and NOT IN MATERIAL do not apply. The gate retests against the spec, not against jaw and eye sharpness. LIKENESS, RETROACTIVITY and IF ALTERATION RUNS do not apply — there is no original to alter.
 
