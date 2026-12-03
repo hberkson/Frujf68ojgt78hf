@@ -90,7 +90,7 @@ HAIR DEFAULT: hair up unless the chapter is about the hair. Loose hair over the 
 
 Tight crops (7.1) keep #1 and #3 in frame; #2 and #4 are for wide and entry. Do not build a face-and-chest crop off the full-body reference.
 
-2. PERFORMER INTAKE
+2. PERFORMER INTAKE — the spec for a created performer
 
 Complete before generating. Do not start a chapter with a blank field.
 
