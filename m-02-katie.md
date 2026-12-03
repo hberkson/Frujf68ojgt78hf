@@ -40,7 +40,7 @@ Face: oval-heart, wide cheekbones, soft tapered jaw, small chin with a blunt fla
 
 ## ANATOMY
 
-Mons flat and unremarkable. Shaved with a few days' regrowth: even fine stipple over the mons and inner thighs, no patchiness, no stubble shadow.
+Long inner labia, thin and smooth-edged, hanging past the outer lips and down between the thighs, the lower edge gathering into small soft folds rather than tapering clean. Held close, no bulk. Outer lips closed in a neat seam; inner tissue showing only in the bottom fifth of the seam, one small pale nub, oblique. Mons flat and unremarkable. Shaved with a few days' regrowth: even fine stipple over the mons and inner thighs, no patchiness, no stubble shadow.
 
 C cup on a long shallow base, wide-set on a broad sternum. Upper pole a straight slope with no fullness; apex low; all weight in the lower pole. Soft tissue, no implant shelf. Nipples long, narrow, tapered, angled down and out. Areolae small, pale pink, soft-edged, almost no ring.
 
