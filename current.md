@@ -414,6 +414,14 @@ C5 RE-VIEW, DON'T RECALL. Images do not persist between turns. If a verdict rest
 
 C6 ONE AT A TIME. View, verdict, next. Ranking a set seen only small orders impressions, not images.
 
+C7 THE VERDICT LINE. Before any run from a reference, and before any comment on an output, write the verdict as rows — feature named, then PASS or FAIL — and close with an overall row: identity, surface, marks, framing, anatomy, overall. The line is the artifact. A run issued without it is void even if the output is good, and so is a comment written without it.
+
+C8 THE CHAT RENDER IS NOT FULL SIZE. What appears in the conversation is a scaled render, and it is where the detail goes. Open the file at native size before any row is written.
+
+C9 FAIL STOPS THE LINE. Identity first, and an identity fail ends the read. Surface and anatomy on a different woman are wasted rows.
+
+C10 THE CONSEQUENCE. A missing verdict line is corrected before the next run, not after it. Two missing lines in a row means the gate has lapsed and the whole set is re-read from the top.
+
   CRAFT — 1.5 — PART D (§8–§11)
 Last part. Completes Craft 1.5. PROCESS 1.5 follows in this same file.
 
