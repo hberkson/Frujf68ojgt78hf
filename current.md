@@ -291,6 +291,7 @@ ENTRY: NOT VISIBLE FROM THE FRONT. Two-shot zone: wide for body, tight for face.
   CUT ORDER: wide first, tight on the push. The hang is covered before it can be examined.
 
 7.2 WALL BRACE, FROM BEHIND
+
 Entry visible. Camera offset into the wall corner, tilted up, four feet of clearance behind her. Same inversion risk as 7.1 — prefer furniture.
   Fails: inversion (same as 7.1), head turned fully to camera, hands leaving the wall, feet drifting off the floor line.
   Holds: four feet of clearance, her feet planted, his face cropped.
@@ -428,44 +429,6 @@ PAIRED WITH: CRAFT 1.4. Matching version. Neither half runs without the other pr
 
 Read CRAFT 1A. The reference set is mandatory and the gate is strict; a soft #1 is reshot, not used. All five slots exist, #5 included.
 
-7.7 AFTERMATH — SET AFTER THE ORGASM
-
-Sequence: 7.4 riding, 7.8 arch, then here. Number order is not time order.
-
-Camera: up and wider than the action zone, her whole weight down in frame. Static, locked.
-
-Her: down. Full weight on the surface, no bracing, no hands doing work.
-
-Segments, in order: oversensitivity, exhaustion, gratitude, closer.
-
-Oversensitivity and exhaustion are SILENT-VOCAL (6.1). Gratitude may carry a line. The closer is the last spoken segment and takes its air (6.5).
-
-No action. The phase reads as aftermath only if nothing is performed in it.
-
-Fails: the action zone frame reused, her hands taking weight again, an action imported to give the segment something to do, the head cropped as it drops.
-
-Holds: whole weight down, camera up and wide, stillness.
-
-START FRAME: the transition out of the action zone is a legitimate segment break and carries its own start frame. Build it, do not cut into it.
-
-7.8 ORGASM ARCH — OWN BEAT SEQUENCE
-
-Sequence: 7.4 riding, then here, then 7.7 aftermath.
-
-Built as three beats: arch, peak, hold. Not a state, a sound and an action in one beat, which 6.2 forbids.
-
-Motion is spine-only. State the spine's path — the lower back closes and the ribcage opens, in that order, once. The hips stay seated; the arch is the spine's, not a hip lift.
-
-The breasts are carried by the arch and never by the hands. Hands stay where the zone put them.
-
-ONE vocal across the sequence, SILENT-VOCAL under 6.1. Never one per beat.
-
-The arch is the highest-value frame in the chapter. Judge it on the spine, the underside of the breasts and the jaw line.
-
-Fails: hip lift read as arch, hands moving to the breasts, the head leaving the frame at the peak, a vocal on every beat, the arch released before the hold.
-
-Holds: spine path once, hips seated, jaw line in frame.
-
 Performer intake complete in CRAFT 2 — every field, no blanks, grooming stated and matching #5.
 
 Engine confirmed against CRAFT 1A — the lane is Wan 3.0 (fallback 2.7). If an override to an excluded engine is planned, it is logged in the rebuild list before the chapter, not after.
@@ -501,41 +464,3 @@ FILE EXTENSION. Store files may carry .md or .mf. Try both. A 404 on one extensi
 1. THE REBUILD LIST
 
 The assistant maintains it. The user does not. It is the running record of every chapter built, what it was built from, and what it is waiting on.
-
-Each chapter gets a line at creation. The line carries: chapter number, zone, engine used, whether the frame came from the set or a last-frame chain, and status — draft, rebuilt, or blocked.
-
-A chapter built on an overridden engine gets the override recorded on its line with the reason and which trigger (CRAFT 1A) was used.
-
-A chapter built on a superseded reference set gets flagged and re-checked, not assumed — see RETROACTIVITY in CRAFT 1A.
-
-The list is the source of truth for what still needs a 1080 pass. A chapter not on the list is not tracked and is treated as unbuilt.
-
-2. THE REBUILD PROTOCOL
-
-Draft at 720p. Rebuild at 1080p only from a rebuilt frame set — the start frame regenerated from the original references, not from the 720p output.
-
-On a 1080 pass, the dropped 720p line is reinstated WITH its 6.1 floor: the line returns and the beat grows to hold it.
-
-Every 1080 pass carries a per-chapter face check against the current set. A pass that fails the face check is rebuilt; one that passes is left alone.
-
-Never rebuild a whole series because one chapter failed. Rebuild the chapter.
-
-3. DEFECT REGISTER
-
-Numbered findings, not prose. Each carries: ID, version, section, what is wrong, status. Open findings ride to the next version or are closed with a fix.
-
-Known failure classes to watch for on every read:
-- A rule that contradicts another rule.
-- A cross-reference that does not resolve.
-- A reinstated 1080 line re-clipped because the floor was dropped with it.
-- A gate applied to the wrong thing (e.g. a reference-sharpness test applied to a rendered chapter).
-- A record marked reconstructed and later quoted as verbatim.
-- A reference slot added to 1A and left out of the intake, the pre-flight or the prompt rules.
-
-4. VERSION LOG
-
-1.4 — no Process change of its own. 0A VERIFY LANDED widens to name the contents API and the blob page as landing evidence; 0A FILE EXTENSION records that a UI rename exists; 0 pre-flight reads Appendices A, B and C with the money shot config. F-18, F-22 and F-100 close. 1.4-c adds the whitespace leg to 0A VERIFY LANDED; 1.4-d reads Appendix C at 0 pre-flight. Pairs with Craft 1.4.
-  1.3 — 0A gains the write-path and verify-landed rules. Closes F-04, F-05, F-06. 0 pre-flight requires all five slots and a stated grooming line. No other change.
-  1.2 — Process half of the #5 addition; no Process change of its own. Never committed, carried into 1.3.
-  1.1 — first Process cut. Carries pre-flight, the pin rule, the rebuild list, the rebuild protocol and the defect register. Pairs with Craft 1.1.
-  
