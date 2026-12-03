@@ -308,6 +308,8 @@ Camera below her looking up. She rides upright, hands planted either side. Breas
   Fails: her sliding forward out of the low frame, hands leaving the mattress, bounce freezing, her head cropped by the low angle.
   Holds: hands planted, upright posture, camera below and steady.
 
+  ARCH FRAME (read with 7.8): where the beat is an orgasm arch, the frame is hips to above the crown with a clear band of ceiling, the band set to the arch's own rise plus a margin. It is wider at the head end than the riding frame and is its own segment with its own start frame — the riding frame is not widened, or the bounce the zone exists for is cut to nothing. State that the arch stays inside it. Without it the arch drives head and chest at the top edge on a locked low camera and she leaves frame at the peak.
+
 7.5 ORAL, STEEP TOP-DOWN
 Cock from the bottom edge, head toward her mouth, mouth empty before the shot.
   Fails: double-cock, cock entering from the wrong edge, her mouth already full at the start, head leaving the top of the frame.
