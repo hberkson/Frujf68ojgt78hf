@@ -110,6 +110,8 @@ PASS/FAIL GATE (real performers): if image #1 is not sharp enough to read the ja
 
 PASS/FAIL GATE (created performers): the gate is on-spec instead, judged at full size against the written spec (2). Any single miss is a fail; a beautiful off-spec frame is a fail.
 
+SET FACE-CONSISTENCY GATE: the five slots carry one face and #1 is the arbiter. Check the set as a set before it is called complete — hold #2, #3 and #5 against #1 at full size and name the point of comparison: jaw, eye spacing, lip shape, hairline. A slot showing a different woman fails and is reshot, however good the frame on its own. Five frames that each pass alone off five women is an incomplete set, not a passing one. #4 is judged on the face where it reads at full size, and on build and hairline where it does not.
+
 LIKENESS — CONDITIONAL, NOT DEFAULT (real performers only).
 Run the face-alteration pass only if the unaltered set fails the pass/fail gate or the identity drifts in use. An unaltered set that holds is the better set; alteration costs fidelity and closes engines (see below). Never alter pre-emptively.
 
