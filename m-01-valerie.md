@@ -73,14 +73,13 @@ No jewellery except possibly a plain chain. No watch.
 
 Tattoos, tan, platinum blonde, ginger, severe or gaunt face, small pale areolae, thick waist, glossed or plastic skin, clustered or facial piercing, nipple bars, bush.
 
+## READS AS
+
 Mid-2000s Penthouse — glossy, studio-lit, warm, softly explicit. Not contemporary natural, not retro. Warmth is in the light and the grade, never in a tan.
 
 CLOSER — FIXED. The close is the name's single use: "Now it's your turn, Howard." Low, unhurried, on the last half-second, eyes to camera. No other line in the scene uses his name.
 
-Mid-2000s Penthouse — glossy, studio-lit, warm, softly explicit. Not contemporary natural, not retro. Warmth is in the light and the grade, never in a tan.
-
 ## GENERATION PLAN
-
 1. Batches 1-3: thirty candidates, judged against this spec at full size. No refining a favourite mid-batch.
 
 2. Accept one. Seed-lock, or frame-and-pair lock where the candidate is a grab. Freeze.
