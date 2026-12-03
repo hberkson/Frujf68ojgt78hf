@@ -1,6 +1,6 @@
 VERSION: 1.8
 HASH: craft-1.8
-CRAFT — 1.7-b — PART A (§0–§2)
+CRAFT — PART A (§0–§2)
 CRAFT ONLY. PROCESS is split out; the pin rule, the write path and verify-landed live in sop-chief.md. Nothing starts until this file is whole.
 PREVIOUS.MD RETIRED. current.md stands as the prev until the first change after this file's first expression; craftprev.md takes over from there. The header inside the file is the identity.
 
@@ -180,7 +180,7 @@ Every 1080 pass carries a per-chapter face check against the current set. A pass
 
 Never rebuild a whole series because one chapter failed. Rebuild the chapter.
 
-CRAFT — 1.7-b — PART B (§3–§5A)
+CRAFT — PART B (§3–§5A)
 Part A (§0–§2) is above and whole. Part C follows.
 
 3. MASTER PROMPT SKELETON
@@ -246,7 +246,7 @@ DAUNTED COSTS ONE ACTION, NOT THREE. Held breath is the default. Half-step back 
 
 WHERE THE EXTRA WORDS GO. The reveal runs to 8 words, but only one line gets them — the look or the reaction, never both. Spend the length on the first look — the line about size or suddenness — and keep the reaction short. If the long line is the one coming back garbled, flip it: shorten the look to 4 and put the breath and the hand in the reaction instead. Never two long lines in a row, and never a long line that is only appraisal with nothing in it about the cock.
 
-CRAFT — 1.7-b — PART C (§6–§7, Appendices A, B and C)
+CRAFT — PART C (§6–§7, Appendices A, B and C)
 Parts A and B are above. Part D (§8–§11) follows.
 
 6. MONOLOGUE BANK
@@ -485,11 +485,9 @@ C9 FAIL STOPS THE LINE. Identity first, and an identity fail ends the read. Surf
 
 C10 THE CONSEQUENCE. A missing verdict line is corrected before the next run, not after it. Two missing lines in a row, or two prose-only comments in a row, and the gate has lapsed — the whole set is re-read from the top.
 
-CRAFT — 1.8 — PART D (§8–§11)
+CRAFT — PART D (§8–§11)
 
-Last part. Completes Craft 1.8. PROCESS is split out to sop-chief.md.
-
-8. MONEY SHOT CONFIGURATIONS
+Last part. Completes the file. PROCESS is split out to sop-chief.md.
 
 Facing her is the default. Back and ass shots are second loads only.
 
