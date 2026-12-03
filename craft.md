@@ -152,7 +152,7 @@ ARCHETYPES: a cool, angular performer needs "not doll-like, strong jaw, thin upp
 1. Write the spec (2) in full. No batch starts until it is complete.
 2. Generate wide — thirty candidates across three batches. Do not refine a favourite mid-batch.
 3. Judge every candidate at full size against the spec (Appendix C). Any single miss is a fail. A beautiful off-spec candidate is a fail but should be alerted for potential use in another project.
-4. Accept one. Seed-lock it. Freeze — from here the face is a reference, not a work in progress.
+4. Reconcile the marks, then accept one. Every mark visible in the candidate — tattoo, piercing, mole, scar — is either retouched out before it is accepted, or written into the spec's Marks line (2) at that moment; a candidate is not accepted until one of the two has happened. Then seed-lock it and freeze — from here the face is a reference, not a work in progress.
 5. Build the canonical set from the frozen face: front, both three-quarters, both profiles, back; expressions neutral, smile, parted lips, eyes up, eyes closed; anatomy states closed standing, seated splay, open, interior, mons, hood.
 6. Lock one background and one key light across the whole set.
 7. Load test: a hard frame with a hand in it, motion, a tight crop. Drift means the set is thin — return to 5, not to a new face.
