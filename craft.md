@@ -405,3 +405,118 @@ The arch is the highest-value frame in the chapter. Judge it on the spine, the u
 Fails: hip lift read as arch, hands moving to the breasts, the head leaving the frame at the peak, a vocal on every beat, the arch released before the hold.
 
 Holds: spine path once, hips seated, jaw line in frame.
+
+APPENDIX A — VULVA
+
+A1 Orientation: The vulva is upright. Hood and clitoris at the top of the frame, fourchette at the bottom, the seam running vertically between the closed lips, mons above the hood. If the seam runs across the frame, or the hood sits below the fourchette, it is rotated and wrong. One axis, one way to fail it.
+
+A2 Spread and degradation: Failure order is fixed and monotonic — seam opens top-down; keyhole at the top of the seam; one lip thins to a pale ribbon; lips drop outward and down like moth wings; interior corrugates edge to edge; an invented second hole below the canal. It never recovers inside a clip — once a stage is reached the clip is failing, not recovering. NO RELEASE: fingers hold to the end; release is designed out because the return never happens.
+
+A3 Tone and reference trade: Tone is the brightest element stated as an absolute plus a relationship: the interior must be the palest lit surface and the labia the darker contrast either side. "Pale rose" alone under-lights. Wording cannot lighten a reference — a bright frame is mandatory and attached, not described. If the interior reads dark, the reference is dark, not the wording. Relationship — every added reference buys one property and costs another, so the trade is logged: what was bought, what was paid. A third bright reference bought tone and cost labia length. Never add a reference without naming both sides.
+
+A4 Edit-vs-grab: edit models redraw anatomy, they do not part it — never use an edit pass for a vulva end frame; grab from a run. Grabs from a good run beat stills.
+
+APPENDIX B — FLUID
+
+B1 Emission: origin is the slit at the tip; each pulse begins at the tip and travels away; tip lifted and held lifted throughout — always upward, never drops. No pre-emission bead, drip or ooze before the first pulse.
+
+B2 Cadence: pulses at a stated interval, one every one to two seconds, each fired by a hand stroke. Air between them is mandatory. The count is fixed and small.
+
+B3 Angle within an upward cone (read with B8): all pulses live inside a narrow cone angled upward from the tip, about thirty degrees wide, centred on her face. Inside it each pulse takes its own line — one flat, one steeper, one across. The cone keeps the flight upward; variation stops them reading as clones.
+
+B4 Range: short. Tip three to six inches from target; the cord covers it fast. Long range loses force and turns to fall.
+
+B5 Cap: no single landed mass wider than the pad of a thumb across; four masses maximum on the face; total coverage under a third. Anything wider than a thumb pad on one hit is the superhuman line — width per hit, not total.
+
+B6 Adhesion and separation: viscosity and surface tension hold the mass — it coheres because it is thick. It separates where mass is least and acceleration greatest: behind the tip, where the stroke flings it, and along the thin tail. It does not break on contact; contact is where it stops, not where it comes apart.
+
+B7 Visible consequence — the thread test: GOOD — cord thickens toward her and thins behind; the thin part stays caught on the skin, sagging, attached at both ends; at the break a visible thread runs from her back toward the tip and is always thinner than the landed mass. BAD — uniform width like a rope; a strand left hanging off the glans; a tail that snaps back or vanishes. The test is the thread: if nothing connects her to the tip for a beat after the break, the tail failed. The break is BEHIND the tip, never at it — origin is not a break point; a brief stub remains at the tip and is gone by the next stroke. Stub and thread are one event seen from both ends.
+
+B8 Camera and the arc (read with B3): the camera sits ACROSS the arc, never along it — the flight is perpendicular to the lens. Lift is physical, not apparent: the tip is lifted because a down tip drips, not because it photographs better. Flat-from-above is NOT a fault — a near-horizontal flight seen from above is correct and reads as force. Only a downward flight is a fault.
+
+B9 Translucency — PROVISIONAL: off-white, faintly warm; translucency exists only at the thin edge of a tail. If a run reads translucent through the body, the wording made it too thin, not too pale — fix weight, not colour. Provisional: named in the wording; the first keeper run decides whether the mark stays or the line is rewritten.
+
+CANNOT-ANSWER, marked not papered over: a millilitre figure per pulse (unmeasurable in practice); whether a reference's own translucency transfers reliably (untested).
+
+APPENDIX C — VIEWING
+
+C0 THE CHAT RENDER IS NOT FULL SIZE — stated first, because it is the reason this appendix exists. The file opens at native size before any row is written. What appears in the conversation is a scaled render, and it is where the detail goes.
+
+C1 Full size means the image at native resolution, alone, filling the view. Not a thumbnail, not a contact sheet, not a strip, not a grid. One image, one look, at the size it was made.
+
+C2 Do it before describing, ranking or naming for deletion. A verdict formed on a thumbnail is a verdict on a different image.
+
+C3 A thumbnail does not lose resolution evenly — it loses what verdicts are made of: lip, seam and edge quality; finger count and finger ends; organ orientation; areola edge and nipple length; labia length against hang; whether a strand connects or merely hangs near; watermarks, specks, compression blocks; sharpness at jaw and eye.
+
+C4 THE TELL. A verdict that uses only composition words — good, strong, clean, works — and never names a detail is a thumbnail verdict. The comment is void and rewritten, not marked down. Naming the detail is the proof.
+
+C5 RE-VIEW, DON'T RECALL. Images do not persist between turns. If a verdict rests on an earlier turn's image, pull it again at full size. Memory keeps the impression and drops the detail.
+
+C6 ONE AT A TIME. View, verdict, next. Ranking a set seen only small orders impressions, not images.
+
+C7 THE VERDICT LINE. Before any run from a reference, and before any comment on an output, write the verdict as rows — feature named, then PASS or FAIL — and close with an overall row: identity, surface, marks, framing, anatomy, overall. The line is the artifact. The comment IS the rows: no prose before them. A row carrying no named detail is a failed row, not a short one. A run issued without the line is void even if the output is good, and so is a comment written without it.
+
+C8 THE CHAT RENDER IS NOT FULL SIZE. What appears in the conversation is a scaled render, and it is where the detail goes. Open the file at native size before any row is written.
+
+C9 FAIL STOPS THE LINE. Identity first, and an identity fail ends the read. Surface and anatomy on a different woman are wasted rows.
+
+C10 THE CONSEQUENCE. A missing verdict line is corrected before the next run, not after it. Two missing lines in a row, or two prose-only comments in a row, and the gate has lapsed — the whole set is re-read from the top.
+
+CRAFT — 1.7 — PART D (§8–§11)
+Last part. Completes Craft 1.7. PROCESS is split out to sop-chief.md.
+
+8. MONEY SHOT CONFIGURATIONS
+
+Facing her is the default. Back and ass shots are second loads only.
+
+1. POV over-face, camera above — primary.
+2. Kneeling at his feet, camera level with her face.
+3. Facial with her looking up into the lens.
+4. Standing, camera low, catching her chest and face.
+5. Second load to her back or ass.
+
+CUM REALISM, NON-NEGOTIABLE:
+Thick, tacky, glossy, like warm gel. Faintly off-white, never bright white or milky.
+Blobs land raised on the skin. Strands taper DOWNWARD from the blobs.
+Her mouth is EMPTY before the shot, so the load does not read as coming out of her mouth.
+A clear pre-cum bead at the start is the viscosity reference.
+Never: cream pie, bukkake, cum worked in and out of the mouth, bubble blowing.
+
+FAILS: milky or bright-white texture, cum arriving early, mouth full before the shot, strands hanging UP, blobs sitting flat, cum worked in and out of the mouth, bubble blowing, second cock in frame. A failed money shot is the most expensive failure in the pipeline — check the pre-cum bead and the empty mouth in the start frame before generating. Appendices A and B govern the vulva and the fluid and are read with this section.
+
+9. FAILURE TRIAGE
+
+Work down the list. Stop at the first fix that holds.
+
+1. Strip beats. Fewer actions per clip.
+2. Garbled or clipped speech. Lengthen the spoken beat to the 6.1 floor before stripping the line; strip the line only if the beat can't grow.
+3. Remove camera movement. Static beats handheld.
+4. Shorten. 30 - 20 - 15 - 10 - 5.
+5. Drop resolution. 1080 - 720.
+6. Rebuild the start frame. Most video failures are frame failures.
+7. Change zone. If a pose fails three times, it is the pose.
+
+BALANCE CHECK: a failed job refunds. If the balance does not move, the job did not fail — it is still queued. A balance under about $1 will bounce video jobs; top up before starting.
+
+10. ASSEMBLY
+
+Editor, not the model, does joins.
+Bridge clips where chapters do not match — accept them as named inserts (18a) rather than reshooting.
+Insert clips inside the chapter they belong to, trimmed, once.
+Title cards: black ground, white text, 3-4 seconds, before the cut.
+Name files sequentially before import.
+Back up to cloud before touching the timeline.
+
+11. VERSION LOG
+
+1.7 — PROCESS split out to sop-chief.md; craft.md is the production file and carries everything production needs. Adds 0A gate block, 0B pre-flight and 2B rebuild protocol, moved in whole. 1.0 rule 7 widened to require the declared last line and the awaited paste. Appendix C opened with C0, C4 and C7 tightened to void a prose-only comment, C10 extended to prose-only comments. Blame named as the position instrument. No craft change.
+
+1.5-b — pair collapsed to a single file; F-11 and F-12 close. Adds 7.7 aftermath, 7.8 orgasm arch, the 7.4 arch frame, 6.5 closer air and 6.1 SILENT-VOCAL. Repairs the created-performer gate at 1A and restores the LIKENESS and RETROACTIVITY bodies. Restores the Process tail truncated at 1.5-a (F-113). F-102 to F-110 close. No other craft change.
+
+1.4 — 1.0 fixed rules added before Rule Zero; 1B reference discipline added; camera-as-law, orientation and hand rule added as craft conventions (1C); Appendix A (vulva) and Appendix B (fluid) added after the zone library; 5b widened to standing or kneeling, knees not seat, with the 5a-plus-grab substitute; sourcing reality added to 1A; the tone rule written at A3 and cited from 1B rather than restated; 1B confirmed per-shot. F-18, F-22, F-99 and F-100 close. 1.4-c adds the whitespace leg at 1.0 and 0A; 1.4-d adds Appendix C and its pointer at 1.0. No other craft change. 1.5 adds the created-performer fork at 1A, the freeze protocol at 2A, and scopes likeness, retroactivity and alteration to real performers; the engine exclusions lift for created performers. No other craft change.
+
+1.3 — #5 vulva slot added to 1A at two scales, 5b standing primary and 5a close-up supplement, with the framing, weight-period, grooming and incomplete-set rules; folds in the uncommitted 1.2; F-04, F-05, F-06 close. No other craft change.
+1.2 — #5 vulva slot added to 1A. Never committed; carried whole into 1.3. \[RECONSTRUCTED — baseline was never written to the store; wording set at 1.3, not verbatim.\]
+1.1 — reverts 1.0 engine inversion: 1A restored to the committed Wan 3.0 lane (fallback 2.7), exclusions named with reasons (Seedance, MiniMax, Grok ref), per-beat override widened to two triggers. §11 tail restored from the 1.0 truncation. No other change.
+1.0 — first cut. Craft half of 6.12, split for paste size. Process content moved to PROCESS (sections §0A, the rebuild protocol, the old log). Rebuild-list procedure and pin rule now referenced from PROCESS. No craft change from 6.12. \[RECONSTRUCTED — 1.0 log truncated in transit at "Rebuild-lis"; wording inferred, not verbatim.\]
+
