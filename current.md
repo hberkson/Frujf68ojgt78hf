@@ -79,6 +79,7 @@ PASS/FAIL GATE (real performers): if image #1 is not sharp enough to read the ja
 PASS/FAIL GATE (created performers): the gate is on-spec instead, judged at full size against the written spec (2). Any single miss is a fail; a beautiful off-spec frame is a fail.
 
 LIKENESS — CONDITIONAL, NOT DEFAULT (real performers only).
+Run the face-alteration pass only if the unaltered set fails the pass/fail gate or the identity drifts in use. An unaltered set that holds is the better set; alteration costs fidelity and closes engines (see below). Never alter pre-emptively.
 
 RETROACTIVITY (real performers only).
 If alteration is forced after chapters exist, re-derive the set from the altered master and re-check the face gate on every chapter built on the old set. A chapter that fails the gate against the new set is rebuilt; a chapter that passes is left alone. Alteration triggers a set re-derive and a per-chapter face re-check, not a blanket rebuild.
