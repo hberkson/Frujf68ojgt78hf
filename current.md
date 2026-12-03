@@ -192,8 +192,8 @@ DAUNTED COSTS ONE ACTION, NOT THREE. Held breath is the default. Half-step back 
 
 WHERE THE EXTRA WORDS GO. The reveal runs to 8 words, but only one line gets them — the look or the reaction, never both. Spend the length on the first look — the line about size or suddenness — and keep the reaction short. If the long line is the one coming back garbled, flip it: shorten the look to 4 and put the breath and the hand in the reaction instead. Never two long lines in a row, and never a long line that is only appraisal with nothing in it about the cock.
 
-CRAFT — 1.4 — PART C of D (§6–§7, Appendices A, B and C)
-Parts A and B held. Part D (§8–§11) and PROCESS follow. Pair still unconfirmed.
+  CRAFT — 1.5 — PART C (§6–§7, Appendices A, B and C)
+Parts A and B are above. Part D (§8–§11) follows.
 
 6. MONOLOGUE BANK
 
