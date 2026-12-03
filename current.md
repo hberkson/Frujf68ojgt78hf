@@ -126,8 +126,8 @@ ARCHETYPES: a cool, angular performer needs "not doll-like, strong jaw, thin upp
 8. Register the spec as the identity definition and the set as the 1A slot.
 
 Never re-blend or re-derive a frozen face. A second model is an addition to the roster, never a redesign of the first.
-CRAFT — 1.4 — PART B of D (§3–§5A)
-Part A (§0–§2) is held and whole. Parts C and D follow. Pair still unconfirmed.
+  CRAFT — 1.5 — PART B (§3–§5A)
+Part A (§0–§2) is above and whole. Part C follows.
 
 3. MASTER PROMPT SKELETON
 
