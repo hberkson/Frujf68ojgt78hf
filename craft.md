@@ -102,6 +102,8 @@ No chapter generates until the full set exists and passes. Five images per perfo
 
 6a IS THE PRIMARY — hard, side-on, the whole shaft in frame from base to tip with an inch of air past the tip, shaft free of the body, dorsal line to camera. 6b is dorsal, from above the head, slit and coronal ridge readable. 6c is the head close-up. Hard in all three: a soft or semi frame cannot carry length or head and is reshot, not kept. Ground and light are the set's — black ground, hard flash, no hand, nothing crossing the shaft. A different cock between scales fails the slot; the three are one asset, not three candidates.
 
+#7 Hand — load-test fixture, hers, not a chapter reference. One hand, hard in shot, tight: wrist in frame so the hand is attached, fingers apart enough to count, finger ends clear. Fails: a fused or sixth finger, ends lost to the crop, the hand cut off at the wrist, a second hand entering, a hand from another woman. Same ground and light as the set. Run as 2A step 7; drift sends you back to 5, not to a new hand.
+
 SOURCING REALITY (real performers only): much material is aesthetic rather than explicit and slots will simply be absent. Mark the slot NOT IN MATERIAL, and substitute per mandatory slot rather than leaving it blank.
 
 SHOOTING RULES: front-on, eyes to camera, neutral expression, one consistent lighting setup across the set, plain background, watermarks cropped, nothing era-wrong in frame.
