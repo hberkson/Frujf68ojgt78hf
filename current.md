@@ -79,6 +79,7 @@ LIKENESS — CONDITIONAL, NOT DEFAULT (real performers only).
 RETROACTIVITY (real performers only).
 IF ALTERATION RUNS (real performers only):
 alter #1 only, verify it clears the engine in use, and only then derive #2-5 from that verified master. The whole set comes off one face. Keep the unaltered originals — the master is the working copy, not the only copy. Never derive the body images from an unaltered original alongside an altered face.
+CREATED PERFORMERS: no celebrity block applies, so Seedance and MiniMax are open for whole chapters; Grok's reference model still cannot take visible genitalia and stays out of any beat where the vulva or cock is in frame.
 
 ENGINE — LIKENESS-CRITICAL (real performers).
 Likeness rides on the reference set, so the engine must hold a real face and not block celebrity depiction. THE LANE: Wan 3.0, reference-to-video and image-to-video, fallback Wan 2.7. All uncensored, no celebrity block, 30s, native audio. EXCLUDED: the Seedance family and MiniMax (celebrity blocking), Grok's reference model (will not take visible genitalia). An excluded engine may come back for one beat, never a whole chapter, on either trigger: (a) motion is the whole point and the face is cropped or tight, or (b) the beat has failed twice on the lane for a non-likeness reason. Record the override in the rebuild list.
