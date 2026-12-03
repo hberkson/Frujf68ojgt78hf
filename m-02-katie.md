@@ -28,7 +28,7 @@ Accepted against the spec as it stood. Where the frame and the spec disagree, th
 
 ## PHYSICAL
 
-5'9", 34-32-34, small C cup. Slender and soft, not athletic — no muscle definition, soft tissue throughout. Narrow soft shoulders, broad flat sternum, narrow ribcage. Torso slightly long, legs slightly short in proportion, medium neck. Thighs slender but not sickly, no gap. Classically good posture, weight even, no shift.
+5'9", head ≈ 9.5 in, so 7.6 heads tall. Shoulders hold at 1.65 head heights (≈15.7 in), hips 1.46 (≈13.9 in), waist 1.1 (≈10.5 in flat width from the 32 in circumference). Straight soft column, minimal waist pinch. Hip to floor shortened to 3.6 heads, torso lengthened to 2.4 heads above the hip, medium neck. Slender thighs, no gap, soft not defined. Shaved. Classic upright posture, no weight shift. Freckles confined to face and chest, no moles, pale.
 
 Very pale skin, cool-toned, even, matte. Real pore texture, never glassy or airbrushed.
 
