@@ -433,6 +433,8 @@ A4 Edit discipline — general, the vulva as its instance: edit models redraw, t
 
 A5 Long labia are a reference property, never a description one: verbal builds cannot hold them, and the failure arrives whole whatever the wording, the length stated or the engine used. The signature is fixed — the lips run long and frill, part away from the seam, saturate pink and read as a wad on the front. Description holds a compact closed vulva and nothing longer. Where the spec names long lips, the frame comes off a reference or a run grab, never an edit chain and never description; where no reference carries them, build the frame once and the frame becomes the spec.
 
+A6 A #5 frame is shared, not performer-bound. The slot carries anatomy only — never face, build or chest — so one frame serves every model whose spec names the same length and character, and whose skin, mons and inner thigh sit in the same tone band; a different band or a different character takes its own. Crop the shared frame so no face reads: where a face reads it is another woman and the set face-consistency gate fails it. Log the reuse against #5 in the performer spec's slot table, so a shared frame is never read as that model's own anatomy.
+
 APPENDIX B — FLUID
 
 B1 Emission: origin is the slit at the tip; each pulse begins at the tip and travels away; tip lifted and held lifted throughout — always upward, never drops. No pre-emission bead, drip or ooze before the first pulse.
