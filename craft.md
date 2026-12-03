@@ -143,8 +143,7 @@ Chest, size and shape — cup, width vs head, spacing, set, areola, nipple lengt
 Face, structure — jaw, cheekbones, lid weight, lip thickness, mouth width
 Hair — length, colour, and whether it must be up
 Grooming — pubic hair state; must match #5
-Marks — tattoos, piercings; era-correct only
-Voice / register — cool, sweet, breathless, filthy
+Marks — tattoos, piercings; era-correct onlyGrooming — pubic hair state and labia character; both must match #5. Character is named, never left to the frame: smooth and thin, full and corrugated, or the degree between.filthy
 Tone — severe, playful, reverential, teasing
 
 ARCHETYPES: a cool, angular performer needs "not doll-like, strong jaw, thin upper lip, heavy lids." A soft, round-faced performer needs the opposite — the doll drift that ruins one is correct for the other. Never reuse a face block across archetypes. Where the performer is created, the whole intake is the spec and is written before the first batch; the archetype line becomes the spec's never-list.
