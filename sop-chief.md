@@ -35,6 +35,8 @@ If a version is sourced from a URL rather than a paste, the URL is read-through 
 
 A file that carries a version rotates its prev slot on every bump. The prev slot rotates with the bump, byte for byte, before the new version lands.
 
+A version moves only when production work lands. Additions that change nothing production does — register entries, subject notes — do not bump it, and the header stays where it is.
+
 5. WRITE PATH
 
 Paste is the write path. No automated write exists and no in-chat page has landed one. Write in blocks short enough to survive copy, each ending on a checkable line.
