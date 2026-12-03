@@ -108,7 +108,7 @@ SHOOTING RULES: front-on, eyes to camera, neutral expression, one consistent lig
 
 CREATED PERFORMER — FORK. Where the performer is authored rather than sourced, 1A inverts: the set is built from the spec (2), never hunted. The face freezes at the first accepted candidate and is never re-generated; every later frame derives from the frozen face. Every slot is always available, so SOURCING REALITY and NOT IN MATERIAL do not apply. The gate retests against the spec, not against jaw and eye sharpness. LIKENESS, RETROACTIVITY and IF ALTERATION RUNS do not apply — there is no original to alter.
 
-PROMPT RULES: label each by role — "the face from @Image1, the build from @Image2, the chest from @Image3, the vulva from @Image5." Never let one image carry more than its job.
+PROMPT RULES: label each by role — "the face from @Image1, the build from @Image2, the chest from @Image3, the vulva from @Image5, the cock from @Image6." Never let one image carry more than its job.
 
 PASS/FAIL GATE (real performers): if image #1 is not sharp enough to read the jaw, eye spacing and lip shape at 100%, it fails and gets reshot. A soft face crop is worse than no crop.
 
