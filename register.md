@@ -1,5 +1,5 @@
 VERSION: 1.4
-HASH: reg-1.4-a
+HASH: reg-1.4-b
 REGISTER — Heather project. One sequence for all performers; a performer is named in an entry only where the finding is specific to one.
 Numeric order, never renumbered, never skipped. Sort on the STATUS field.
 STATUS INDEX
