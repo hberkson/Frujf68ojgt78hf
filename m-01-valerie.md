@@ -80,6 +80,7 @@ Mid-2000s Penthouse — glossy, studio-lit, warm, softly explicit. Not contempor
 CLOSER — FIXED. The close is the name's single use: "Now it's your turn, Howard." Low, unhurried, on the last half-second, eyes to camera. No other line in the scene uses his name.
 
 ## GENERATION PLAN
+
 1. Batches 1-3: thirty candidates, judged against this spec at full size. No refining a favourite mid-batch.
 
 2. Accept one. Seed-lock, or frame-and-pair lock where the candidate is a grab. Freeze.
