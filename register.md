@@ -38,5 +38,74 @@ F-24 — DEFECT — CLOSED (1.4-b). 1B. 1B's reference count contradicted the fi
 F-25 — DEFECT — OPEN. 7.3/7.4 joint. The blank-line count at the joint does not survive the paste: lost in one instance, gained in another. One class, both directions. Cites F-19; the source fix is F-19's.
 F-26 — DEFECT — OPEN. Whitespace at four locations: 7.3/7.4 joint, STATUS INDEX, EOF, log block. Pre-existing since 1.0, not a 1.1 regression; a fresh log-block instance occurred at 1.4-c and was repaired in the same revision. NOT an occurrence of the F-19 class — a different defect at the same seam. The separator line at the joint holds two spaces rather than being empty; the file ends on two trailing spaces with no final newline; the index rows carry a two-space indent from which the ADVISORY row rags; and the log entries carry the same indent, which a whole-line replacement drops most readily. Closes when the separator line is empty and the file ends on one newline. Cites F-19 and F-25 for location only.
 F-27 — DEFECT — CLOSED (1.4-b). A3. A3 stated tone as an absolute only, which under-lights a reference, and omitted the relationship clause. Rewritten at 1.4-b.
+F-28 — DEAD — REFERENCED-NOT-RECORDED.
+F-29 — DEAD — REFERENCED-NOT-RECORDED.
+F-30 — DEAD — REFERENCED-NOT-RECORDED.
+F-31 — DEAD — REFERENCED-NOT-RECORDED.
+F-32 — DEAD — REFERENCED-NOT-RECORDED.
+F-33 — DEAD — REFERENCED-NOT-RECORDED.
+F-34 — DEAD — REFERENCED-NOT-RECORDED.
+F-35 — DEAD — REFERENCED-NOT-RECORDED.
+F-36 — DEAD — REFERENCED-NOT-RECORDED.
+F-37 — DEAD — REFERENCED-NOT-RECORDED.
+F-38 — DEAD — REFERENCED-NOT-RECORDED.
+F-39 — DEAD — REFERENCED-NOT-RECORDED.
+F-40 — DEAD — REFERENCED-NOT-RECORDED.
+F-41 — DEAD — REFERENCED-NOT-RECORDED.
+F-42 — DEAD — REFERENCED-NOT-RECORDED.
+F-43 — DEAD — REFERENCED-NOT-RECORDED.
+F-44 — DEAD — REFERENCED-NOT-RECORDED.
+F-45 — DEAD — REFERENCED-NOT-RECORDED.
+F-46 — DEAD — REFERENCED-NOT-RECORDED.
+F-47 — DEAD — REFERENCED-NOT-RECORDED.
+F-48 — DEAD — REFERENCED-NOT-RECORDED.
+F-49 — DEAD — REFERENCED-NOT-RECORDED.
+F-50 — DEAD — REFERENCED-NOT-RECORDED.
+F-51 — DEAD — REFERENCED-NOT-RECORDED.
+F-52 — DEAD — REFERENCED-NOT-RECORDED.
+F-53 — DEAD — REFERENCED-NOT-RECORDED.
+F-54 — DEAD — REFERENCED-NOT-RECORDED.
+F-55 — DEAD — REFERENCED-NOT-RECORDED.
+F-56 — DEAD — REFERENCED-NOT-RECORDED.
+F-57 — DEAD — REFERENCED-NOT-RECORDED.
+F-58 — DEAD — REFERENCED-NOT-RECORDED.
+F-59 — DEAD — REFERENCED-NOT-RECORDED.
+F-60 — DEAD — REFERENCED-NOT-RECORDED.
+F-61 — DEFECT — OPEN. Pointer B6 — adhesion stated to skin and tongue alike, rebound forbidden.
+F-62 — DEFECT — OPEN. Pointer B5 — cord thinned to pencil lead, bursts under a second, slit dry between.
+F-63 — DEFECT — OPEN. Pointer 7.4 — camera at his pubic bone, vulva presented at the open, entrance named against the navel.
+F-64 — DEFECT — OPEN. Pointer 7.5 — base buried in his pubic hair, his hip and thigh in the bottom corner.
+F-65 — DEFECT — OPEN. Pointer 7.5 — corner origin restated every pass, never rebuilt from centre.
+F-66 — DEFECT — CLOSED — already covered. Pointer 1C.
+F-67 — DEFECT — OPEN. Pointer 3 — vertical written into the framing, not declared as a ratio.
+F-68 — DEFECT — OPEN. Pointer 3 — sound continuous and level, silence forbidden at every point.
+F-69 — DEFECT — OPEN. Pointer 0 — whole file read before every build, statement after the prompt.
+F-70 — DEFECT — OPEN. Pointer 7.4 — full travel stated, glans clear at the top, hips vertical.
+F-71 — DEFECT — OPEN. Pointer 2 — seam cut on a velocity reversal, never mid-travel.
+F-72 — DEFECT — OPEN. Pointer 10 — interlude closes a join; bridge is fallback only.
+F-73 — DEFECT — OPEN. Pointer 10 — a light change at a join is graded, not rebuilt.
+F-74 — DEFECT — OPEN. Pointer 9 — accepted is not rendering; the send stays unconfirmed until it happens.
+F-75 — DEFECT — OPEN. Pointer 7.5 — open on the action already running, no frame-lock hold.
+F-76 — DEFECT — OPEN. Pointer B1 — one bead origin, named, with the spurt arriving over it.
+F-77 — DEFECT — OPEN. Pointer 1.0 — frame saved the moment it is needed, its role written to the ledger.
+F-78 — DEFECT — OPEN. Pointer 0 — an unlabelled attachment is read as the last thing requested and stated back.
+F-79 — DEFECT — OPEN. Pointer 0 — one set at a time, comment before the next.
+F-80 — DEFECT — OPEN. Pointer 0 — no spend without an explicit go; a comment is not one.
+F-81 — DEFECT — OPEN. Pointer 0 — the read statement sits after the prompt, unasked.
+F-82 — DEFECT — CLOSED — already covered. Pointer 1.0.
+F-83 — DEFECT — CLOSED — already covered. Pointer 1B.
+F-84 — DEFECT — OPEN. Pointer 3 — findings routed to the chief as self-contained drafts, unnumbered.
+F-85 — DEFECT — OPEN. Pointer m-01-valerie.md, piercings — carried as a fault, navel bar or small earrings allowed, no clusters, nothing facial.
+F-86 — DEFECT — OPEN. Pointer 0 — production and construction are separate chats; a frozen performer stays frozen.
+F-87 — DEFECT — OPEN. Pointer 1A — parts built and judged separately, then assembled.
+F-88 — DEFECT — OPEN. Pointer 3 — target named anatomically, with the side of frame and its extent.
+F-89 — DEFECT — OPEN. Pointer 1.0 — salvage text pasted apart from images so the files can go.
+F-90 — DEFECT — OPEN. Pointer 0 — spent media deleted once the frames are grabbed and the text saved.
+F-91 — DEFECT — OPEN. Pointer 9 — a redo is a new draw; judge the prompt, not the delta.
+F-92 — DEFECT — OPEN. Pointer 9 — build short and join; a long single shot is not a stress test.
+F-93 — DEFECT — OPEN. Pointer 7.3 — open already joined and roll into the mount, never stage the join.
+F-94 — DEFECT — OPEN. Pointer 7 — light fixed in writing before the build, identical across the set.
+F-95 — DEFECT — OPEN. Pointer 7 — one standing set, reused and recorded, never re-invented.
+F-96 — DEFECT — OPEN. Pointer 0 — warn before compaction, land everything, move chat, archive the old.
 
 COVERAGE. Six numbers are dead in production and four are reconstructions. Everything below F-09 is second-hand. The register was recoverable only because a production chat still held a session summary; it had no store file. F-09 to F-12 are re-confirmed or re-worded by the chief before any verbatim quote.
