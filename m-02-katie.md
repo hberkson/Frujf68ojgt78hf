@@ -36,7 +36,21 @@ Fine brown freckles, sparse and even — face and chest only. Never on the abdom
 
 Warm peach-gold blonde, long, loose curl, ash-gold at the root. Never platinum, never white.
 
-Face: oval-heart, wide cheekbones, soft tapered jaw, small chin with a blunt flat front and a small central point. Chin measured at 1.5 nostril widths, 0.7 interpupillary, three quarters of mouth width; chin height below the lip one nostril width. Broad high forehead. Thick low straight dark brows. Deep-set pale blue eyes, almond, wide-set, outer corners lifted, visible lid crease. Straight narrow nose, small upturned tip. Wide mouth, thin upper lip built to half the lower, distinct cupid's bow, full flat lower lip. Light pink lipstick, glossy. Bright white enamel — never the gold bounce off the hair.
+Skin. Very pale, cool-white through the forehead and throat, warmer pink flush on both cheek apples. Dense freckling across the nose bridge, the inner cheeks, under both eyes and above the upper lip — brown, fine, irregular, not a cosmetic pattern.
+
+Brows. Dark brown, one of the darkest things in the frame. Medium-heavy, thick, nearly straight with a flat body and a short falling tail, set low and close to the eye. No high arch.
+
+Eyes. Large and round-almond, dark brown to near-black iris, big specular catchlights. Heavy black liner all the way round, winged slightly at the outer corner, thick black upper and lower lashes. The liner is the defining mark of the face.
+
+Nose. Narrow straight bridge, small rounded tip, defined nostril notch, freckles over it.
+
+Mouth and teeth — the anchor. Very wide mouth. Upper lip thin with a soft low cupid's bow, lower lip fuller, both pink and slightly glossed. Lips parted in a real smile and the whole broad dental arch shows: many upper teeth across a wide, high, shallow arc, nearly to the molars, edges aligned and even, gum line barely visible, no retraction. The arch is the widest single element of the lower face and it is what reads as her.
+
+Jaw and chin. Long lower face. Soft but defined jaw, chin rounded with a small central point, chin and jaw plane catching light.
+
+Hair. Long, heavy, big loose gold curls, pale platinum running through the face-framing pieces, deep part on her left, volume collapsing forward over the forehead and both shoulders.
+
+Colouring rule. Pale skin and very light blonde are mandatory. Gold is only allowed as warm light on top of them — never as a darker blonde or a tanned face.
 
 ## ANATOMY
 
