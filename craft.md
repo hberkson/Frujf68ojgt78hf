@@ -1,9 +1,46 @@
-1.0 FIXED RULES
+VERSION: 1.7
+HASH: craft-1.7-a
+CRAFT — 1.7 — PART A (§0–§2)
+CRAFT ONLY. PROCESS is split out; the pin rule, the write path, verify-landed and the version log live in sop-chief.md. Nothing starts until this file is whole.
+PREVIOUS.MD RETIRED. current.md stands as the prev until the first change after this file's first expression; craftprev.md takes over from there. The header inside the file is the identity.
 
-Full-size viewing before any verdict, and the verdict line written before any run or any comment. See Appendix C, C7.
-Every delete rendered before the list is final.
-Renders in a text-free message.
-Images and text never share a message.
+0. HOW TO USE
+
+One chat per project, one performer per chat. One beat per chapter. Chain each chapter from the previous chapter's last frame. Draft at 720p, rebuild at 1080p from a rebuilt frame set. The assistant maintains the rebuild list — the user does not. Rebuild protocol is 2B.
+
+Fill every block in Part 3 before generating anything. Blank blocks are the cause of most failures.
+
+0A. GATE BLOCK — the head of every production message
+
+Every production message opens with the block below, filled, before any prose. Fixed labels, fixed order. A message missing any line is returned unread, with the line named.
+
+FILES READ: craft.md, the performer spec, register.md
+VIEWED FULL SIZE: [count], native
+ROWS WRITTEN: [count] — identity, surface, marks, framing, anatomy, overall
+REGISTER QUOTED: [F-numbers, or NONE]
+GO: [what will be spent]
+
+Two messages in a row returned and the gate has lapsed: re-read the whole of this file from the top before anything else.
+
+Findings are quoted from register.md and from nowhere else. A chapter not on the rebuild list is untracked and treated as unbuilt.
+
+0B. PRE-FLIGHT — run before the first chapter of any project
+
+Read 1A. The reference set is mandatory and the gate is strict; a soft #1 is reshot, not used. All five slots exist, #5 included.
+
+Performer intake complete at 2 — every field, no blanks, grooming stated and matching #5.
+
+Engine confirmed against 1A — the lane is Wan 3.0 (fallback 2.7). An override to an excluded engine is logged in the rebuild list before the chapter, not after.
+
+Zone chosen from 7 and the zone's fails read first.
+
+Start frame built from the original reference set, both bodies present where the zone needs both.
+
+Money shot config chosen and the empty-mouth / pre-cum bead checked in the start frame if the chapter ends on a load. Appendices A, B and C read with it.
+
+Line budget respected — beats minus one, no line over 6 words except the reveal.
+
+CHAINING HAS A CEILING. The previous chapter's last frame carries staging, pose continuity, furniture height and lighting only. Identity, build, chest, skin and proportion re-derive from the reference set every chapter (1A). A frame that matches the last one perfectly and drifts the woman is a failed frame. If the two disagree, the reference set wins.
 Uploads of five to ten.
 The library is authoritative; chat copies are not.
 Code blocks carry their last line declared above the block, and nothing follows until the paste is confirmed.
@@ -27,63 +64,6 @@ CAMERA-AS-LAW. Camera declared in a block before any action; locked or explicitl
 ORIENTATION. Any anatomy with an axis gets an explicit orientation paragraph before the beats, naming the visible surface and the fault. Wording cannot rotate a supplied frame; it stops drift once the frame is right.
 
 HAND RULE. Where a hand does work: it never stops, state the travel path, state the pace, and "never squeezes, never holds still". Stillness reads as squeeze and kills the action.
-
-1. RULE ZERO — REFERENCES ARE MANDATORY
-
-Every chapter uses a reference set. No exceptions. No chapter runs on description alone.
-
-Text description drifts. It produces doll faces, balloon chests and the wrong woman within four chapters. A reference holds identity, build, skin and proportion. Description supplements a reference; it never replaces one.
-
-Build each chapter's frame from the ORIGINAL references, not from the previous chapter's output and not from an earlier edit. Edit chains compound drift.
-
-Oversight logged: the first Kayden series ran with no reference set and drifted progressively across twenty chapters. The 1080 rebuild uses a full set every chapter, and so does every project after it.
-
-THE LAST FRAME IS NOT A REFERENCE. It is a continuity aid, and it inherits drift. See 0 for what it may and may not dictate.
-
-1A. REFERENCE SET — REQUIRED BEFORE CHAPTER ONE
-
-No chapter generates until the full set exists and passes. Five images per performer, each with one job:
-
-#1 Face + hair — PRIMARY IDENTITY. Head and shoulders. Hair silhouette included. Nothing below the collarbones.
-#2 Three-quarter, mid-body — build, skin tone, shoulder width. Waist up, turned 30-45 degrees.
-#3 Chest close-up — size, shape, spacing, areolae. Collarbone to underboob.
-#4 Full body — proportion, limb length. Standing, front-on, feet in frame.
-#5 Vulva — anatomy and grooming. Two scales: 5b standing or kneeling, primary; 5a close-up, supplement.
-
-5b IS THE PRIMARY — standing or kneeling, either, front-on, feet or knees apart, vulva centred and unoccluded, mons, hood, labia and grooming readable in one frame, same weight period as #1, nothing crossing it: no hand, no thigh, no strap. Knees, not seat — a seated frame reads passive. Labia closed unless the source is naturally open. 5a is a close-up supplement and never replaces 5b; a set with only 5a has no position reference. Grooming is stated in the intake and matched here, not left to the engine. #5 carries anatomy only, never the face, the build or the chest. A set with no #5 is incomplete; 5a plus a stated grooming line is the logged fallback. Where no clean 5b exists, 5a plus an explicit grab substitutes.
-
-SOURCING REALITY (real performers only): much material is aesthetic rather than explicit and slots will simply be absent. Mark the slot NOT IN MATERIAL, and substitute per mandatory slot rather than leaving it blank.
-
-SHOOTING RULES: front-on, eyes to camera, neutral expression, one consistent lighting setup across all five, plain background, watermarks cropped, nothing era-wrong in frame.
-
-CREATED PERFORMER — FORK. Where the performer is authored rather than sourced, 1A inverts: the set is built from the spec (2), never hunted. The face freezes at the first accepted candidate and is never re-generated; every later frame derives from the frozen face. Every slot is always available, so SOURCING REALITY and NOT IN MATERIAL do not apply. The gate retests against the spec, not against jaw and eye sharpness. LIKENESS, RETROACTIVITY and IF ALTERATION RUNS do not apply — there is no original to alter.
-
-PROMPT RULES: label each by role — "the face from @Image1, the build from @Image2, the chest from @Image3, the vulva from @Image5." Never let one image carry more than its job.
-
-PASS/FAIL GATE (real performers): if image #1 is not sharp enough to read the jaw, eye spacing and lip shape at 100%, it fails and gets reshot. A soft face crop is worse than no crop.
-
-PASS/FAIL GATE (created performers): the gate is on-spec instead, judged at full size against the written spec (2). Any single miss is a fail; a beautiful off-spec frame is a fail.
-
-LIKENESS — CONDITIONAL, NOT DEFAULT (real performers only).
-Run the face-alteration pass only if the unaltered set fails the pass/fail gate or the identity drifts in use. An unaltered set that holds is the better set; alteration costs fidelity and closes engines (see below). Never alter pre-emptively.
-
-RETROACTIVITY (real performers only).
-If alteration is forced after chapters exist, re-derive the set from the altered master and re-check the face gate on every chapter built on the old set. A chapter that fails the gate against the new set is rebuilt; a chapter that passes is left alone. Alteration triggers a set re-derive and a per-chapter face re-check, not a blanket rebuild.
-
-IF ALTERATION RUNS (real performers only):
-alter #1 only, verify it clears the engine in use, and only then derive #2-5 from that verified master. The whole set comes off one face. Keep the unaltered originals — the master is the working copy, not the only copy. Never derive the body images from an unaltered original alongside an altered face.
-
-CREATED PERFORMERS: no celebrity block applies, so Seedance and MiniMax are open for whole chapters; Grok's reference model still cannot take visible genitalia and stays out of any beat where the vulva or cock is in frame.
-
-ENGINE — LIKENESS-CRITICAL (real performers).
-Likeness rides on the reference set, so the engine must hold a real face and not block celebrity depiction. THE LANE: Wan 3.0, reference-to-video and image-to-video, fallback Wan 2.7. All uncensored, no celebrity block, 30s, native audio. EXCLUDED: the Seedance family and MiniMax (celebrity blocking), Grok's reference model (will not take visible genitalia). An excluded engine may come back for one beat, never a whole chapter, on either trigger: (a) motion is the whole point and the face is cropped or tight, or (b) the beat has failed twice on the lane for a non-likeness reason. Record the override in the rebuild list.
-
-WHY: full-body-only references are the specific cause of drift. The face occupies too little of the frame to hold.
-
-HAIR DEFAULT: hair up unless the chapter is about the hair. Loose hair over the chest hides the thing the audience is there for, and dark hair on pale skin is a hard contrast line the model will render across the breasts.
-
-Tight crops (7.1) keep #1 and #3 in frame; #2 and #4 are for wide and entry. Do not build a face-and-chest crop off the full-body reference.
-
 
 1. RULE ZERO — REFERENCES ARE MANDATORY
 
