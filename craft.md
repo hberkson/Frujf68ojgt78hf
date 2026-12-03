@@ -91,7 +91,7 @@ THE LAST FRAME IS NOT A REFERENCE. It is a continuity aid, and it inherits drift
 No chapter generates until the full set exists and passes. Five images per performer, each with one job:
 
 #1 Face + hair — PRIMARY IDENTITY. Head and shoulders. Hair silhouette included. Post-crop at the clavicle — the cut named and the frame cropped there, not asked for; nothing below the collarbones survives the crop.
-#2 Three-quarter, mid-body — build, skin tone, shoulder width. Waist up, turned 30-45 degrees.
+#2 Three-quarter, mid-body — build, skin tone, shoulder width. Waist up, turned 30-45 degrees. The band is 25-50 and outside it the frame fails the slot — a near-profile at eighty and a near-frontal at fifteen both read as three-quarter to a generous eye, and both are wrong.
 #3 Chest close-up — size, shape, spacing, areolae. Areola is measured relative, never by colour: areola against nipple diameter, and areola against the breast's width across. Collarbone to underboob, and that is the frame rather than a note: a frame running chin to navel fails the slot and is reshot, not cropped down and kept. Cropping costs #3 its scale — the areolae go too small to judge and the face starts competing with #1. #1 is the opposite case: the chest comes off and the head stays at full size, so there the crop is the fix.
 #4 Full body — proportion, limb length. Proportion carries marks, not a nod: hip width against shoulder width, thigh mass against calf, leg length against torso. Stance carries its own — feet at hip width or wider, weight even, front-on — and where two candidates tie on proportion, stance breaks the tie. Standing, feet in frame.
 #5 Vulva — anatomy and grooming. Two scales: 5b standing or kneeling, primary; 5a close-up, supplement.
