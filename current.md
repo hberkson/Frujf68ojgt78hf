@@ -66,7 +66,7 @@ No chapter generates until the full set exists and passes. Five images per perfo
 
 5b IS THE PRIMARY — standing or kneeling, either, front-on, feet or knees apart, vulva centred and unoccluded, mons, hood, labia and grooming readable in one frame, same weight period as #1, nothing crossing it: no hand, no thigh, no strap. Knees, not seat — a seated frame reads passive. Labia closed unless the source is naturally open. 5a is a close-up supplement and never replaces 5b; a set with only 5a has no position reference. Grooming is stated in the intake and matched here, not left to the engine. #5 carries anatomy only, never the face, the build or the chest. A set with no #5 is incomplete; 5a plus a stated grooming line is the logged fallback. Where no clean 5b exists, 5a plus an explicit grab substitutes.
 
-SOURCING REALITY: much material is aesthetic rather than explicit and slots will simply be absent. Mark the slot NOT IN MATERIAL, and substitute per mandatory slot rather than leaving it blank.
+SOURCING REALITY (real performers only): much material is aesthetic rather than explicit and slots will simply be absent. Mark the slot NOT IN MATERIAL, and substitute per mandatory slot rather than leaving it blank.
 
 SHOOTING RULES: front-on, eyes to camera, neutral expression, one consistent lighting setup across all five, plain background, watermarks cropped, nothing era-wrong in frame.
 
