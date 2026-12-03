@@ -1,5 +1,5 @@
 VERSION: 1.4
-HASH: reg-1.4-b
+HASH: reg-1.4-e
 REGISTER — Heather project. One sequence for all performers; a performer is named in an entry only where the finding is specific to one.
 Numeric order, never renumbered, never skipped. Sort on the STATUS field.
 STATUS INDEX
@@ -111,5 +111,6 @@ F-97 — DEFECT — CLOSED (1.3 repair). COVERAGE falsified by the 1.2 rebuild: 
 F-98 — DEFECT — CLOSED (1.4 repair). The 1.3 COVERAGE replacement left the original terminal period in place behind the new line's own, doubling it at the foot. Corrected at 1.4.
 F-99 — DEFECT — CLOSED (1.4-d). §8. The empty-mouth line read "or to prevent it reading as coming out of her" — subject lost, clause ungrammatical. Rewritten to "so the load does not read as coming out of her mouth."
 F-100 — DEFECT — CLOSED (1.4-d). §11, both halves. The Appendix C addition and its 1.0 pointer landed without a log line, and the header hash stayed at 1.4-c across three amendments. Class: a change made without its own record. Logs amended and hash bumped to 1.4-d.
+F-101 — DEFECT — CLOSED (1.1-b). m-01 1.1 pass: the file had no header, freeze record or slot table, the paste then dropped the whole tail from ANATOMY down, and the register went unwritten in the same pass. All three closed together — header, FREEZE and SLOTS add
 
 COVERAGE. Thirty-nine numbers are dead in production — F-07 F-08 F-13 F-15 F-16 F-17 and F-28 to F-60 — and four are reconstructions. F-01 to F-08 are second-hand. The register held no store file until 1.2 and was recoverable only from a production chat session summary; it is a store file now, and it is quoted rather than a chat. F-09 to F-12 are re-confirmed or re-worded by the chief before any verbatim quote. Corrected at F-97.
