@@ -1,0 +1,150 @@
+VERSION: 1.6
+HASH: reg-1.6-a
+REGISTER — Heather project. One sequence for all performers; a performer is named in an entry only where the finding is specific to one.
+Numeric order, never renumbered, never skipped. Sort on the STATUS field.
+STATUS INDEX
+  DEFECT: F-09 F-10 F-19 F-20 F-25 F-26 F-61 F-62 F-63 F-64 F-65 F-67 F-68 F-69 F-70 F-71 F-72 F-73 F-74 F-75 F-76 F-77 F-78 F-79 F-80 F-81 F-84 F-85 F-86 F-87 F-88 F-89 F-90 F-91 F-92 F-93 F-94 F-95 F-96 F-115 F-116 F-117 F-118 F-119 F-120 F-121 F-122 F-123 F-124 F-125 F-126 F-127 F-128 F-129 F-130 F-132 F-134
+  ADVISORY: F-21
+  PROPOSAL: F-11 F-12
+CLOSED: F-01 F-02 F-03 F-04 F-05 F-06 F-14 F-18 F-22 F-23 F-24 F-27 F-66 F-82 F-83 F-97 F-98 F-99 F-100 F-101 F-102 F-103 F-104 F-105 F-106 F-107 F-108 F-109 F-110 F-111 F-112 F-113 F-114 F-131 F-133
+  DEAD: F-07 F-08 F-13 F-15 F-16 F-17 F-28 F-29 F-30 F-31 F-32 F-33 F-34 F-35 F-36 F-37 F-38 F-39 F-40 F-41 F-42 F-43 F-44 F-45 F-46 F-47 F-48 F-49 F-50 F-51 F-52 F-53 F-54 F-55 F-56 F-57 F-58 F-59 F-60
+Dead numbers keep their slot and are never reused.
+RECONSTRUCTED entries may not be quoted verbatim until re-confirmed.
+
+F-01 — DEFECT — CLOSED (content). previous.md was empty at 1.1 and no outgoing version was held. previous.md has carried the outgoing slot since 1.3; as of this revision it holds 1.4-c, with 1.3 at previous2.md. Corrected at 1.2.
+F-02 — DEFECT — CLOSED (1.1 repair). current.md truncated at two thirds of Craft, §2–§5A absent.
+F-03 — DEFECT — CLOSED (1.1 repair). Craft §11 tail truncated in the same write. Inferred from the 1.1 log.
+F-04 — DEFECT — CLOSED (1.3 write). The token-driven in-chat write page never landed a write.
+F-05 — DEFECT — CLOSED (1.3 write). Long code blocks truncate on copy.
+F-06 — DEFECT — CLOSED (1.3 write). No verify step existed, so a write was assumed landed without a fetch.
+F-07 — DEAD — REFERENCED-NOT-RECORDED.
+F-08 — DEAD — REFERENCED-NOT-RECORDED.
+F-09 — DEFECT — OPEN — RECONSTRUCTED — not verbatim. Intake chest line reads 34C and is obsolete against the set.
+F-10 — DEFECT — OPEN — RECONSTRUCTED — not verbatim. Face block must be written from a rendered frame, not the photograph.
+F-11 — PROPOSAL — OPEN — RECONSTRUCTED — not verbatim. Collapse the Craft/Process pair to a single file.
+F-12 — PROPOSAL — OPEN — RECONSTRUCTED — not verbatim. previous.md is redundant against the version log.
+F-13 — DEAD — REFERENCED-NOT-RECORDED.
+F-14 — DEFECT — CLOSED (Wan confirmed). Engine lane unproven; closed at 15/18 with declared drift and mitigations, Seedance excluded at admission.
+F-15 — DEAD — REFERENCED-NOT-RECORDED.
+F-16 — DEAD — REFERENCED-NOT-RECORDED.
+F-17 — DEAD — REFERENCED-NOT-RECORDED.
+F-18 — DEFECT — CLOSED (1.4-b). §0A. File created as current.mf; documented URL 404s. A rename exists in the UI though not via API, so a wrong extension is correctable rather than permanent.
+F-19 — DEFECT — OPEN. Part-joint blank lines lost; Part D header indented. Source fix: a transfer block never splits a part joint; the joint is carried whole inside one block, and every block boundary sits on a blank line. Cites F-25 and F-26.
+F-20 — DEFECT — OPEN. Process §4 log indentation inconsistent between halves. The Craft log sets its newest entry off with a blank line and the Process log runs its entries together; the 1.4-c paste also dropped one leading space from three log entries, repaired in the same revision. Closes when both halves use one blank-line structure and one indent.
+F-21 — ADVISORY — OPEN. Lines too long to read on a phone; held for the next edition.
+F-22 — DEFECT — CLOSED (1.4-b). §0A. A raw fetch served a stale cached copy three times, once across a cache-buster, so a blank line that existed read as missing and was twice reported absent. The blob page confirmed it with line numbers. Rule: content checks on raw, structure checks on the blob page, whitespace checks on the compare patch. The blob is a complete replacement for the structure check, not a workaround, and raw still serves content. Base64 and rendered markdown both fail on whitespace; the compare patch is the only instrument that shows it. The document legs landed at 1.4-c; register and document now carry the same three.
+F-23 — DEFECT — CLOSED (1.4-b). 1B, A3. Cross-reference to §7.7, a section that never existed, cited from both 1B and A3. Number retired; the tone text sits verbatim at A3 and 1B points at it.
+F-24 — DEFECT — CLOSED (1.4-b). 1B. 1B's reference count contradicted the five mandatory slots in 1A. Ruled per-shot and settled; 1A and the four-label rule unchanged.
+F-25 — DEFECT — OPEN. 7.3/7.4 joint. The blank-line count at the joint does not survive the paste: lost in one instance, gained in another. One class, both directions. Cites F-19; the source fix is F-19's.
+F-26 — DEFECT — OPEN. Whitespace at four locations: 7.3/7.4 joint, STATUS INDEX, EOF, log block. Pre-existing since 1.0, not a 1.1 regression; a fresh log-block instance occurred at 1.4-c and was repaired in the same revision. NOT an occurrence of the F-19 class — a different defect at the same seam. The separator line at the joint holds two spaces rather than being empty; the file ends on two trailing spaces with no final newline; the index rows carry a two-space indent from which the ADVISORY row rags; and the log entries carry the same indent, which a whole-line replacement drops most readily. Closes when the separator line is empty and the file ends on one newline. Cites F-19 and F-25 for location only.
+F-27 — DEFECT — CLOSED (1.4-b). A3. A3 stated tone as an absolute only, which under-lights a reference, and omitted the relationship clause. Rewritten at 1.4-b.
+F-28 — DEAD — REFERENCED-NOT-RECORDED.
+F-29 — DEAD — REFERENCED-NOT-RECORDED.
+F-30 — DEAD — REFERENCED-NOT-RECORDED.
+F-31 — DEAD — REFERENCED-NOT-RECORDED.
+F-32 — DEAD — REFERENCED-NOT-RECORDED.
+F-33 — DEAD — REFERENCED-NOT-RECORDED.
+F-34 — DEAD — REFERENCED-NOT-RECORDED.
+F-35 — DEAD — REFERENCED-NOT-RECORDED.
+F-36 — DEAD — REFERENCED-NOT-RECORDED.
+F-37 — DEAD — REFERENCED-NOT-RECORDED.
+F-38 — DEAD — REFERENCED-NOT-RECORDED.
+F-39 — DEAD — REFERENCED-NOT-RECORDED.
+F-40 — DEAD — REFERENCED-NOT-RECORDED.
+F-41 — DEAD — REFERENCED-NOT-RECORDED.
+F-42 — DEAD — REFERENCED-NOT-RECORDED.
+F-43 — DEAD — REFERENCED-NOT-RECORDED.
+F-44 — DEAD — REFERENCED-NOT-RECORDED.
+F-45 — DEAD — REFERENCED-NOT-RECORDED.
+F-46 — DEAD — REFERENCED-NOT-RECORDED.
+F-47 — DEAD — REFERENCED-NOT-RECORDED.
+F-48 — DEAD — REFERENCED-NOT-RECORDED.
+F-49 — DEAD — REFERENCED-NOT-RECORDED.
+F-50 — DEAD — REFERENCED-NOT-RECORDED.
+F-51 — DEAD — REFERENCED-NOT-RECORDED.
+F-52 — DEAD — REFERENCED-NOT-RECORDED.
+F-53 — DEAD — REFERENCED-NOT-RECORDED.
+F-54 — DEAD — REFERENCED-NOT-RECORDED.
+F-55 — DEAD — REFERENCED-NOT-RECORDED.
+F-56 — DEAD — REFERENCED-NOT-RECORDED.
+F-57 — DEAD — REFERENCED-NOT-RECORDED.
+F-58 — DEAD — REFERENCED-NOT-RECORDED.
+F-59 — DEAD — REFERENCED-NOT-RECORDED.
+F-60 — DEAD — REFERENCED-NOT-RECORDED.
+F-61 — DEFECT — OPEN. Pointer B6 — adhesion stated to skin and tongue alike, rebound forbidden.
+F-62 — DEFECT — OPEN. Pointer B5 — cord thinned to pencil lead, bursts under a second, slit dry between.
+F-63 — DEFECT — OPEN. Pointer 7.4 — camera at his pubic bone, vulva presented at the open, entrance named against the navel.
+F-64 — DEFECT — OPEN. Pointer 7.5 — base buried in his pubic hair, his hip and thigh in the bottom corner.
+F-65 — DEFECT — OPEN. Pointer 7.5 — corner origin restated every pass, never rebuilt from centre.
+F-66 — DEFECT — CLOSED — already covered. Pointer 1C.
+F-67 — DEFECT — OPEN. Pointer 3 — vertical written into the framing, not declared as a ratio.
+F-68 — DEFECT — OPEN. Pointer 3 — sound continuous and level, silence forbidden at every point.
+F-69 — DEFECT — OPEN. Pointer 0 — whole file read before every build, statement after the prompt.
+F-70 — DEFECT — OPEN. Pointer 7.4 — full travel stated, glans clear at the top, hips vertical.
+F-71 — DEFECT — OPEN. Pointer 2 — seam cut on a velocity reversal, never mid-travel.
+F-72 — DEFECT — OPEN. Pointer 10 — interlude closes a join; bridge is fallback only.
+F-73 — DEFECT — OPEN. Pointer 10 — a light change at a join is graded, not rebuilt.
+F-74 — DEFECT — OPEN. Pointer 9 — accepted is not rendering; the send stays unconfirmed until it happens.
+F-75 — DEFECT — OPEN. Pointer 7.5 — open on the action already running, no frame-lock hold.
+F-76 — DEFECT — OPEN. Pointer B1 — one bead origin, named, with the spurt arriving over it.
+F-77 — DEFECT — OPEN. Pointer 1.0 — frame saved the moment it is needed, its role written to the ledger.
+F-78 — DEFECT — OPEN. Pointer 0 — an unlabelled attachment is read as the last thing requested and stated back.
+F-79 — DEFECT — OPEN. Pointer 0 — one set at a time, comment before the next.
+F-80 — DEFECT — OPEN. Pointer 0 — no spend without an explicit go; a comment is not one.
+F-81 — DEFECT — OPEN. Pointer 0 — the read statement sits after the prompt, unasked.
+F-82 — DEFECT — CLOSED — already covered. Pointer 1.0.
+F-83 — DEFECT — CLOSED — already covered. Pointer 1B.
+F-84 — DEFECT — OPEN. Pointer 3 — findings routed to the chief as self-contained drafts, unnumbered.
+F-85 — DEFECT — OPEN. Pointer m-01-valerie.md, piercings — carried as a fault, navel bar or small earrings allowed, no clusters, nothing facial.
+F-86 — DEFECT — OPEN. Pointer 0 — production and construction are separate chats; a frozen performer stays frozen.
+F-87 — DEFECT — OPEN. Pointer 1A — parts built and judged separately, then assembled.
+F-88 — DEFECT — OPEN. Pointer 3 — target named anatomically, with the side of frame and its extent.
+F-89 — DEFECT — OPEN. Pointer 1.0 — salvage text pasted apart from images so the files can go.
+F-90 — DEFECT — OPEN. Pointer 0 — spent media deleted once the frames are grabbed and the text saved.
+F-91 — DEFECT — OPEN. Pointer 9 — a redo is a new draw; judge the prompt, not the delta.
+F-92 — DEFECT — OPEN. Pointer 9 — build short and join; a long single shot is not a stress test.
+F-93 — DEFECT — OPEN. Pointer 7.3 — open already joined and roll into the mount, never stage the join.
+F-94 — DEFECT — OPEN. Pointer 7 — light fixed in writing before the build, identical across the set.
+F-95 — DEFECT — OPEN. Pointer 7 — one standing set, reused and recorded, never re-invented.
+F-96 — DEFECT — OPEN. Pointer 0 — warn before compaction, land everything, move chat, archive the old.
+F-97 — DEFECT — CLOSED (1.3 repair). COVERAGE falsified by the 1.2 rebuild: dead count stated as six against thirty-nine, and "Everything below F-09 is second-hand" against 69 landed entries. Rewritten at 1.3.
+F-98 — DEFECT — CLOSED (1.4 repair). The 1.3 COVERAGE replacement left the original terminal period in place behind the new line's own, doubling it at the foot. Corrected at 1.4.
+F-99 — DEFECT — CLOSED (1.4-d). §8. The empty-mouth line read "or to prevent it reading as coming out of her" — subject lost, clause ungrammatical. Rewritten to "so the load does not read as coming out of her mouth."
+F-100 — DEFECT — CLOSED (1.4-d). §11, both halves. The Appendix C addition and its 1.0 pointer landed without a log line, and the header hash stayed at 1.4-c across three amendments. Class: a change made without its own record. Logs amended and hash bumped to 1.4-d.
+F-101 — DEFECT — CLOSED (1.3). m-01 1.1 pass: the file had no header, freeze record or slot table, the paste then dropped the whole tail from ANATOMY down, and the register went unwritten in the same pass. All three closed together — header, FREEZE and SLOTS added at 1.3, and the register written in the same pass. Tail reconstructed at 1.5; not verbatim.
+F-102 — DEFECT — CLOSED (1.5-b). 1A PASS/FAIL GATE. The created-performer gate was truncated mid-sentence at "judged at full size against the written", so the clause governing created performers had no predicate. Restored with the on-spec gate and the single-miss rule.
+F-103 — DEFECT — CLOSED (1.5-b). 1A. LIKENESS and RETROACTIVITY stood as bare headings with no body, so the heading pointed at nothing. Both bodies restored.
+F-104 — DEFECT — CLOSED (1.5-b). Part A–D banners and both PAIRED WITH lines. The banners still read "CRAFT — 1.4 — PART x of D" at 1.5-a, and the pair lines survived the collapse of the pair. All six corrected.
+F-105 — DEFECT — CLOSED (1.5). Register, F-101. The entry was truncated mid-sentence and cited a version, 1.1-b, that never existed. Tail written, citation moved to the version the fix actually landed at.
+F-106 — DEFECT — CLOSED (1.5-a). 6.1. SILENT-VOCAL: a beat carrying a non-verbal vocal takes no line and is marked at the beat sheet, with the mid-clip "Oh God" as the canonical instance and a stated duration floor.
+F-107 — DEFECT — CLOSED (1.5-a). 7.4. ARCH FRAME: the orgasm arch gets its own wider frame with a ceiling band and its own start frame, and the arch is stated to stay inside it.
+F-108 — DEFECT — CLOSED (1.5-a). 7.7. AFTERMATH: sequence fixed, camera locked and wide, full weight down, four segments, no action performed.
+F-109 — DEFECT — CLOSED (1.5-a). 6.5. CLOSER AIR: three seconds of SILENT-VOCAL air behind a closer; a segment may not end on the closer's own cut.
+F-110 — DEFECT — CLOSED (1.5-a). 7.8. ORGASM ARCH as its own beat sequence: three beats, spine-only motion, hips seated, one vocal across the sequence.
+F-111 — DEFECT — CLOSED (1.3). m-01 PHYSICAL. The spec carried no voice, so register was left to the writer each chapter and the moan and scream behaviour drifted. VOICE written: low for the frame, light smoker's grain, consonants soft, moans starting low and staying low, the scream held 3s or longer and breaking to breath rather than tapering.
+F-112 — DEFECT — CLOSED (1.3). m-01 READS AS. No fixed close existed, so the closer was improvised per chapter and the name's single use drifted. CLOSER — FIXED written: "Now it's your turn, Howard," low and unhurried on the last half-second, eyes to camera, and no other line in the scene using his name.
+F-113 — DEFECT — CLOSED (1.5-b). EOF. A bad delete at 1.5-a took the file's tail — 6.1 SILENT-VOCAL, 6.5 CLOSER AIR, 7.7, 7.8 and the 1.5 log entry — leaving the file 504 lines against 564. Restored whole at 1.5-b.
+F-114 — DEFECT — CLOSED. Process §4. A log entry landed out of order against the sequence, so the log read as though a later change preceded an earlier one. Closed by reordering. Version UNVERIFIED.
+F-115 — DEFECT — OPEN. m-01 PHYSICAL. The frozen frame #1 contradicts the spec on three counts: tattoos, nipple barbells, hair colour. Tattoos ruled tolerated for this performer on the ground that production outranks them, with the general rule restored in craft; barbells ruled a failure, carried as a build negative and the frame marked accepted-with-fault; hair colour still open — copper against "never ginger" is the frame's own reading to settle. Not closed by the retouch of #1 until this entry says so.
+F-116 — DEFECT — OPEN. m-01 GENERATION PLAN, step 3 the seam. Set structure sits inside the model spec: the canonical set, its expressions and its anatomy states are written as plan steps rather than as a reusable template, so a second model would duplicate all of it. Splits to a template file at the second model; step 3 is where the cut runs.
+
+F-117 — DEFECT — OPEN. C7. CANNOT ASSESS has no rule and is being read as a pass — a marks row cleared on a frame with both forearms and both nipples out of frame, a tattoo passed on a frame that could not show it. CANNOT ASSESS is not a pass: the row fails, and the frame is re-cropped to include the mark or the mark assessed on a frame that shows it.
+F-118 — DEFECT — OPEN. 2A step 8. Nothing reconciles a mark arriving inside the accepted frame; found after material exists, the only options left are a full retouch or an inconsistency. At freeze every visible mark in the frame is retouched out before the set is built, or written into the spec at that moment.
+F-119 — DEFECT — OPEN. A4. "Edit models redraw, they do not part it" is scoped to the vulva, yet every edit pass on #1 has moved the jaw, the eye size and the nose. A4 generalises with the vulva kept as its instance; a frozen face is retouched for surface only and identity is re-checked at full size after any edit.
+F-120 — DEFECT — OPEN. 1A #1. "Nothing below the collarbones" is unenforceable as a generation instruction; five consecutive failures across two engines resolved to chest in frame. The line becomes a post-crop at the clavicle, cut named.
+F-121 — DEFECT — OPEN. 2A step 4. "Seed-lock it" has no meaning for a candidate grabbed from a run. Where the candidate is a grab, the stored frame plus the start and end frames are the lock, and the run is deleted only after all three are saved.
+F-122 — DEFECT — OPEN. 1A. Nothing requires the five slots to carry one face, so a set assembled from five different women passes as complete. Face-consistency check at assembly, #1 arbiter.
+F-123 — DEFECT — OPEN. 1A #3. "Areolae small and pink" has no measure, so a large puffy areola passes on colour alone. Relative mark: areola against nipple, areola against breast width.
+F-124 — DEFECT — OPEN. 1A #3. Collarbone-to-underboob is stated and unenforced; a frame running chin to navel passes and carries the mouth into a slot that must not carry the face. The crop is a failure condition, not a note.
+F-125 — DEFECT — OPEN. 1A #4. The slot names limb length and nothing else; two candidates disagreeing on hips, stance and thigh mass have no arbiter. Proportion and stance both carry marks, and stance breaks a tie.
+F-126 — DEFECT — OPEN. 1A #2. "30-45 degrees" has no failure mark at either end; a near-profile at eighty and a near-frontal at fifteen both pass as three-quarter. Outside 25-50 the frame fails the slot.
+F-127 — DEFECT — OPEN. 1A/1B. Where a face reference and a body reference disagree on skin tone, nothing says which wins, so the body reference wins by default and drags a pale-cool face warm. The face reference owns tone; the body reference owns build only and its tone is discounted.
+F-128 — DEFECT — OPEN. 1A #5. Labia length without character lets two irreconcilable frames both pass — smooth and thin against frilly and corrugated. Character is named in the intake and the performer spec names which is canonical.
+F-129 — DEFECT — OPEN. 1A. The cock is a fixed asset in every chapter with no slot, no framing, no count and no rule against a second source carrying it. His asset takes a slot: side profile, dorsal, head close-up, on the set's ground and light.
+F-130 — DEFECT — OPEN. 1A. No hands are described and no slot carries them, though the load test needs a hand and the hand rule depends on one. A hand frame is a load-test fixture.
+F-131 — DEFECT — CLOSED (1.8). B3, B7, §8. B3 fixes a cone and B7 a thread with neither carrying a proportion, and §8 wants strands tapering downward while the fluid reference tapers upward. B3 gains a cone proportion against her face width, B7 a thread proportion against the landed mass, and §8's taper is corrected to B1 so it runs along the flight rather than down.
+F-132 — DEFECT — OPEN. sop §8. Register entries are one long line and truncate on paste, three times in one session. One entry per pass, broken at the sentence, and the last three words of the final line checked before commit.
+F-133 — DEFECT — CLOSED (1.8). Rebuild list. Craft calls the list the source of truth and has the assistant maintain it, but no file exists, so it lives in chat and dies with the chat. The list becomes a store file, rebuild.md, cited from craft 0 and 2B. Landed: rebuild.md created, cited at 0, 0B, 0A, 1A and 2B, with the 2B line carrying the duty to enter a pass before it runs.
+F-134 — DEFECT — OPEN. m-01, F-115. The retouch of #1 cannot close F-115 on its own; the entry says so. m-01 1.4 carries the tattoo tolerance, the forearm marks as a pass criterion, the hair settled to the frame's reading, and #1 accepted-with-fault. F-115 closes against m-01 1.4 by citation, not against the retouch.
+
+COVERAGE. Thirty-nine numbers are dead in production — F-07 F-08 F-13 F-15 F-16 F-17 and F-28 to F-60 — and five are reconstructions, F-101's tail among them. F-01 to F-08 are second-hand. The register held no store file until 1.2 and was recoverable only from a production chat session summary; it is a store file now, and it is quoted rather than a chat. F-09 to F-12 are re-confirmed or re-worded by the chief before any verbatim quote. The hole from F-101 to F-116 was closed at 1.5; F-102 to F-114 were each read back from a commit before entry, and F-115 and F-116 stand open. Corrected at F-97.
