@@ -70,6 +70,8 @@ Full compositions are montage; one defining composition only.
 
 CAMERA-AS-LAW. Camera declared in a block before any action; locked or explicitly moving. Default: no cut, no second angle, no change of distance. If the shot cannot survive a locked camera, it is two shots.
 
+F-135 — DEFECT — OPEN. Pointer 1C, camera-as-law. On a rotation beat the camera travels with the subject, so the body turns under a moving lens and the near surface never comes round to the edge. Three consecutive passes stalled at thirty to forty-five degrees with the near areola still facing the lens, and the one pass where the camera was pushed over-rotated past eighty. The turn is stated against a room-locked camera: background fixed, tripod still, the subject rotating under it, and the destination named as a clock position rather than a direction.
+
 ORIENTATION. Any anatomy with an axis gets an explicit orientation paragraph before the beats, naming the visible surface and the fault. Wording cannot rotate a supplied frame; it stops drift once the frame is right.
 
 HAND RULE. Where a hand does work: it never stops, state the travel path, state the pace, and "never squeezes, never holds still". Stillness reads as squeeze and kills the action.
