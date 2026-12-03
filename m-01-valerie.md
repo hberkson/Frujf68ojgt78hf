@@ -1,5 +1,5 @@
-VERSION: 1.2
-HASH: m01-1.2-a
+VERSION: 1.3
+HASH: m01-1.3-a
 
 # M-01 — VALERIE
 
