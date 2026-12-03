@@ -443,7 +443,7 @@ B1 Emission: origin is the slit at the tip; each pulse begins at the tip and tra
 
 B2 Cadence: pulses at a stated interval, one every one to two seconds, each fired by a hand stroke. Air between them is mandatory. The count is fixed and small.
 
-B3 Angle within an upward cone (read with B8): all pulses live inside a narrow cone angled upward from the tip, about thirty degrees wide, centred on her face. Inside it each pulse takes its own line — one flat, one steeper, one across. The cone keeps the flight upward; variation stops them reading as clones.
+B3 Angle within an upward cone (read with B8): all pulses live inside a narrow cone angled upward from the tip, about thirty degrees wide, centred on her face and closing to no wider than her face at the target — a pulse landing past the cheek line means the cone is too wide. Inside it each pulse takes its own line — one flat, one steeper, one across. The cone keeps the flight upward; variation stops them reading as clones.
 
 B4 Range: short. Tip three to six inches from target; the cord covers it fast. Long range loses force and turns to fall.
 
