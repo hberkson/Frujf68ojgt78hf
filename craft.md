@@ -431,6 +431,8 @@ A3 Tone and reference trade: Tone is the brightest element stated as an absolute
 
 A4 Edit discipline — general, the vulva as its instance: edit models redraw, they do not part and they do not preserve. Every edit pass moves structure — the jaw, the eye size, the nose — so an edit is never used to create the thing being judged. Never use an edit pass for a vulva end frame; grab from a run, because a grab off a good run beat stills. On a frozen face, retouch for surface only — tone, dust, a stray hair, a mark taken out at 2A step 4 — and re-check identity at full size against the frozen face after any edit.
 
+A5 Long labia are a reference property, never a description one: verbal builds cannot hold them, and the failure arrives whole whatever the wording, the length stated or the engine used. The signature is fixed — the lips run long and frill, part away from the seam, saturate pink and read as a wad on the front. Description holds a compact closed vulva and nothing longer. Where the spec names long lips, the frame comes off a reference or a run grab, never an edit chain and never description; where no reference carries them, build the frame once and the frame becomes the spec.
+
 APPENDIX B — FLUID
 
 B1 Emission: origin is the slit at the tip; each pulse begins at the tip and travels away; tip lifted and held lifted throughout — always upward, never drops. No pre-emission bead, drip or ooze before the first pulse.
