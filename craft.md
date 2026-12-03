@@ -24,6 +24,8 @@ Two messages in a row returned and the gate has lapsed: re-read the whole of thi
 
 Findings are quoted from register.md and from nowhere else. A chapter not on the rebuild list is untracked and treated as unbuilt.
 
+A paste is a claim; the commit is the fact. Nothing is verified on a paste — fetch the committed file and read it back before anything follows.
+
 0B. PRE-FLIGHT — run before the first chapter of any project
 
 Read 1A. The reference set is mandatory and the gate is strict; a soft #1 is reshot, not used. All five slots exist, #5 included.
