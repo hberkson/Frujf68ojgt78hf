@@ -41,3 +41,17 @@ Open held calls
 None outstanding. The two from the last pass were both answered by landing: the boundary line stays in the rebuild header, and 2B carries the duty line. Do not reopen either.
 
 Say the word and I will land this as handoff.md in the repo so it survives the chat, or hand the text straight to the next chief.
+
+CH-ORG-01 TAIL — beat map. 36s new, about 51 with the existing 15s. The 15s stays as climb and onset, unres shot. The join sits on the reversal where the thrust-build breaks into the arch.
+
+- ORGASM, 10s — 7.4, hands planted, camera low and tilted up, framed hips to above the head so the arch stays inside the frame. Her back arches hard, the chest drives up into the lens, the breasts carried high by the arch and not by the hands, head back. She screams — sustained, breaking into breath at the end of the beat. No line on this beat; the scream is the line. The 10s absorbs the arch hold: tremor at the top from 6.5s, the scream thinning out, hands still planted, head may leave the top of frame for a moment but must come back before the cut.
+- HYPERSENSITIVITY, 7s — she flinches down onto him, one hand flat on his chest, pulls half off. "Too much — wait."
+- EXHAUSTION, 6s — camera up and wide. Collapse onto his chest, full weight, still. Breathing only.
+- GRATITUDE, 5s — head turns, hand to his jaw. "Thank you."
+- CLOSER, 5s plus 3s air — head lifts, eyes to him. "Now it's your turn, Howard." Four-second floor, three seconds of nothing behind it.
+
+SILENCE RULE: the orgasm beat carries no dialogue and that is legal — beats minus one, so silent beats are inside budget, and a scream written as a line would get clipped to nothing.
+
+SEGMENT 1 VOID — the 10s orgasm arch segment was issued without a verdict line. A run issued without a verdict line is void even if the output is good. Re-issued after the retouch of #1.
+
+RETOUCH #1 — hair to a single copper-gold, gloss off, face held.
