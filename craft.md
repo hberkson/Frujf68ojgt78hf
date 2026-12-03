@@ -156,7 +156,7 @@ ARCHETYPES: a cool, angular performer needs "not doll-like, strong jaw, thin upp
 5. Build the canonical set from the frozen face: front, both three-quarters, both profiles, back; expressions neutral, smile, parted lips, eyes up, eyes closed; anatomy states closed standing, seated splay, open, interior, mons, hood.
 6. Lock one background and one key light across the whole set.
 7. Load test: a hard frame with a hand in it, motion, a tight crop. Drift means the set is thin — return to 5, not to a new face.
-8. Register the spec as the identity definition and the set as the 1A slot.
+8. Register the spec as the identity definition and the set as the 1A slot. Registration requires the Marks line complete — no mark present in the set goes unregistered.
 
 Never re-blend or re-derive a frozen face. A second model is an addition to the roster, never a redesign of the first.
 
