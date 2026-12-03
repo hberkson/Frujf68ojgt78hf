@@ -88,7 +88,7 @@ THE LAST FRAME IS NOT A REFERENCE. It is a continuity aid, and it inherits drift
 
 1A. REFERENCE SET — REQUIRED BEFORE CHAPTER ONE
 
-No chapter generates until the full set exists and passes. Five images per performer, each with one job:
+No chapter generates until the full set exists and passes. Seven images, each with one job — five of her, then his asset and the hand:
 
 #1 Face + hair — PRIMARY IDENTITY. Head and shoulders. Hair silhouette included. Post-crop at the clavicle — the cut named and the frame cropped there, not asked for; nothing below the collarbones survives the crop.
 #2 Three-quarter, mid-body — build, skin tone, shoulder width. Waist up, turned 30-45 degrees. The band is 25-50 and outside it the frame fails the slot — a near-profile at eighty and a near-frontal at fifteen both read as three-quarter to a generous eye, and both are wrong.
