@@ -549,6 +549,8 @@ Known failure classes to watch for on every read:
 
 1.4 — no Process change of its own. 0A VERIFY LANDED widens to name the contents API and the blob page as landing evidence; 0A FILE EXTENSION records that a UI rename exists; 0 pre-flight reads Appendices A, B and C with the money shot config. F-18, F-22 and F-100 close. 1.4-c adds the whitespace leg to 0A VERIFY LANDED; 1.4-d reads Appendix C at 0 pre-flight. Pairs with Craft 1.4.
   1.3 — 0A gains the write-path and verify-landed rules. Closes F-04, F-05, F-06. 0 pre-flight requires all five slots and a stated grooming line. No other change.
+  1.5-b — no Process change of its own. The Process tail and this log were truncated at 1.5-a and are restored here (F-113). F-11 and F-12 close. Pairs with Craft 1.5-b.
+  
   1.2 — Process half of the #5 addition; no Process change of its own. Never committed, carried into 1.3.
   1.1 — first Process cut. Carries pre-flight, the pin rule, the rebuild list, the rebuild protocol and the defect register. Pairs with Craft 1.1.
   
