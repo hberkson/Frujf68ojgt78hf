@@ -39,6 +39,8 @@ Paste is the write path. No automated write exists and no in-chat page has lande
 
 6. VERIFY LANDED
 
+A paste is a claim; the commit is the fact. Nothing is verified on a paste — fetch the committed file and read it back before anything follows.
+
 Fetch the file and confirm version and hash before the next job. Never brief the next version on an unverified baseline.
 
 A fetch that returns the file counts as landed — blob page, contents API or raw alike. Structure is confirmed on the blob page, whitespace on the compare patch.
