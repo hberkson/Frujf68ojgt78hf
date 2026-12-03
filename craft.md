@@ -1,5 +1,5 @@
-VERSION: 1.7-b
-HASH: craft-1.7-b
+VERSION: 1.8
+HASH: craft-1.8
 CRAFT — 1.7-b — PART A (§0–§2)
 CRAFT ONLY. PROCESS is split out; the pin rule, the write path and verify-landed live in sop-chief.md. Nothing starts until this file is whole.
 PREVIOUS.MD RETIRED. current.md stands as the prev until the first change after this file's first expression; craftprev.md takes over from there. The header inside the file is the identity.
