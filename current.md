@@ -464,3 +464,41 @@ FILE EXTENSION. Store files may carry .md or .mf. Try both. A 404 on one extensi
 1. THE REBUILD LIST
 
 The assistant maintains it. The user does not. It is the running record of every chapter built, what it was built from, and what it is waiting on.
+
+Each chapter gets a line at creation. The line carries: chapter number, zone, engine used, whether the frame came from the set or a last-frame chain, and status — draft, rebuilt, or blocked.
+
+A chapter built on an overridden engine gets the override recorded on its line with the reason and which trigger (CRAFT 1A) was used.
+
+A chapter built on a superseded reference set gets flagged and re-checked, not assumed — see RETROACTIVITY in CRAFT 1A.
+
+The list is the source of truth for what still needs a 1080 pass. A chapter not on the list is not tracked and is treated as unbuilt.
+
+2. THE REBUILD PROTOCOL
+
+Draft at 720p. Rebuild at 1080p only from a rebuilt frame set — the start frame regenerated from the original references, not from the 720p output.
+
+On a 1080 pass, the dropped 720p line is reinstated WITH its 6.1 floor: the line returns and the beat grows to hold it.
+
+Every 1080 pass carries a per-chapter face check against the current set. A pass that fails the face check is rebuilt; one that passes is left alone.
+
+Never rebuild a whole series because one chapter failed. Rebuild the chapter.
+
+3. DEFECT REGISTER
+
+Numbered findings, not prose. Each carries: ID, version, section, what is wrong, status. Open findings ride to the next version or are closed with a fix.
+
+Known failure classes to watch for on every read:
+- A rule that contradicts another rule.
+- A cross-reference that does not resolve.
+- A reinstated 1080 line re-clipped because the floor was dropped with it.
+- A gate applied to the wrong thing (e.g. a reference-sharpness test applied to a rendered chapter).
+- A record marked reconstructed and later quoted as verbatim.
+- A reference slot added to 1A and left out of the intake, the pre-flight or the prompt rules.
+
+4. VERSION LOG
+
+1.4 — no Process change of its own. 0A VERIFY LANDED widens to name the contents API and the blob page as landing evidence; 0A FILE EXTENSION records that a UI rename exists; 0 pre-flight reads Appendices A, B and C with the money shot config. F-18, F-22 and F-100 close. 1.4-c adds the whitespace leg to 0A VERIFY LANDED; 1.4-d reads Appendix C at 0 pre-flight. Pairs with Craft 1.4.
+  1.3 — 0A gains the write-path and verify-landed rules. Closes F-04, F-05, F-06. 0 pre-flight requires all five slots and a stated grooming line. No other change.
+  1.2 — Process half of the #5 addition; no Process change of its own. Never committed, carried into 1.3.
+  1.1 — first Process cut. Carries pre-flight, the pin rule, the rebuild list, the rebuild protocol and the defect register. Pairs with Craft 1.1.
+  
