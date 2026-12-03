@@ -69,8 +69,6 @@ Underneath: teddy, French-cut knickers.
 
 No jewellery except possibly a plain chain. No watch.
 
-
-
 ## NEVER
 
 Tattoos, tan, platinum blonde, ginger, severe or gaunt face, small pale areolae, thick waist, glossed or plastic skin, clustered or facial piercing, nipple bars, bush.
