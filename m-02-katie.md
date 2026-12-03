@@ -62,6 +62,8 @@ Nipple in profile: 28 px on a 120 px projection, so about 0.23 of projection —
 
 Set is wide with a broad flat sternum plane between the breasts. C cup on that base.
 
+Nipple length has no ratio and swings between stub and spike. "Long" alone is licence and the engine will double it; "no longer than the areola is wide" alone collapses it to a stub sunk in a swollen areola. The lock is a band with a floor and a ceiling: the nipple projects between a third and a half of the areola's width. The stub frames sat under a fifth, the spikes at more than one.
+
 Tone: pale pink-grey, matte, barely deeper than the skin. The interior the palest lit surface, the labia the darker contrast either side.
 
 ## WARDROBE — BASELINE
