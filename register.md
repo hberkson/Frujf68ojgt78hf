@@ -11,7 +11,7 @@ STATUS INDEX
 Dead numbers keep their slot and are never reused.
 RECONSTRUCTED entries may not be quoted verbatim until re-confirmed.
 
-F-01 — DEFECT — CLOSED (content). previous.md empty; no outgoing version held.
+F-01 — DEFECT — CLOSED (content). previous.md was empty at 1.1 and no outgoing version was held. previous.md has carried the outgoing slot since 1.3; as of this revision it holds 1.4-c, with 1.3 at previous2.md. Corrected at 1.2.
 F-02 — DEFECT — CLOSED (1.1 repair). current.md truncated at two thirds of Craft, §2–§5A absent.
 F-03 — DEFECT — CLOSED (1.1 repair). Craft §11 tail truncated in the same write. Inferred from the 1.1 log.
 F-04 — DEFECT — CLOSED (1.3 write). The token-driven in-chat write page never landed a write.
