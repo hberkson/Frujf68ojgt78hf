@@ -90,7 +90,7 @@ THE LAST FRAME IS NOT A REFERENCE. It is a continuity aid, and it inherits drift
 
 No chapter generates until the full set exists and passes. Five images per performer, each with one job:
 
-#1 Face + hair — PRIMARY IDENTITY. Head and shoulders. Hair silhouette included. Nothing below the collarbones.
+#1 Face + hair — PRIMARY IDENTITY. Head and shoulders. Hair silhouette included. Post-crop at the clavicle — the cut named and the frame cropped there, not asked for; nothing below the collarbones survives the crop.
 #2 Three-quarter, mid-body — build, skin tone, shoulder width. Waist up, turned 30-45 degrees.
 #3 Chest close-up — size, shape, spacing, areolae. Collarbone to underboob.
 #4 Full body — proportion, limb length. Standing, front-on, feet in frame.
