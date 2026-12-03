@@ -56,7 +56,7 @@ No jewellery. No watch.
 
 ## NEVER
 
-Tan or warm skin, platinum or white hair, dark eyes, doll face, gaunt or hollow face, heavy thigh, thick waist, moles, tattoos, piercings, stubble or shadow on the mons, full or corrugated labia, open seam, dark or large areolae, upper-pole fullness, large breasts, glossed or plastic skin, freckles below the chest.
+Tan or warm skin, platinum or white hair, dark eyes, doll face, gaunt or hollow face, heavy thigh, thick waist, moles, tattoos, piercings, patchy stubble or stubble shadow on the mons, full or corrugated labia, open seam, dark or large areolae, upper-pole fullness, large breasts, glossed or plastic skin, freckles below the chest.
 
 ## READS AS
 
