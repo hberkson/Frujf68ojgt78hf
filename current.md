@@ -14,7 +14,7 @@ CHAINING HAS A CEILING. The previous chapter's last frame carries staging, pose 
 
 1.0 FIXED RULES
 
-Full-size viewing before any verdict.
+Full-size viewing before any verdict. See Appendix C.
 Every delete rendered before the list is final.
 Renders in a text-free message.
 Images and text never share a message.
