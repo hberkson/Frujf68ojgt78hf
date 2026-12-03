@@ -200,6 +200,8 @@ Reusable by design, but not paste-ready. Re-voice every borrowed line to the per
   Lines per chapter: the beats minus one. A 10-beat chapter carries about 9 spoken beats, not 20.
   Never: a line spanning a camera cut, a line over an action beat, two lines back to back with no action between.
 
+SILENT-VOCAL: a beat carrying a non-verbal vocal takes NO line and is marked SILENT-VOCAL at the beat sheet. A scream, a long moan or a held breath is the beat's content and is never also given a line — the mid-clip "Oh God" at 6.4 is the canonical instance. A SILENT-VOCAL beat does not count against beats-minus-one, but it takes a stated duration like any other: 2s floor, longer for a held breath. Below the floor, cut the vocal, don't squeeze the beat.
+
 RELAXATIONS: the reveal (5A) runs to 8 words. Any other beat that proves it needs more on the logged evidence gets a named exception here — never a global raise. The default stays 6.
 
 LINE COMPLETION — the model clips a line it has no time to finish. Three rules, non-negotiable:
