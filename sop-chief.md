@@ -1,5 +1,5 @@
-VERSION: 1.1
-HASH: sop-1.1-a
+VERSION: 1.2
+HASH: sop-1.2-a
 SOP — CHIEF. Chief-side only. Production never reads this file; anything production must obey lives in craft.md.
 CRAFT IS UPSTREAM. This file points at craft for wording and never restates it. Where a sentence appears in both, craft's version is live.
 
