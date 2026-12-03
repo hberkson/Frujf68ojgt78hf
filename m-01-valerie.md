@@ -35,6 +35,10 @@ profile / back — near-profile back frame — DRAFT — one side only
 
 5a — rotated vulva close-up — SUPPLEMENT — never replaces 5b
 
+#6a — standing spread, hip height, straight-on — DRAFT — lips held apart with two fingers, pale interior, mons in frame
+
+#6b — standing spread, camera on the boards looking up — PENDING — throat at the top edge, chin out, feet flanking the lens
+
 His asset — cock, hard flash on black — HELD — needs a profile and a head close-up, and the set's ground and light
 
 ## PHYSICAL
