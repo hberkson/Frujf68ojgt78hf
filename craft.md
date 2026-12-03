@@ -163,11 +163,10 @@ ARCHETYPES: a cool, angular performer needs "not doll-like, strong jaw, thin upp
 4. Reconcile the marks, then accept one. Every mark visible in the candidate — tattoo, piercing, mole, scar — is either retouched out before it is accepted, or written into the spec's Marks line (2) at that moment; a candidate is not accepted until one of the two has happened. Then lock it: seed-lock a generated candidate; where the candidate is a grab, the stored frame plus its start and end frames are the lock, and the run is deleted only after all three are saved. Freeze — from here the face is a reference, not a work in progress.
 5. Build the canonical set from the frozen face: front, both three-quarters, both profiles, back; expressions neutral, smile, parted lips, eyes up, eyes closed; anatomy states closed standing, seated splay, open, interior, mons, hood.
 6. Lock one background and one key light across the whole set.
-7. Load test: a hard frame with a hand in it, motion, a tight crop. Drift means the set is thin — return to 5, not to a new face.
+7. Load test: the #7 hand frame, in motion, tight crop. Drift means the set is thin — return to 5, not to a new face.
 8. Register the spec as the identity definition and the set as the 1A slot. Registration requires the Marks line complete — no mark present in the set goes unregistered.
 
-Never re-blend or re-derive a frozen face. A second model is an addition to the roster, never a redesign of the first.
-
+Never re-blend or re-derive a frozen face. A second model is an addition to the roster, never a redesign of the first.7. Load test: the #7 hand frame, in motion, tight crop. Drift means the set is thin — return to 5, not to a new face.
 2B. REBUILD PROTOCOL — 1080
 
 Draft at 720p. Rebuild at 1080p only from a rebuilt frame set — the start frame regenerated from the original references, not from the 720p output.
