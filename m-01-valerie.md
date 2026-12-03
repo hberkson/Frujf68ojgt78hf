@@ -1,5 +1,5 @@
-VERSION: 1.1
-HASH: m01-1.1-b
+VERSION: 1.2
+HASH: m01-1.2-a
 
 # M-01 — VALERIE
 
@@ -13,7 +13,7 @@ Frozen 2026-12-03. #1 accepted from a 5s Wan 3.0 image-to-video run — start fr
 
 Seed-lock does not apply to a grab. The stored frame plus the start and end frames are the lock; the run is deleted only once all three are saved.
 
-Accepted against the spec as it stood, not against a corrected spec. Where the frame and the spec disagree, the spec moves.
+Accepted against the spec as it stood, not against a corrected spec. Where the frame and the spec disagree, the spec moves. The 1.2 corrections are that movement, made against the frozen frame and the set.
 
 ## SLOTS — 1A
 
@@ -35,23 +35,29 @@ profile / back — near-profile back frame — DRAFT — one side only
 
 5a — rotated vulva close-up — SUPPLEMENT — never replaces 5b
 
-His asset — cock, hard flash on black — HELD — needs a profile and a head close-up
+His asset — cock, hard flash on black — HELD — needs a profile and a head close-up, and the set's ground and light
 
 ## PHYSICAL
 
-5'4", 34-26-34, small C cup. Athletic and muscular but clearly feminine — tone in the thighs, stomach and shoulders, never hard or sinewy. Legs long and shapely in proportion to the height. Compact, slim, tapered waist.
+5'4", 34-26-34, small C cup. Athletic and muscular but clearly feminine — tone in the thighs, stomach and shoulders. Soft sinew, not hard: the neck cords show and the clavicles are pronounced. Legs long and shapely in proportion to the height. Compact, slim, tapered waist.
 
-Pale skin, cool-toned, even, with visible texture and fine hair.
+Pale skin, cool-toned, even. Matte finish — texture and fine hair visible, no gloss, no shine on forehead, nose or shoulder.
 
-Strawberry blonde, long, thick, with a slight wave. Warm copper under the blonde, never brassy, never platinum.
+Heavy freckling across the nose, cheeks, forehead, chest and shoulders. A defining mark, not a variant: density does not swing between frames.
 
-Face: strong bone structure closer to Kayden than Heather — defined jaw, high cheekbones — but softened, not severe. Deep blue eyes. Full pink lips, naturally pink. Neck slightly long. Stands slightly toes-in.
+Strawberry blonde, long, thick, with a slight wave. The copper runs strong and reads copper-gold; never brassy, never platinum, never ginger.
 
-No piercings anywhere. No tattoos.
+Face: strong bone structure closer to Kayden than Heather — defined jaw, high cheekbones — but softened, not severe. Deep blue eyes. Full pink lips, naturally pink; in the frozen frame they read coral-pink, never red or terracotta. Neck slightly long. Stands slightly toes-in.
+
+Navel bar or small earrings only. No nipple bars, no clusters, nothing facial. No tattoos.
 
 ## ANATOMY
 
-Long inner labia, hanging and closed when standing, full hood, prominent mons. Pale interior. Heavy natural breasts, full on the underside with a soft drop. Areolae small and pink. Nipples short and pink — shorter than Kayden's.
+Long inner labia, hanging clear of the outer lips and corrugated. Naturally open: the seam holds at the top third and parts from mid-seam down, the canal showing at the fourchette. Full hood, prominent mons. Pale interior — the palest lit surface in the frame, with the labia the darker contrast either side.
+
+Grooming: shaved with a few days' regrowth. Short stubble on the mons and inner thighs, no bush.
+
+Heavy natural breasts, full on the underside with a soft drop, wide-set on a wide sternum. Areolae large, pink-brown, raised. Nipples short and pink.
 
 ## WARDROBE — BASELINE
 
@@ -63,17 +69,17 @@ No jewellery except possibly a plain chain. No watch.
 
 ## NEVER
 
-Piercings, tattoos, tan, platinum blonde, severe or gaunt face, hard sinew, wide dark areolae, thick waist.
+Tattoos, tan, platinum blonde, ginger, severe or gaunt face, small pale areolae, thick waist, glossed or plastic skin, clustered or facial piercing, nipple bars, bush.
 
 ## READS AS
 
-Mid-2000s Penthouse — glossy, studio-lit, warm, softly explicit. Not contemporary natural, not retro.
+Mid-2000s Penthouse — glossy, studio-lit, warm, softly explicit. Not contemporary natural, not retro. Warmth is in the light and the grade, never in a tan.
 
 ## GENERATION PLAN
 
 1. Batches 1-3: thirty candidates, judged against this spec at full size. No refining a favourite mid-batch.
 
-2. Accept one. Seed-lock. Freeze.
+2. Accept one. Seed-lock, or frame-and-pair lock where the candidate is a grab. Freeze.
 
 3. Canonical set: front, both three-quarters, both profiles, back. Expressions: neutral, smile, parted lips, eyes up, eyes closed. Anatomy states: closed standing, seated splay, open, interior, mons, hood.
 
@@ -83,6 +89,6 @@ Mid-2000s Penthouse — glossy, studio-lit, warm, softly explicit. Not contempor
 
 ## PASS CRITERIA
 
-Full size, against the spec, on all of: bone structure, eye colour, lip shape and colour, hair colour and length, bust shape, waist taper, labia length, absence of piercing and tattoo.
+Full size, against the spec, on all of: bone structure, eye colour, lip shape and colour, hair colour and length, freckle density, skin finish, bust shape, waist taper, labia length and character, grooming, and the piercing rule.
 
 Any single miss is a fail. A candidate that is beautiful and off-spec is a fail.
