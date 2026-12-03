@@ -22,8 +22,7 @@ Accepted against the spec as it stood. Where the frame and the spec disagree, th
 #2 — waist-up three-quarter — PENDING
 #3 — chest close-up, collarbone to underboob — PENDING — approved breast frames exist at torso scale, not at #3 scale
 #4 — full body, front, feet in — PENDING
-#5b — standing vulva, front-on — PENDING — video run in flight; reclining frames fail the pose
-5a — close-up supplement — HELD — never replaces 5b
+#5b — 5B-01, standing, front-on, low camera, thighs converging — FILLED — ACCEPTED — anatomy and grooming; lower-lip folds per 43, regrowth accepted
 #6 — not applicable, her asset only
 
 ## PHYSICAL
