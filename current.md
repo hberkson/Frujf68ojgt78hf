@@ -110,7 +110,7 @@ ARCHETYPES: a cool, angular performer needs "not doll-like, strong jaw, thin upp
 
 1. Write the spec (2) in full. No batch starts until it is complete.
 2. Generate wide — thirty candidates across three batches. Do not refine a favourite mid-batch.
-3. Judge every candidate at full size against the spec (Appendix C). Any single miss is a fail. A beautiful off-spec candidate is a fail.
+3. Judge every candidate at full size against the spec (Appendix C). Any single miss is a fail. A beautiful off-spec candidate is a fail but should be alerted for potential use in another project.
 4. Accept one. Seed-lock it. Freeze — from here the face is a reference, not a work in progress.
 5. Build the canonical set from the frozen face: front, both three-quarters, both profiles, back; expressions neutral, smile, parted lips, eyes up, eyes closed; anatomy states closed standing, seated splay, open, interior, mons, hood.
 6. Lock one background and one key light across the whole set.
