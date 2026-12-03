@@ -92,7 +92,7 @@ No chapter generates until the full set exists and passes. Five images per perfo
 
 #1 Face + hair — PRIMARY IDENTITY. Head and shoulders. Hair silhouette included. Post-crop at the clavicle — the cut named and the frame cropped there, not asked for; nothing below the collarbones survives the crop.
 #2 Three-quarter, mid-body — build, skin tone, shoulder width. Waist up, turned 30-45 degrees.
-#3 Chest close-up — size, shape, spacing, areolae. Collarbone to underboob.
+#3 Chest close-up — size, shape, spacing, areolae. Areola is measured relative, never by colour: areola against nipple diameter, and areola against the breast's width across. Collarbone to underboob.
 #4 Full body — proportion, limb length. Standing, front-on, feet in frame.
 #5 Vulva — anatomy and grooming. Two scales: 5b standing or kneeling, primary; 5a close-up, supplement.
 
