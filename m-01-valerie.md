@@ -51,6 +51,8 @@ Face: strong bone structure closer to Kayden than Heather — defined jaw, high 
 
 Navel bar or small earrings only. No nipple bars, no clusters, nothing facial. No tattoos.
 
+VOICE — low for the frame, light smoker's grain, close and unhurried. Consonants soft, vowels long, short sentences left to land. Moans start low and stay low. The scream is held 3s or longer, open throat, ragged at the top, breaking to breath rather than tapering.
+
 ## ANATOMY
 
 Long inner labia, hanging clear of the outer lips and corrugated. Naturally open: the seam holds at the top third and parts from mid-seam down, the canal showing at the fourchette. Full hood, prominent mons. Pale interior — the palest lit surface in the frame, with the labia the darker contrast either side.
