@@ -74,7 +74,9 @@ CREATED PERFORMER — FORK. Where the performer is authored rather than sourced,
 
 PROMPT RULES: label each by role — "the face from @Image1, the build from @Image2, the chest from @Image3, the vulva from @Image5." Never let one image carry more than its job.
 
-PASS/FAIL GATE: if image #1 is not sharp enough to read the jaw, eye spacing and lip shape at 100%, it fails and gets reshot. A soft face crop is worse than no crop. For a created performer the gate is on-spec instead: judged at full size against the written
+PASS/FAIL GATE (real performers): if image #1 is not sharp enough to read the jaw, eye spacing and lip shape at 100%, it fails and gets reshot. A soft face crop is worse than no crop.
+
+PASS/FAIL GATE (created performers): the gate is on-spec instead, judged at full size against the written spec (2). Any single miss is a fail; a beautiful off-spec frame is a fail.
 
 LIKENESS — CONDITIONAL, NOT DEFAULT (real performers only).
 
