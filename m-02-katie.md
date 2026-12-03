@@ -56,7 +56,11 @@ Colouring rule. Pale skin and very light blonde are mandatory. Gold is only allo
 
 Long inner labia, thin and smooth-edged, hanging past the outer lips and down between the thighs, the lower edge gathering into small soft folds rather than tapering clean. Held close, no bulk. Outer lips closed in a neat seam; inner tissue showing only in the bottom fifth of the seam, one small pale nub, oblique. Mons flat and unremarkable. Shaved with a few days' regrowth: even fine stipple over the mons and inner thighs, no patchiness, no stubble shadow.
 
-C cup on a long shallow base, wide-set on a broad sternum. Upper pole a straight slope with no fullness; apex low; all weight in the lower pole. Soft tissue, no implant shelf. Nipples long, narrow, tapered, angled down and out. Areolae small, pale pink, soft-edged, almost no ring.
+Base is long and shallow — root-to-fold about 150 px against only 120 px of forward projection, so the breast sits low and flat rather than hemispherical. Upper pole slopes almost straight off the collarbone with no fullness; the apex sits low on the base; the lower pole is full and rounds back in a long concave sweep to the chest wall. No implant shelf, soft tissue throughout.
+
+Nipple in profile: 28 px on a 120 px projection, so about 0.23 of projection — long, cylindrical, tapered to a point, angled slightly down and out. Areola pale pink, about two-thirds the nipple length in diameter, soft-edged, no demarcation.
+
+Set is wide with a broad flat sternum plane between the breasts. C cup on that base.
 
 Tone: pale pink-grey, matte, barely deeper than the skin. The interior the palest lit surface, the labia the darker contrast either side.
 
