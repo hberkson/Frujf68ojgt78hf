@@ -63,7 +63,7 @@ Two references, three at most.
 One job each.
 State what each must NOT give.
 Never let a second source carry a face.
-A reference cannot lighten anything — colour is lifted in the editor; the tone rule is A3.
+A reference cannot lighten anything — colour is lifted in the editor; the tone rule is A3. Where a face reference and a body reference disagree on skin tone, the face owns tone and the body's tone is discounted — the body reference is there to carry build. Unstated, the body wins by default and drags a pale-cool face warm.
 Full compositions are montage; one defining composition only.
 
 1C. CRAFT CONVENTIONS
