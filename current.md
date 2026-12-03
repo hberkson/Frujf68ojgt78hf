@@ -363,7 +363,7 @@ Facing her is the default. Back and ass shots are second loads only.
 CUM REALISM, NON-NEGOTIABLE:
   Thick, tacky, glossy, like warm gel. Faintly off-white, never bright white or milky.
   Blobs land raised on the skin. Strands taper DOWNWARD from the blobs.
-  Her mouth is EMPTY before the shot, to prevent it reading as the shot coming out of her.
+  Her mouth is EMPTY before the shot, so the load does not read as coming out of her mouth.
   A clear pre-cum bead at the start is the viscosity reference.
   Never: cream pie, bukkake, cum worked in and out of the mouth, bubble blowing.
 
