@@ -109,5 +109,7 @@ F-95 — DEFECT — OPEN. Pointer 7 — one standing set, reused and recorded, n
 F-96 — DEFECT — OPEN. Pointer 0 — warn before compaction, land everything, move chat, archive the old.
 F-97 — DEFECT — CLOSED (1.3 repair). COVERAGE falsified by the 1.2 rebuild: dead count stated as six against thirty-nine, and "Everything below F-09 is second-hand" against 69 landed entries. Rewritten at 1.3.
 F-98 — DEFECT — CLOSED (1.4 repair). The 1.3 COVERAGE replacement left the original terminal period in place behind the new line's own, doubling it at the foot. Corrected at 1.4.
+F-99 — DEFECT — CLOSED (1.4-d). §8. The empty-mouth line read "or to prevent it reading as coming out of her" — subject lost, clause ungrammatical. Rewritten to "so the load does not read as coming out of her mouth."
+F-100 — DEFECT — CLOSED (1.4-d). §11, both halves. The Appendix C addition and its 1.0 pointer landed without a log line, and the header hash stayed at 1.4-c across three amendments. Class: a change made without its own record. Logs amended and hash bumped to 1.4-d.
 
 COVERAGE. Thirty-nine numbers are dead in production — F-07 F-08 F-13 F-15 F-16 F-17 and F-28 to F-60 — and four are reconstructions. F-01 to F-08 are second-hand. The register held no store file until 1.2 and was recoverable only from a production chat session summary; it is a store file now, and it is quoted rather than a chat. F-09 to F-12 are re-confirmed or re-worded by the chief before any verbatim quote. Corrected at F-97.
