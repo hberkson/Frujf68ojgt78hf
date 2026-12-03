@@ -170,6 +170,8 @@ Never re-blend or re-derive a frozen face. A second model is an addition to the 
 
 2B. REBUILD PROTOCOL — 1080
 
+The list is rebuild.md; a 1080 pass is entered there before it runs, not after.
+
 Draft at 720p. Rebuild at 1080p only from a rebuilt frame set — the start frame regenerated from the original references, not from the 720p output.
 
 On a 1080 pass, the dropped 720p line is reinstated WITH its 6.1 floor: the line returns and the beat grows to hold it.
