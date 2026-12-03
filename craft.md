@@ -497,7 +497,7 @@ Facing her is the default. Back and ass shots are second loads only.
 5. Second load to her back or ass.
 
 CUM REALISM, NON-NEGOTIABLE:
-Thick, tacky, glossy, like warm gel. Faintly off-white, never bright white or milky.
+Blobs land raised on the skin. Strands hang from them and taper along the flight — thick where the mass sits, thinning toward the tip; the taper runs toward the origin, never down.
 Blobs land raised on the skin. Strands taper DOWNWARD from the blobs.
 Her mouth is EMPTY before the shot, so the load does not read as coming out of her mouth.
 A clear pre-cum bead at the start is the viscosity reference.
