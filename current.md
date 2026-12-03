@@ -470,10 +470,8 @@ BALANCE CHECK: a failed job refunds. If the balance does not move, the job did n
 
 ---
 
-PROCESS — 1.4
-The operational half. Pairs with CRAFT 1.4. Nothing here generates anything — it is the checklist, the rebuild list and the pin rule.
-
-PAIRED WITH: CRAFT 1.4. Matching version. Neither half runs without the other present.
+PROCESS — 1.5
+The operational half, a section of this file. Nothing here generates anything — it is the checklist, the rebuild list and the pin rule.
 
 0. PRE-FLIGHT — run before the first chapter of any project
 
