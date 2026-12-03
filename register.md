@@ -112,20 +112,20 @@ F-98 — DEFECT — CLOSED (1.4 repair). The 1.3 COVERAGE replacement left the o
 F-99 — DEFECT — CLOSED (1.4-d). §8. The empty-mouth line read "or to prevent it reading as coming out of her" — subject lost, clause ungrammatical. Rewritten to "so the load does not read as coming out of her mouth."
 F-100 — DEFECT — CLOSED (1.4-d). §11, both halves. The Appendix C addition and its 1.0 pointer landed without a log line, and the header hash stayed at 1.4-c across three amendments. Class: a change made without its own record. Logs amended and hash bumped to 1.4-d.
 F-101 — DEFECT — CLOSED (1.1-b). m-01 1.1 pass: the file had no header, freeze record or slot table, the paste then dropped the whole tail from ANATOMY down, and the register went unwritten in the same pass. All three closed together — header, FREEZE and SLOTS added at 1.1-b, and the register written in the same pass. Tail reconstructed at 1.5; not verbatim.
-F-102 truncated created-performer gate — closed
-F-103 bare LIKENESS and RETROACTIVITY headings — closed
-F-104 stale 1.4 part headers and PAIRED WITH — closed
-F-105 truncated F-101 entry citing a nonexistent 1.1-b — closed
-F-106 SILENT-VOCAL
-F-107 7.4 arch frame
-F-108 §7.7 aftermath
-F-109 6.5 closer air
-F-110 §7.8 arch sequence
-F-111 Valerie VOICE
-F-112 fixed closer
-F-113 EOF truncation at the bad delete — closed
-F-114 log order in the Process log — closed
-F-115 frozen frame contradicts the spec on tattoos, barbells, hair colour — open
-F-116 set structure inside the model spec — open
+F-102 — DEFECT — CLOSED (1.5-b). 1A PASS/FAIL GATE. The created-performer gate was truncated mid-sentence at "judged at full size against the written", so the clause governing created performers had no predicate. Restored with the on-spec gate and the single-miss rule.
+F-103 — DEFECT — CLOSED (1.5-b). 1A. LIKENESS and RETROACTIVITY stood as bare headings with no body, so the heading pointed at nothing. Both bodies restored.
+F-104 — DEFECT — CLOSED (1.5-b). Part A–D banners and both PAIRED WITH lines. The banners still read "CRAFT — 1.4 — PART x of D" at 1.5-a, and the pair lines survived the collapse of the pair. All six corrected.
+F-105 — DEFECT — CLOSED (1.5). Register, F-101. The entry was truncated mid-sentence and cited a version, 1.1-b, that never existed. Tail written, citation moved to the version the fix actually landed at.
+F-106 — DEFECT — CLOSED (1.5-a). 6.1. SILENT-VOCAL: a beat carrying a non-verbal vocal takes no line and is marked at the beat sheet, with the mid-clip "Oh God" as the canonical instance and a stated duration floor.
+F-107 — DEFECT — CLOSED (1.5-a). 7.4. ARCH FRAME: the orgasm arch gets its own wider frame with a ceiling band and its own start frame, and the arch is stated to stay inside it.
+F-108 — DEFECT — CLOSED (1.5-a). 7.7. AFTERMATH: sequence fixed, camera locked and wide, full weight down, four segments, no action performed.
+F-109 — DEFECT — CLOSED (1.5-a). 6.5. CLOSER AIR: three seconds of SILENT-VOCAL air behind a closer; a segment may not end on the closer's own cut.
+F-110 — DEFECT — CLOSED (1.5-a). 7.8. ORGASM ARCH as its own beat sequence: three beats, spine-only motion, hips seated, one vocal across the sequence.
+F-111 — DEFECT — CLOSED (1.3). m-01 PHYSICAL. The spec carried no voice, so register was left to the writer each chapter and the moan and scream behaviour drifted. VOICE written: low for the frame, light smoker's grain, consonants soft, moans starting low and staying low, the scream held 3s or longer and breaking to breath rather than tapering.
+F-112 — DEFECT — CLOSED (1.3). m-01 READS AS. No fixed close existed, so the closer was improvised per chapter and the name's single use drifted. CLOSER — FIXED written: "Now it's your turn, Howard," low and unhurried on the last half-second, eyes to camera, and no other line in the scene using his name.
+F-113 — DEFECT — CLOSED (1.5-b). EOF. A bad delete at 1.5-a took the file's tail — 6.1 SILENT-VOCAL, 6.5 CLOSER AIR, 7.7, 7.8 and the 1.5 log entry — leaving the file 504 lines against 564. Restored whole at 1.5-b.
+F-114 — DEFECT — CLOSED. Process §4. A log entry landed out of order against the sequence, so the log read as though a later change preceded an earlier one. Closed by reordering. Version UNVERIFIED.
+F-115 — DEFECT — OPEN. m-01 PHYSICAL. The frozen frame #1 contradicts the spec on three counts: tattoos, nipple barbells, hair colour. Tattoos ruled tolerated for this performer on the ground that production outranks them, with the general rule restored in craft; barbells ruled a failure, carried as a build negative and the frame marked accepted-with-fault; hair colour still open — copper against "never ginger" is the frame's own reading to settle. Not closed by the retouch of #1 until this entry says so.
+F-116 — DEFECT — OPEN. m-01 GENERATION PLAN, step 3 the seam. Set structure sits inside the model spec: the canonical set, its expressions and its anatomy states are written as plan steps rather than as a reusable template, so a second model would duplicate all of it. Splits to a template file at the second model; step 3 is where the cut runs.
 
-COVERAGE. Thirty-nine numbers are dead in production — F-07 F-08 F-13 F-15 F-16 F-17 and F-28 to F-60 — and four are reconstructions. F-01 to F-08 are second-hand. The register held no store file until 1.2 and was recoverable only from a production chat session summary; it is a store file now, and it is quoted rather than a chat. F-09 to F-12 are re-confirmed or re-worded by the chief before any verbatim quote. Corrected at F-97.
+COVERAGE. Thirty-nine numbers are dead in production — F-07 F-08 F-13 F-15 F-16 F-17 and F-28 to F-60 — and five are reconstructions, F-101's tail among them. F-01 to F-08 are second-hand. The register held no store file until 1.2 and was recoverable only from a production chat session summary; it is a store file now, and it is quoted rather than a chat. F-09 to F-12 are re-confirmed or re-worded by the chief before any verbatim quote. The hole from F-101 to F-116 was closed at 1.5; F-102 to F-114 were each read back from a commit before entry, and F-115 and F-116 stand open. Corrected at F-97.
