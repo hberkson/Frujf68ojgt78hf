@@ -41,6 +41,13 @@ Money shot config chosen and the empty-mouth / pre-cum bead checked in the start
 Line budget respected — beats minus one, no line over 6 words except the reveal.
 
 CHAINING HAS A CEILING. The previous chapter's last frame carries staging, pose continuity, furniture height and lighting only. Identity, build, chest, skin and proportion re-derive from the reference set every chapter (1A). A frame that matches the last one perfectly and drifts the woman is a failed frame. If the two disagree, the reference set wins.
+
+1.0 FIXED RULES
+
+Full-size viewing before any verdict, and the verdict line written before any run or any comment. See Appendix C, C7.
+Every delete rendered before the list is final.
+Renders in a text-free message.
+Images and text never share a message.
 Uploads of five to ten.
 The library is authoritative; chat copies are not.
 Code blocks carry their last line declared above the block, and nothing follows until the paste is confirmed.
