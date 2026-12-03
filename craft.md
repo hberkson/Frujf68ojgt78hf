@@ -532,6 +532,8 @@ Back up to cloud before touching the timeline.
 
 11. VERSION LOG
 
+1.8 — F-131 closes: B3 gains a cone proportion against her face width, B7 a thread proportion against the landed mass, and §8's taper is corrected to B1 so it runs along the flight rather than down. F-133 closes: rebuild.md is created as the store file and cited at 0, 0B, 0A, 1A and 2B, with the list entered before a pass runs. The version is dropped from the four part banners, so a bump touches the header and the log only.
+
 1.7-b — content instrument corrected at 1.0 rule 8 to the blob page or the contents API; header line 4 drops the version log from the sop list. No craft change.
 
 1.7 — PROCESS split out to sop-chief.md; craft.md is the production file and carries everything production needs. Adds 0A gate block, 0B pre-flight and 2B rebuild protocol, moved in whole. 1.0 rule 7 widened to require the declared last line and the awaited paste. Appendix C opened with C0, C4 and C7 tightened to void a prose-only comment, C10 extended to prose-only comments. Blame named as the position instrument. No craft change.
