@@ -106,6 +106,18 @@ Complete before generating. Do not start a chapter with a blank field.
   Tone — severe, playful, reverential, teasing
 
 ARCHETYPES: a cool, angular performer needs "not doll-like, strong jaw, thin upper lip, heavy lids." A soft, round-faced performer needs the opposite — the doll drift that ruins one is correct for the other. Never reuse a face block across archetypes. Where the performer is created, the whole intake is the spec and is written before the first batch; the archetype line becomes the spec's never-list.
+2A. THE FREEZE PROTOCOL — created performers only
+
+1. Write the spec (2) in full. No batch starts until it is complete.
+2. Generate wide — thirty candidates across three batches. Do not refine a favourite mid-batch.
+3. Judge every candidate at full size against the spec (Appendix C). Any single miss is a fail. A beautiful off-spec candidate is a fail.
+4. Accept one. Seed-lock it. Freeze — from here the face is a reference, not a work in progress.
+5. Build the canonical set from the frozen face: front, both three-quarters, both profiles, back; expressions neutral, smile, parted lips, eyes up, eyes closed; anatomy states closed standing, seated splay, open, interior, mons, hood.
+6. Lock one background and one key light across the whole set.
+7. Load test: a hard frame with a hand in it, motion, a tight crop. Drift means the set is thin — return to 5, not to a new face.
+8. Register the spec as the identity definition and the set as the 1A slot.
+
+Never re-blend or re-derive a frozen face. A second model is an addition to the roster, never a redesign of the first.
 CRAFT — 1.4 — PART B of D (§3–§5A)
 Part A (§0–§2) is held and whole. Parts C and D follow. Pair still unconfirmed.
 
