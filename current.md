@@ -74,7 +74,7 @@ PROMPT RULES: label each by role — "the face from @Image1, the build from @Ima
 
 PASS/FAIL GATE: if image #1 is not sharp enough to read the jaw, eye spacing and lip shape at 100%, it fails and gets reshot. A soft face crop is worse than no crop. For a created performer the gate is on-spec instead: judged at full size against the written
 
-LIKENESS — CONDITIONAL, NOT DEFAULT. Run the face-alteration pass only if the unaltered set fails the pass/fail gate or the identity drifts in use. An unaltered set that holds is the better set; alteration costs fidelity and closes engines (see below). Never alter pre-emptively.
+LIKENESS — CONDITIONAL, NOT DEFAULT (real performers only).
 
 RETROACTIVITY. If alteration is forced after chapters exist, re-derive the set from the altered master and re-check the face gate on every chapter built on the old set. A chapter that fails the gate against the new set is rebuilt; a chapter that passes is left alone. Alteration triggers a set re-derive and a per-chapter face re-check, not a blanket rebuild.
 
