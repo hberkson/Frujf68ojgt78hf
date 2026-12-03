@@ -15,6 +15,8 @@ Paste content goes in a code block with its last line declared above the block. 
 
 A block arriving without its declaration is bounced and re-sent, not read.
 
+Contiguous lines are delivered as one block replacing the range. Where two changes sit apart, re-pasting unchanged text between them to make one range is cheaper than two deliveries.
+
 3. POSITION AND INSTRUMENTS
 
 Position comes from the blame page, which is never cached. Content comes from the blob page or the contents API, never from raw. Whitespace comes from the compare patch — the only instrument that shows it; base64, raw and rendered markdown all drop or add it. A line count comes from the blob page header, never from a count in chat.
