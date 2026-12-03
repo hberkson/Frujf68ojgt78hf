@@ -318,6 +318,44 @@ Camera steeply above. Her face clean until the finish.
   Fails: cum arriving before the finish, milky texture, mouth full at the start, her face leaving the steep frame.
   Holds: clean face until the beat, camera steep and steady. Full realism rules in 8.
 
+7.7 AFTERMATH — SET AFTER THE ORGASM
+
+Sequence: 7.4 riding, 7.8 arch, then here. Number order is not time order.
+
+Camera: up and wider than the action zone, her whole weight down in frame. Static, locked.
+
+Her: down. Full weight on the surface, no bracing, no hands doing work.
+
+Segments, in order: oversensitivity, exhaustion, gratitude, closer.
+
+Oversensitivity and exhaustion are SILENT-VOCAL (6.1). Gratitude may carry a line. The closer is the last spoken segment and takes its air (6.5).
+
+No action. The phase reads as aftermath only if nothing is performed in it.
+
+Fails: the action zone frame reused, her hands taking weight again, an action imported to give the segment something to do, the head cropped as it drops.
+
+Holds: whole weight down, camera up and wide, stillness.
+
+START FRAME: the transition out of the action zone is a legitimate segment break and carries its own start frame. Build it, do not cut into it.
+
+7.8 ORGASM ARCH — OWN BEAT SEQUENCE
+
+Sequence: 7.4 riding, then here, then 7.7 aftermath.
+
+Built as three beats: arch, peak, hold. Not a state, a sound and an action in one beat, which 6.2 forbids.
+
+Motion is spine-only. State the spine's path — the lower back closes and the ribcage opens, in that order, once. The hips stay seated; the arch is the spine's, not a hip lift.
+
+The breasts are carried by the arch and never by the hands. Hands stay where the zone put them.
+
+ONE vocal across the sequence, SILENT-VOCAL under 6.1. Never one per beat.
+
+The arch is the highest-value frame in the chapter. Judge it on the spine, the underside of the breasts and the jaw line.
+
+Fails: hip lift read as arch, hands moving to the breasts, the head leaving the frame at the peak, a vocal on every beat, the arch released before the hold.
+
+Holds: spine path once, hips seated, jaw line in frame.
+
 APPENDIX A — VULVA
 
 A1 Orientation: The vulva is upright. Hood and clitoris at the top of the frame, fourchette at the bottom, the seam running vertically between the closed lips, mons above the hood. If the seam runs across the frame, or the hood sits below the fourchette, it is rotated and wrong. One axis, one way to fail it.
