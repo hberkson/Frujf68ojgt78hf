@@ -248,6 +248,8 @@ The last line of a clip points forward. A line that trails off kills the cut.
 
 Never end a clip on a STATE line. It's a dead stop.
 
+CLOSER AIR: a closer takes the 6.1 floor for its word count and three seconds of air behind it. The three seconds are SILENT-VOCAL (6.1) and are the segment's last — a segment may not end on the closer's own cut. At a short duration the closer otherwise lands on the last frame and dies there, unread.
+
 6A. NAME USE — SPARSE
 
 THE NAME IS A SPICE, NOT A STAPLE. Over-use reads forced and kills the effect. Most references need no name at all, because nobody else is in the room and "you" is unambiguous.
