@@ -167,6 +167,7 @@ ARCHETYPES: a cool, angular performer needs "not doll-like, strong jaw, thin upp
 8. Register the spec as the identity definition and the set as the 1A slot. Registration requires the Marks line complete — no mark present in the set goes unregistered.
 
 Never re-blend or re-derive a frozen face. A second model is an addition to the roster, never a redesign of the first.
+
 2B. REBUILD PROTOCOL — 1080
 
 Draft at 720p. Rebuild at 1080p only from a rebuilt frame set — the start frame regenerated from the original references, not from the 720p output.
