@@ -1,6 +1,8 @@
-LIKENESS — CONDITIONAL, NOT DEFAULT (real performers only).
-Run the face-alteration pass only if the unaltered set fails the pass/fail gate or the identity drifts in use. An unaltered set that holds is the better set; alteration costs fidelity and closes engines (see below). Never alter pre-emptively.
-
+VERSION: 1.5
+HASH: fruj-1.5-b
+CRAFT — 1.5 — PART A (§0–§2)
+ONE FILE, ONE VERSION. The Craft/Process pair is collapsed; PROCESS follows §11 as a section of this file. Nothing starts until the file is whole.
+PREVIOUS.MD RETIRED. The version log is the record of superseded versions; previous2.md holds 1.3 inert.
 0. HOW TO USE
 
 One chat per project, one performer per chat. One beat per chapter. Chain each chapter from the previous chapter's last frame. Draft at 720p, rebuild at 1080p from a rebuilt frame set. The assistant maintains the rebuild list — the user does not. Rebuild-list procedure and the pin rule live in PROCESS; read them there before a 1080 pass.
