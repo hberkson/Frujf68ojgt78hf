@@ -423,7 +423,7 @@ A2 Spread and degradation: Failure order is fixed and monotonic — seam opens t
 
 A3 Tone and reference trade: Tone is the brightest element stated as an absolute plus a relationship: the interior must be the palest lit surface and the labia the darker contrast either side. "Pale rose" alone under-lights. Wording cannot lighten a reference — a bright frame is mandatory and attached, not described. If the interior reads dark, the reference is dark, not the wording. Relationship — every added reference buys one property and costs another, so the trade is logged: what was bought, what was paid. A third bright reference bought tone and cost labia length. Never add a reference without naming both sides.
 
-A4 Edit-vs-grab: edit models redraw anatomy, they do not part it — never use an edit pass for a vulva end frame; grab from a run. Grabs from a good run beat stills.
+A4 Edit discipline — general, the vulva as its instance: edit models redraw, they do not part and they do not preserve. Every edit pass moves structure — the jaw, the eye size, the nose — so an edit is never used to create the thing being judged. Never use an edit pass for a vulva end frame; grab from a run, because a grab off a good run beat stills. On a frozen face, retouch for surface only — tone, dust, a stray hair, a mark taken out at 2A step 4 — and re-check identity at full size against the frozen face after any edit.
 
 APPENDIX B — FLUID
 
