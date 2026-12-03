@@ -17,6 +17,8 @@ A block arriving without its declaration is bounced and re-sent, not read.
 
 Contiguous lines are delivered as one block replacing the range. Where two changes sit apart, re-pasting unchanged text between them to make one range is cheaper than two deliveries.
 
+EDIT ADDRESS — every instruction to change a file opens with a labelled list, one field per line, in this order: File, Location, Begins, Above, Below, Blank. File is the path. Location is the line number and whether the edit replaces that line or sits after it. Begins is the first words of the target line. Above and Below are the first words of the lines either side, or NONE at a file edge. Blank is one of ABOVE, BELOW, BOTH or NEITHER, and it is the blank-line statement. The anchor words lead and the number follows; where the two disagree the anchor wins and the number is re-taken. An instruction missing a field, or carrying the list out of order, is bounced before the block is read, and the file is not touched.
+
 3. POSITION AND INSTRUMENTS
 
 Position comes from the blame page, which is never cached. Content comes from the blob page or the contents API, never from raw. Whitespace comes from the compare patch — the only instrument that shows it; base64, raw and rendered markdown all drop or add it. A line count comes from the blob page header, never from a count in chat.
