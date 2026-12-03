@@ -105,7 +105,7 @@ Complete before generating. Do not start a chapter with a blank field.
   Voice / register — cool, sweet, breathless, filthy
   Tone — severe, playful, reverential, teasing
 
-ARCHETYPES: a cool, angular performer needs "not doll-like, strong jaw, thin upper lip, heavy lids." A soft, round-faced performer needs the opposite — the doll drift that ruins one is correct for the other. Never reuse a face block across archetypes.
+ARCHETYPES: a cool, angular performer needs "not doll-like, strong jaw, thin upper lip, heavy lids." A soft, round-faced performer needs the opposite — the doll drift that ruins one is correct for the other. Never reuse a face block across archetypes. Where the performer is created, the whole intake is the spec and is written before the first batch; the archetype line becomes the spec's never-list.
 CRAFT — 1.4 — PART B of D (§3–§5A)
 Part A (§0–§2) is held and whole. Parts C and D follow. Pair still unconfirmed.
 
