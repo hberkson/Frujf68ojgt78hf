@@ -52,6 +52,7 @@ Uploads of five to ten.
 The library is authoritative; chat copies are not.
 Code blocks carry their last line declared above the block, and nothing follows until the paste is confirmed.
 Content checks on the blob page or the contents API, never on raw; structure checks on the blob page; whitespace checks on the compare patch. Base64, raw and rendered markdown all fail on whitespace; the compare patch is the only instrument that shows it. Confirm the file's extension by reading it — never assume.
+
 APPENDICES — topic-specific, lettered A, B, C then AA, BB, CC. One topic per appendix, never shared; new material on the same topic joins that appendix. Sub-categories number within: A1, A2, A3. The chief assigns letters and sub-numbers; production never picks one. A new topic gets a new appendix. Sections keep numbers, appendices keep letters, never crossed.
 
 1B. REFERENCE DISCIPLINE
