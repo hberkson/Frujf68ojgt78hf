@@ -420,7 +420,7 @@ Zone chosen from CRAFT 7 and the zone's fails read first.
 
 Start frame built from the original reference set, both bodies present where the zone needs both.
 
-Money shot config chosen and the empty-mouth / pre-cum bead checked in the start frame if the chapter ends on a load. Appendices A and B read with it.
+Money shot config chosen and the empty-mouth / pre-cum bead checked in the start frame if the chapter ends on a load. Appendices A, B and C read with it.
 
 Line budget respected — beats minus one, no line over 6 words except the reveal.
 
