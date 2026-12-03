@@ -32,7 +32,7 @@ Read 1A. The reference set is mandatory and the gate is strict; a soft #1 is res
 
 Performer intake complete at 2 — every field, no blanks, grooming stated and matching #5.
 
-Engine confirmed against 1A — the lane is Wan 3.0 (fallback 2.7). An override to an excluded engine is logged in the rebuild list before the chapter, not after.
+Engine confirmed against 1A — the lane is Wan 3.0 (fallback 2.7). An override to an excluded engine is logged in the rebuild list at rebuild.md before the chapter, not after.
 
 Zone chosen from 7 and the zone's fails read first.
 
