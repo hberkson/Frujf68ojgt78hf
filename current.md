@@ -72,7 +72,7 @@ SHOOTING RULES: front-on, eyes to camera, neutral expression, one consistent lig
 
 PROMPT RULES: label each by role — "the face from @Image1, the build from @Image2, the chest from @Image3, the vulva from @Image5." Never let one image carry more than its job.
 
-PASS/FAIL GATE: if image #1 is not sharp enough to read the jaw, eye spacing and lip shape at 100%, it fails and gets reshot. A soft face crop is worse than no crop.
+PASS/FAIL GATE: if image #1 is not sharp enough to read the jaw, eye spacing and lip shape at 100%, it fails and gets reshot. A soft face crop is worse than no crop. For a created performer the gate is on-spec instead: judged at full size against the written
 
 LIKENESS — CONDITIONAL, NOT DEFAULT. Run the face-alteration pass only if the unaltered set fails the pass/fail gate or the identity drifts in use. An unaltered set that holds is the better set; alteration costs fidelity and closes engines (see below). Never alter pre-emptively.
 
