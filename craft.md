@@ -515,6 +515,8 @@ Back up to cloud before touching the timeline.
 
 11. VERSION LOG
 
+1.7-b — content instrument corrected at 1.0 rule 8 to the blob page or the contents API; header line 4 drops the version log from the sop list. No craft change.
+
 1.7 — PROCESS split out to sop-chief.md; craft.md is the production file and carries everything production needs. Adds 0A gate block, 0B pre-flight and 2B rebuild protocol, moved in whole. 1.0 rule 7 widened to require the declared last line and the awaited paste. Appendix C opened with C0, C4 and C7 tightened to void a prose-only comment, C10 extended to prose-only comments. Blame named as the position instrument. No craft change.
 
 1.5-b — pair collapsed to a single file; F-11 and F-12 close. Adds 7.7 aftermath, 7.8 orgasm arch, the 7.4 arch frame, 6.5 closer air and 6.1 SILENT-VOCAL. Repairs the created-performer gate at 1A and restores the LIKENESS and RETROACTIVITY bodies. Restores the Process tail truncated at 1.5-a (F-113). F-102 to F-110 close. No other craft change.
