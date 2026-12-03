@@ -6,7 +6,7 @@ PREVIOUS.MD RETIRED. current.md stands as the prev until the first change after 
 
 0. HOW TO USE
 
-One chat per project, one performer per chat. One beat per chapter. Chain each chapter from the previous chapter's last frame. Draft at 720p, rebuild at 1080p from a rebuilt frame set. The assistant maintains the rebuild list — the user does not. Rebuild protocol is 2B.
+One chat per project, one performer per chat. One beat per chapter. Chain each chapter from the previous chapter's last frame. Draft at 720p, rebuild at 1080p from a rebuilt frame set. The assistant maintains the rebuild list at rebuild.md — the user does not. Rebuild protocol is 2B.
 
 Fill every block in Part 3 before generating anything. Blank blocks are the cause of most failures.
 
