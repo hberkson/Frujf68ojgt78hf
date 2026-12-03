@@ -112,5 +112,20 @@ F-98 — DEFECT — CLOSED (1.4 repair). The 1.3 COVERAGE replacement left the o
 F-99 — DEFECT — CLOSED (1.4-d). §8. The empty-mouth line read "or to prevent it reading as coming out of her" — subject lost, clause ungrammatical. Rewritten to "so the load does not read as coming out of her mouth."
 F-100 — DEFECT — CLOSED (1.4-d). §11, both halves. The Appendix C addition and its 1.0 pointer landed without a log line, and the header hash stayed at 1.4-c across three amendments. Class: a change made without its own record. Logs amended and hash bumped to 1.4-d.
 F-101 — DEFECT — CLOSED (1.1-b). m-01 1.1 pass: the file had no header, freeze record or slot table, the paste then dropped the whole tail from ANATOMY down, and the register went unwritten in the same pass. All three closed together — header, FREEZE and SLOTS added at 1.1-b, and the register written in the same pass. Tail reconstructed at 1.5; not verbatim.
+F-102 truncated created-performer gate — closed
+F-103 bare LIKENESS and RETROACTIVITY headings — closed
+F-104 stale 1.4 part headers and PAIRED WITH — closed
+F-105 truncated F-101 entry citing a nonexistent 1.1-b — closed
+F-106 SILENT-VOCAL
+F-107 7.4 arch frame
+F-108 §7.7 aftermath
+F-109 6.5 closer air
+F-110 §7.8 arch sequence
+F-111 Valerie VOICE
+F-112 fixed closer
+F-113 EOF truncation at the bad delete — closed
+F-114 log order in the Process log — closed
+F-115 frozen frame contradicts the spec on tattoos, barbells, hair colour — open
+F-116 set structure inside the model spec — open
 
 COVERAGE. Thirty-nine numbers are dead in production — F-07 F-08 F-13 F-15 F-16 F-17 and F-28 to F-60 — and four are reconstructions. F-01 to F-08 are second-hand. The register held no store file until 1.2 and was recoverable only from a production chat session summary; it is a store file now, and it is quoted rather than a chat. F-09 to F-12 are re-confirmed or re-worded by the chief before any verbatim quote. Corrected at F-97.
