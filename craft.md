@@ -485,8 +485,9 @@ C9 FAIL STOPS THE LINE. Identity first, and an identity fail ends the read. Surf
 
 C10 THE CONSEQUENCE. A missing verdict line is corrected before the next run, not after it. Two missing lines in a row, or two prose-only comments in a row, and the gate has lapsed — the whole set is re-read from the top.
 
-CRAFT — 1.7-b — PART D (§8–§11)
-Last part. Completes Craft 1.7. PROCESS is split out to sop-chief.md.
+CRAFT — 1.8 — PART D (§8–§11)
+
+Last part. Completes Craft 1.8. PROCESS is split out to sop-chief.md.
 
 8. MONEY SHOT CONFIGURATIONS
 
