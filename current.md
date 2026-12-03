@@ -414,8 +414,8 @@ C5 RE-VIEW, DON'T RECALL. Images do not persist between turns. If a verdict rest
 
 C6 ONE AT A TIME. View, verdict, next. Ranking a set seen only small orders impressions, not images.
 
-  CRAFT — 1.4 — PART D of D (§8–§11, final)
-Last part. Completes Craft 1.4. PROCESS 1.4 follows in this same paste. Parts A, B and C are held.
+  CRAFT — 1.5 — PART D (§8–§11)
+Last part. Completes Craft 1.5. PROCESS 1.5 follows in this same file.
 
 8. MONEY SHOT CONFIGURATIONS
 
