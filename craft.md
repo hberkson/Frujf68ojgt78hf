@@ -489,8 +489,9 @@ CRAFT — PART D (§8–§11)
 
 Last part. Completes the file. PROCESS is split out to sop-chief.md.
 
-Facing her is the default. Back and ass shots are second loads only.
+8. MONEY SHOT CONFIGURATIONS
 
+Facing her is the default. Back and ass shots are second loads only.
 1. POV over-face, camera above — primary.
 2. Kneeling at his feet, camera level with her face.
 3. Facial with her looking up into the lens.
