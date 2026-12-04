@@ -172,5 +172,42 @@ A framing row could say a breast was square to the lens and nothing else, so the
 Two frames were failed as square that stood at thirty and thirty-five degrees, areolae elliptical and half-turned away.
 The areola's shape is the check — circular is square, ellipse is turned — and the degrees are written down.
 Rule landed at m-02 1.1; the two frames still to be re-judged.
+F-141 — DEFECT — CLOSED (m-02 1.1). m-02 PHYSICAL.
+Hips were carried as "shapely", which measures nothing.
+Width holds at 1.46 head heights, the outer curve carried through the trochanter with a break at the waist, so the line is a curve and not a straight fall.
+Shapely is that curve; thicc is any width past 1.46.
+Landed at m-02 1.1.
+F-142 — DEFECT — CLOSED (m-02 1.1). m-02 SLOTS.
+Nothing said what 5b and 5a each take, so acceptance was a matter of whoever judged.
+5b takes the standing frame with the near breast irrelevant; 5a takes the held-open end of a run and the interior is its whole job, the mons permitted to go.
+Fingers hold to the end with no release.
+Landed at m-02 1.1.
+F-143 — DEFECT — CLOSED (m-02 1.1). m-02 ANATOMY, NEVER.
+Regrowth was accepted from the 5b source but nothing recorded it, and the NEVER list still forbade the stubble shadow the accepted frame carries.
+Acceptance is written at ANATOMY and the NEVER list reads patchy stubble only.
+Landed at m-02 1.1.
+F-144 — DEFECT — CLOSED (m-02 1.1). m-02 PHYSICAL.
+The spec contradicted the likeness on tone and freckling, 35 read sparse against 39's dense, and moles were forbidden on a body that carries them.
+Cool base holds; the warm flush is hers and is carried in the frame, not graded out.
+Freckles are dense on face and chest and thin to single dots on the arms, and the moles are left alone.
+NEVER drops moles and reads tan skin or an all-over warm cast.
+Landed at m-02 1.1.
+F-145 — DEFECT — CLOSED (m-02 1.1). m-02 GENERATION PLAN.
+The 45 was built in one pass, which overshoots the angle and stalls the projection together.
+Stage one is the angle alone with nipples frozen, corrected ten degrees per pass off the best frame; stage two is projection alone off the chosen frame.
+The carrier pass is named, near breast edge-on with its nipple clear of the silhouette.
+Landed at m-02 1.1, step 5.
+F-146 — DEFECT — CLOSED (m-02 1.1). m-02 GENERATION PLAN.
+1080 was reached by upscaling, which invents what it lacks exactly at the labial edge and the seam.
+1080 is a rebuild: draft at 720, and on a passing beat regenerate the start frame from the set and repeat at 1080.
+Upscaling serves inspection only, never the archive.
+Landed at m-02 1.1, step 6.
+F-147 — DEFECT — CLOSED (m-02 1.1). m-02 SLOTS.
+Nothing stated that a vulva frame carries across models, so the practice read as accidental and each new pale model would render the hard thing again.
+Reuse is already the practice — katie and valerie carry the same standing vulva frame — and a frame is rendered anew only where the anatomy differs, small inner labia being what forces it.
+Reuse copies the frame into the model's own reference set, so the copy is hers to retouch and no other model moves.
+The rule is written as reuse by default where length, character and tone band match; a different band or character takes a pair of its own.
+It arrived written against a #5 parent that does not exist, so 5a and 5b were named in the rows to give it an address.
+Landed at m-02 1.1.
 
 COVERAGE. Thirty-nine numbers are dead in production — F-07 F-08 F-13 F-15 F-16 F-17 and F-28 to F-60 — and five are reconstructions, F-101's tail among them. F-01 to F-08 are second-hand. The register held no store file until 1.2 and was recoverable only from a production chat session summary; it is a store file now, and it is quoted rather than a chat. F-09 to F-12 are re-confirmed or re-worded by the chief before any verbatim quote. The hole from F-101 to F-116 was closed at 1.5; F-102 to F-114 were each read back from a commit before entry, and F-115 and F-116 stand open. Corrected at F-97.
