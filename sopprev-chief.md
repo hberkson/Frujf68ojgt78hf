@@ -104,3 +104,4 @@ Two bounces in a row and the gate has lapsed: the whole of craft.md is re-read f
 
 1.0 — first cut. Chief SOP created off the 1.7 split. Carries RULE FORM, DELIVERY, the instruments, the pin rule, write path, verify landed, file extension, the register rules, the rebuild list and the bounce. Pairs with craft 1.7. Pair-pin retired: craft and this file now move independently.
 
+
