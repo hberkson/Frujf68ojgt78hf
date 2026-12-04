@@ -30,7 +30,9 @@ BREAST-02 — near breast edge-on, far nipple whole — ACCEPTED — profile and
 
 5b takes the standing frame with the near breast irrelevant — the vulva centred, mons and hood and labia and grooming readable, camera fixed. 5a takes the held-open end of a run and the interior is its whole job, so the mons may go and the framing row passes without it. The 5a grab's faults are warmth and wispy hair, all inherited from the source and all retouch or grade. Fingers hold to the end, no release.
 
-5a and 5b carry anatomy only, so one pair serves every model whose spec names the same length and character and whose skin sits in the same tone band; reuse is the default across pale, slender models and is logged at both slots. A different tone band or a different character takes a pair of its own.
+5a and 5b carry anatomy only, so one pair serves every model whose spec names the same length and character and whose skin sits in the same tone band.
+
+Reuse is the default across pale, slender models, copied into her own reference set so the frame is hers to retouch. A different tone band or a different character takes a pair of its own.
 
 A row that says a breast is "square to the lens" must name the ellipse of the areola and the degrees of the turn, or it is a thumbnail verdict. Two frames were failed as square that were at thirty and thirty-five degrees with the areolae elliptical and half-turned away. The check is the areola's shape first — circular means square, ellipse means turned — and the degrees written down.
 
