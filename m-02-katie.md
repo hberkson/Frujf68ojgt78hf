@@ -21,7 +21,7 @@ Accepted against the spec as it stood. Where the frame and the spec disagree, th
 000-HAIR — hair down, loose — HELD — hair reference only, never a face source
 #2 — oblique chest, near breast turned — 02L — FILLED — ACCEPTED — projection carried as fault
 #3 — chest close-up, collarbone to underboob — EMPTY
-#4 — full body, front, feet in — EMPTY
+#4 — full body, front, feet in — FILLED — ACCEPTED — master, head placed; projection and long-leg faults carried
 #5b — outer vulva — 5B-01, standing, front-on, low camera, thighs converging — FILLED — ACCEPTED — anatomy and grooming; lower-lip folds per 43
 5a — labia spread — held-open grab, front-on, fingers at the outer lips — FILLED — HELD — supplement, never replaces 5b
 BREAST-01 — dead-on, C cup — APPROVED — base and shape at 73, set width at 77, length lock at 79
@@ -53,13 +53,13 @@ The likeness photo is the reference on tone and freckling and the three lines ab
 
 Brows. Dark brown, one of the darkest things in the frame. Medium-heavy, thick, nearly straight with a flat body and a short falling tail, set low and close to the eye. No high arch.
 
-Eyes. Large and round-almond, dark brown to near-black iris, big specular catchlights. Heavy black liner all the way round, winged slightly at the outer corner, thick black upper and lower lashes. The liner is the defining mark of the face.
+Eyes. Large and round-almond, grey-blue iris, big specular catchlights. Heavy black liner all the way round, winged slightly at the outer corner, thick black upper and lower lashes. The liner is the defining mark of the face.
 
 Nose. Narrow straight bridge, small rounded tip, defined nostril notch, freckles over it.
 
 Mouth and teeth — the anchor. Very wide mouth. Upper lip thin with a soft low cupid's bow, lower lip fuller, both pink and slightly glossed. Lips parted in a real smile and the whole broad dental arch shows: many upper teeth across a wide, high, shallow arc, nearly to the molars, edges aligned and even, gum line barely visible, no retraction. The arch is the widest single element of the lower face and it is what reads as her.
 
-Jaw and chin. Long lower face. Soft but defined jaw, chin rounded with a small central point, chin and jaw plane catching light.
+Jaw and chin. Long lower face, never heart-shaped and with no taper to the chin. Soft but defined jaw, both jaw corners visible, chin broad with only a small central point, chin and jaw plane catching light.
 
 Hair. Long, heavy, big loose gold curls, pale platinum running through the face-framing pieces, deep part on her left, volume collapsing forward over the forehead and both shoulders.
 
