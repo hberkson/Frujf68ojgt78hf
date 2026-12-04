@@ -19,11 +19,15 @@ Accepted against the spec as it stood. Where the frame and the spec disagree, th
 
 #1 — 000-UP-1, nape knot, dead-on — FROZEN — ACCEPTED — face and hair, primary identity
 000-HAIR — hair down, loose — HELD — hair reference only, never a face source
-#2 — waist-up three-quarter — PENDING
-#3 — chest close-up, collarbone to underboob — PENDING — approved breast frames exist at torso scale, not at #3 scale
-#4 — full body, front, feet in — PENDING
-#5b — 5B-01, standing, front-on, low camera, thighs converging — FILLED — ACCEPTED — anatomy and grooming; lower-lip folds per 43, regrowth accepted
-5a — close-up supplement — HELD — never replaces 5b
+#2 — waist-up three-quarter — EMPTY
+#3 — chest close-up, collarbone to underboob — EMPTY
+#4 — full body, front, feet in — EMPTY
+#5b — outer vulva — 5B-01, standing, front-on, low camera, thighs converging — FILLED — ACCEPTED — anatomy and grooming; lower-lip folds per 43
+5a — labia spread — held-open grab, front-on, fingers at the outer lips — FILLED — HELD — supplement, never replaces 5b
+BREAST-01 — dead-on, C cup — APPROVED — size and shape spec
+BREAST-02 — near breast edge-on, far nipple whole — ACCEPTED — profile and projection
+#6 — not applicable, her asset only
+BREAST-02 — near breast edge-on, far nipple whole — ACCEPTED — profile and projection
 #6 — not applicable, her asset only
 
 ## PHYSICAL
