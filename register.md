@@ -1,12 +1,13 @@
-VERSION: 1.7
-HASH: reg-1.7-a
+VERSION: 1.8
+HASH: reg-1.8-a
 REGISTER — Heather project. One sequence for all performers; a performer is named in an entry only where the finding is specific to one.
 Numeric order, never renumbered, never skipped. Sort on the STATUS field.
 STATUS INDEX
   DEFECT: F-09 F-10 F-19 F-20 F-25 F-26 F-61 F-62 F-63 F-64 F-65 F-67 F-68 F-69 F-70 F-71 F-72 F-73 F-74 F-75 F-76 F-77 F-78 F-79 F-80 F-81 F-84 F-85 F-86 F-87 F-88 F-89 F-90 F-91 F-92 F-93 F-94 F-95 F-96 F-115 F-116 F-117 F-118 F-119 F-120 F-121 F-122 F-123 F-124 F-125 F-126 F-127 F-128 F-129 F-130 F-132 F-134 F-140
   ADVISORY: F-21
   PROPOSAL: F-11 F-12
-  CLOSED: F-01 F-02 F-03 F-04 F-05 F-06 F-14 F-18 F-22 F-23 F-24 F-27 F-66 F-82 F-83 F-97 F-98 F-99 F-100 F-101 F-102 F-103 F-104 F-105 F-106 F-107 F-108 F-109 F-110 F-111 F-112 F-113 F-114 F-131 F-133 F-135 F-136 F-137 F-138 F-139 F-141 F-142 F-143 F-144 F-145 F-146 F-147
+
+  CLOSED: F-01 F-02 F-03 F-04 F-05 F-06 F-14 F-18 F-22 F-23 F-24 F-27 F-66 F-82 F-83 F-97 F-98 F-99 F-100 F-101 F-102 F-103 F-104 F-105 F-106 F-107 F-108 F-109 F-110 F-111 F-112 F-113 F-114 F-131 F-133 F-135 F-136 F-137 F-138 F-139 F-141 F-142 F-143 F-144 F-145 F-146 F-147 F-148 F-149
   DEAD: F-07 F-08 F-13 F-15 F-16 F-17 F-28 F-29 F-30 F-31 F-32 F-33 F-34 F-35 F-36 F-37 F-38 F-39 F-40 F-41 F-42 F-43 F-44 F-45 F-46 F-47 F-48 F-49 F-50 F-51 F-52 F-53 F-54 F-55 F-56 F-57 F-58 F-59 F-60
 Dead numbers keep their slot and are never reused.
 RECONSTRUCTED entries may not be quoted verbatim until re-confirmed.
@@ -209,13 +210,13 @@ Reuse copies the frame into the model's own reference set, so the copy is hers t
 The rule is written as reuse by default where length, character and tone band match; a different band or character takes a pair of its own.
 It arrived written against a #5 parent that does not exist, so 5a and 5b were named in the rows to give it an address.
 Landed at m-02 1.1.
-F-148 — DEFECT — CLOSED (m-02 1.1). m-02 SLOTS, ANATOMY.
+F-148 — DEFECT — CLOSED (m-02 1.2). m-02 SLOTS, ANATOMY.
 BREAST-01 carried "size and shape spec" with nothing behind it; the backing text existed only in ANATOMY and the row did not reach it.
 The row now points at the base and shape paragraph and the set width.
-Landed at m-02 1.1.
-F-149 — DEFECT — CLOSED (m-02 1.1). m-02 SLOTS, ANATOMY.
+Landed at m-02 1.2.
+F-149 — DEFECT — CLOSED (m-02 1.2). m-02 SLOTS, ANATOMY.
 BREAST-02 carried "profile and projection" with nothing behind it, and the nipple-length lock was unreachable from the row.
 The row now points at the profile paragraph and the length lock.
-Landed at m-02 1.1.
+Landed at m-02 1.2.
 
 COVERAGE. Thirty-nine numbers are dead in production — F-07 F-08 F-13 F-15 F-16 F-17 and F-28 to F-60 — and five are reconstructions, F-101's tail among them. F-01 to F-08 are second-hand. The register held no store file until 1.2 and was recoverable only from a production chat session summary; it is a store file now, and it is quoted rather than a chat. F-09 to F-12 are re-confirmed or re-worded by the chief before any verbatim quote. The hole from F-101 to F-116 was closed at 1.5; F-102 to F-114 were each read back from a commit before entry, and F-115 and F-116 stand open. Corrected at F-97.
