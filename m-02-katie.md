@@ -29,19 +29,23 @@ BREAST-02 — near breast edge-on, far nipple whole — ACCEPTED — profile and
 #6 — not applicable, her asset only
 5b takes the standing frame with the near breast irrelevant — the vulva centred, mons and hood and labia and grooming readable, camera fixed. 5a takes the held-open end of a run and the interior is its whole job, so the mons may go and the framing row passes without it. The 5a grab's faults are warmth and wispy hair, all inherited from the source and all retouch or grade. Fingers hold to the end, no release.
 
+5a and 5b carry anatomy only, so one pair serves every model whose spec names the same length and character and whose skin sits in the same tone band; reuse is the default across pale, slender models and is logged at both slots. A different tone band or a different character takes a pair of its own.
+
 A row that says a breast is "square to the lens" must name the ellipse of the areola and the degrees of the turn, or it is a thumbnail verdict. Two frames were failed as square that were at thirty and thirty-five degrees with the areolae elliptical and half-turned away. The check is the areola's shape first — circular means square, ellipse means turned — and the degrees written down.
 
 ## PHYSICAL
 
-5'9", head ≈ 9.5 in, so 7.6 heads tall. Shoulders hold at 1.65 head heights (≈15.7 in), hips 1.46 (≈13.9 in), waist 1.1 (≈10.5 in flat width from the 32 in circumference). Straight soft column, minimal waist pinch. Hip to floor shortened to 3.6 heads, torso lengthened to 2.4 heads above the hip, medium neck. Slender thighs, no gap, soft not defined. Shaved. Classic upright posture, no weight shift. Freckles confined to face and chest, no moles, pale.
+5'9", head ≈ 9.5 in, so 7.6 heads tall. Shoulders hold at 1.65 head heights (≈15.7 in), hips 1.46 (≈13.9 in), waist 1.1 (≈10.5 in flat width from the 32 in circumference). Straight soft column, minimal waist pinch. Hip to floor shortened to 3.6 heads, torso lengthened to 2.4 heads above the hip, medium neck. Slender thighs, no gap, soft not defined. Shaved. Classic upright posture, no weight shift. Freckles confined to face and chest, pale.
 
-Very pale skin, cool-toned, even, matte. Real pore texture, never glassy or airbrushed.
+Hips are carried as a marker, never as "shapely". Width holds at 1.46 head heights with the outer curve carried through the trochanter and a break at the waist, so the line is a curve and not a straight fall. Shapely is that curve; thicc is any width past 1.46.
 
-Fine brown freckles, sparse and even — face and chest only. Never on the abdomen, arms or legs. No moles.
+Very pale skin, cool-toned, with a warm pink flush across the face, throat and upper chest. Real pore texture, never glassy or airbrushed.
 
 Warm peach-gold blonde, long, loose curl, ash-gold at the root. Never platinum, never white.
 
-Skin. Very pale, cool-white through the forehead and throat, warmer pink flush on both cheek apples. Dense freckling across the nose bridge, the inner cheeks, under both eyes and above the upper lip — brown, fine, irregular, not a cosmetic pattern.
+Skin. Very pale and cool through the forehead, warm pink flush on both cheek apples and the throat. Dense freckling across the nose bridge, the inner cheeks, under both eyes and above the upper lip — brown, fine, irregular, not a cosmetic pattern.
+
+The likeness photo is the reference on tone and freckling and the three lines above follow it. The base stays cool; the warm flush across the face, throat and upper chest is hers and is carried in the frame, not graded out. Freckles are dense on the face and chest and thin to single dots on the arms. Small moles on the arms and chest are hers and are left alone.
 
 Brows. Dark brown, one of the darkest things in the frame. Medium-heavy, thick, nearly straight with a flat body and a short falling tail, set low and close to the eye. No high arch.
 
