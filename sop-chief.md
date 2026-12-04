@@ -49,9 +49,9 @@ A version moves only when production work lands. Additions that change nothing p
 
 5. WRITE PATH
 
-Capture before apply. Production output lands in a scratch file first, one item per block, verbatim, and stays there until the items are placed. A scratch file carries no VERSION and no HASH and is never cited as a source; it is debris once its items are landed.
-
 Paste is the write path. No automated write exists and no in-chat page has landed one. Write in blocks short enough to survive copy, each ending on a checkable line.
+
+Capture before apply. Production output lands in a scratch file first, one item per block, verbatim, and stays there until the items are placed. A scratch file carries no VERSION and no HASH and is never cited as a source; it is debris once its items are landed.
 
 6. VERIFY LANDED
 
