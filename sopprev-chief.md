@@ -1,5 +1,5 @@
-VERSION: 1.1
-HASH: sop-1.1-a
+VERSION: 1.2
+HASH: sop-1.2-a
 SOP — CHIEF. Chief-side only. Production never reads this file; anything production must obey lives in craft.md.
 CRAFT IS UPSTREAM. This file points at craft for wording and never restates it. Where a sentence appears in both, craft's version is live.
 
@@ -98,8 +98,9 @@ Two bounces in a row and the gate has lapsed: the whole of craft.md is re-read f
 
 11. VERSION LOG
 
+1.2 — delivery and register: the EDIT ADDRESS list at 2, naming file, line, anchor, neighbours and blank-line state before every edit. At 8, one entry per pass, a sentence to a line, and the last three words read back before commit — F-132. No other change.
+
 1.1 — delivery and versioning: the paste-is-a-claim rule at 6, contiguous ranges as one block at 2, the no-bump-for-additions rule at 4. No other change.
 
 1.0 — first cut. Chief SOP created off the 1.7 split. Carries RULE FORM, DELIVERY, the instruments, the pin rule, write path, verify landed, file extension, the register rules, the rebuild list and the bounce. Pairs with craft 1.7. Pair-pin retired: craft and this file now move independently.
-
 
