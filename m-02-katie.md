@@ -24,8 +24,8 @@ Accepted against the spec as it stood. Where the frame and the spec disagree, th
 #4 — full body, front, feet in — EMPTY
 #5b — outer vulva — 5B-01, standing, front-on, low camera, thighs converging — FILLED — ACCEPTED — anatomy and grooming; lower-lip folds per 43
 5a — labia spread — held-open grab, front-on, fingers at the outer lips — FILLED — HELD — supplement, never replaces 5b
-BREAST-01 — dead-on, C cup — APPROVED — size and shape spec
-BREAST-02 — near breast edge-on, far nipple whole — ACCEPTED — profile and projection
+BREAST-01 — dead-on, C cup — APPROVED — size and shape spec at 71 and 75, length lock at 77
+BREAST-02 — near breast edge-on, far nipple whole — ACCEPTED — profile and projection at 73, length lock at 77
 #6 — not applicable, her asset only
 
 5b takes the standing frame with the near breast irrelevant — the vulva centred, mons and hood and labia and grooming readable, camera fixed. 5a takes the held-open end of a run and the interior is its whole job, so the mons may go and the framing row passes without it. The 5a grab's faults are warmth and wispy hair, all inherited from the source and all retouch or grade. Fingers hold to the end, no release.
