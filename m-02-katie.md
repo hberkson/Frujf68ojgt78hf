@@ -27,8 +27,9 @@ Accepted against the spec as it stood. Where the frame and the spec disagree, th
 BREAST-01 — dead-on, C cup — APPROVED — size and shape spec
 BREAST-02 — near breast edge-on, far nipple whole — ACCEPTED — profile and projection
 #6 — not applicable, her asset only
-BREAST-02 — near breast edge-on, far nipple whole — ACCEPTED — profile and projection
-#6 — not applicable, her asset only
+5b takes the standing frame with the near breast irrelevant — the vulva centred, mons and hood and labia and grooming readable, camera fixed. 5a takes the held-open end of a run and the interior is its whole job, so the mons may go and the framing row passes without it. The 5a grab's faults are warmth and wispy hair, all inherited from the source and all retouch or grade. Fingers hold to the end, no release.
+
+A row that says a breast is "square to the lens" must name the ellipse of the areola and the degrees of the turn, or it is a thumbnail verdict. Two frames were failed as square that were at thirty and thirty-five degrees with the areolae elliptical and half-turned away. The check is the areola's shape first — circular means square, ellipse means turned — and the degrees written down.
 
 ## PHYSICAL
 
