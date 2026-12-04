@@ -224,5 +224,9 @@ Both rows also pointed at lines that did not carry their claims — 71 is the re
 Step 2 of the plan still listed 5b, BREAST-01 and BREAST-02 as to build after all three had landed.
 Header bumped to 1.2, the three rows repointed to 73, 75, 77 and 79, and step 2 cut to 2, 3, 4.
 Landed at m-02 1.2; class F-100.
+F-151 — DEFECT — CLOSED (m-02 1.2). m-02 SLOTS.
+F-140 named two failed frames and the store held no identity for either, so the re-judge had nothing to point at.
+The frames are Katie-Chest-02R-Primary, the #2 candidate, and Katie-Chest-02L-Reference, its back reference.
+Landed at m-02 1.2.
 
 COVERAGE. Thirty-nine numbers are dead in production — F-07 F-08 F-13 F-15 F-16 F-17 and F-28 to F-60 — and five are reconstructions, F-101's tail among them. F-01 to F-08 are second-hand. The register held no store file until 1.2 and was recoverable only from a production chat session summary; it is a store file now, and it is quoted rather than a chat. F-09 to F-12 are re-confirmed or re-worded by the chief before any verbatim quote. The hole from F-101 to F-116 was closed at 1.5; F-102 to F-114 were each read back from a commit before entry, and F-115 and F-116 stand open. Corrected at F-97.
