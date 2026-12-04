@@ -36,7 +36,7 @@ A row that says a breast is "square to the lens" must name the ellipse of the ar
 
 ## PHYSICAL
 
-5'9", head ≈ 9.5 in, so 7.6 heads tall. Shoulders hold at 1.65 head heights (≈15.7 in), hips 1.46 (≈13.9 in), waist 1.1 (≈10.5 in flat width from the 32 in circumference). Straight soft column, minimal waist pinch. Hip to floor shortened to 3.6 heads, torso lengthened to 2.4 heads above the hip, medium neck. Slender thighs, no gap, soft not defined. Shaved. Classic upright posture, no weight shift. Freckles confined to face and chest, pale.
+5'9", head ≈ 9.5 in, so 7.6 heads tall. Shoulders hold at 1.65 head heights (≈15.7 in), hips 1.46 (≈13.9 in), waist 1.1 (≈10.5 in flat width from the 32 in circumference). Straight soft column, minimal waist pinch. Hip to floor shortened to 3.6 heads, torso lengthened to 2.4 heads above the hip, medium neck. Slender thighs, no gap, soft not defined. Shaved. Classic upright posture, no weight shift. Freckles on the face and chest, thinning to a scatter on the arms, pale.
 
 Hips are carried as a marker, never as "shapely". Width holds at 1.46 head heights with the outer curve carried through the trochanter and a break at the waist, so the line is a curve and not a straight fall. Shapely is that curve; thicc is any width past 1.46.
 
@@ -114,6 +114,6 @@ TONE — PROPOSED. Playful, direct, unbothered. Not reverential, not severe.
 
 ## PASS CRITERIA
 
-Full size, against this spec, on all of: bone structure, eye colour, lip shape and colour, tooth colour, hair colour and length, freckle density and placement, skin finish, bust size and shape, waist, thigh mass, labia length and character, grooming, the no-marks rule.
+Full size, against this spec, on all of: bone structure, eye colour, lip shape and colour, tooth colour, hair colour and length, freckle density and placement, skin finish, bust size and shape, waist, thigh mass, labia length and character, grooming, the NEVER list.
 
 Any single miss is a fail.
