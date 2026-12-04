@@ -146,5 +146,31 @@ F-131 — DEFECT — CLOSED (1.8). B3, B7, §8. B3 fixes a cone and B7 a thread 
 F-132 — DEFECT — CLOSED (sop 1.2). sop §8. Register entries are one long line and truncate on paste, three times in one session. One entry per pass, broken at the sentence, and the last three words of the final line checked before commit. Landed at sop 1.2: the rule at §8, the EDIT ADDRESS list at §2.
 F-133 — DEFECT — CLOSED (1.8). Rebuild list. Craft calls the list the source of truth and has the assistant maintain it, but no file exists, so it lives in chat and dies with the chat. The list becomes a store file, rebuild.md, cited from craft 0 and 2B. Landed: rebuild.md created, cited at 0, 0B, 0A, 1A and 2B, with the 2B line carrying the duty to enter a pass before it runs.
 F-134 — DEFECT — OPEN. m-01, F-115. The retouch of #1 cannot close F-115 on its own; the entry says so. m-01 1.4 carries the tattoo tolerance, the forearm marks as a pass criterion, the hair settled to the frame's reading, and #1 accepted-with-fault. F-115 closes against m-01 1.4 by citation, not against the retouch.
+F-135 — DEFECT — CLOSED (sop 1.3). sop §2.
+No rule said how the chief and a production run reach each other, so handoffs assumed recall across separate chats.
+Agents cannot talk; the user is the bus, and every message names sender and recipient in its first line.
+State lives in the store files, and a fact not written to a file is re-asked.
+Landed at sop 1.3, §2.
+F-136 — DEFECT — CLOSED (sop 1.3). sop §2.
+Nothing required an instruction to name its performer, so a block could be pasted into the wrong file and read as valid.
+Every instruction names its performer in the first line; one that names none is bounced before its block is read.
+Landed at sop 1.3, §2.
+F-137 — DEFECT — CLOSED (sop 1.3). sop §2.
+A handoff omitted the store, so the incoming chief had to ask for a body a link would have served.
+Every handoff of chief duties carries repo, branch and the link for each file in play, under one heading; without it the handoff is bounced.
+Landed at sop 1.3, §2.
+F-138 — DEFECT — CLOSED (sop 1.3). sop §3.
+A number sent from production was treated as usable, though numbers drift against the file between the send and the apply.
+A producer supplies the anchor and the chief takes the number from the live blame page at apply time; a number is a convenience and is re-taken.
+Landed at sop 1.3, §3.
+F-139 — DEFECT — CLOSED (sop 1.3). sop §5.
+Production output existed only in chat, so compaction took unlanded items with it.
+Output lands in a scratch file first, one item per block, verbatim, and stays until placed; a scratch file carries no VERSION or HASH and is never cited.
+Landed at sop 1.3, §5.
+F-140 — DEFECT — OPEN. m-02 SLOTS.
+A framing row could say a breast was square to the lens and nothing else, so the verdict was unfalsifiable.
+Two frames were failed as square that stood at thirty and thirty-five degrees, areolae elliptical and half-turned away.
+The areola's shape is the check — circular is square, ellipse is turned — and the degrees are written down.
+Rule landed at m-02 1.1; the two frames still to be re-judged.
 
 COVERAGE. Thirty-nine numbers are dead in production — F-07 F-08 F-13 F-15 F-16 F-17 and F-28 to F-60 — and five are reconstructions, F-101's tail among them. F-01 to F-08 are second-hand. The register held no store file until 1.2 and was recoverable only from a production chat session summary; it is a store file now, and it is quoted rather than a chat. F-09 to F-12 are re-confirmed or re-worded by the chief before any verbatim quote. The hole from F-101 to F-116 was closed at 1.5; F-102 to F-114 were each read back from a commit before entry, and F-115 and F-116 stand open. Corrected at F-97.
