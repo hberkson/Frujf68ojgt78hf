@@ -1,5 +1,5 @@
-VERSION: 1.2
-HASH: m02-1.2-a
+VERSION: 1.3
+HASH: m02-1.3-a
 
 # M-02 — KATIE
 
@@ -19,16 +19,17 @@ Accepted against the spec as it stood. Where the frame and the spec disagree, th
 
 #1 — 000-UP-1, nape knot, dead-on — FROZEN — ACCEPTED — face and hair, primary identity
 000-HAIR — hair down, loose — HELD — hair reference only, never a face source
-#2 — waist-up three-quarter — EMPTY
+#2 — oblique chest, near breast turned — 02L — FILLED — ACCEPTED — projection carried as fault
 #3 — chest close-up, collarbone to underboob — EMPTY
 #4 — full body, front, feet in — EMPTY
 #5b — outer vulva — 5B-01, standing, front-on, low camera, thighs converging — FILLED — ACCEPTED — anatomy and grooming; lower-lip folds per 43
 5a — labia spread — held-open grab, front-on, fingers at the outer lips — FILLED — HELD — supplement, never replaces 5b
 BREAST-01 — dead-on, C cup — APPROVED — base and shape at 73, set width at 77, length lock at 79
-BREAST-02 — near breast edge-on, far nipple whole — ACCEPTED — profile and projection at 75, length lock at 79
+BREAST-02 — far breast edge-on, near breast turned, far nipple whole, nothing clipped. The carrier for profile and projection.
 #6 — not applicable, her asset only
-
-5b takes the standing frame with the near breast irrelevant — the vulva centred, mons and hood and labia and grooming readable, camera fixed. 5a takes the held-open end of a run and the interior is its whole job, so the mons may go and the framing row passes without it. The 5a grab's faults are warmth and wispy hair, all inherited from the source and all retouch or grade. Fingers hold to the end, no release.
+02R is not a #2 candidate. It is held as #3's carrier and is not judged against #2.
+5b takes the standing frame with the near breast irrelevant — the vulva centred, mons and hood and labia and grooming readable, camera fixed. 5a takes the held-open end of a run and the interior is its whole job, so the mons may go and the framing row passes without it. The 5a grab's faults are warmth and wispy hair, all inherited from the source and all retouch or grade. 
+Fingers hold to the end, no release.
 
 5a and 5b carry anatomy only, so one pair serves every model whose spec names the same length and character and whose skin sits in the same tone band.
 
@@ -65,6 +66,8 @@ Hair. Long, heavy, big loose gold curls, pale platinum running through the face-
 Colouring rule. Pale skin and very light blonde are mandatory. Gold is only allowed as warm light on top of them — never as a darker blonde or a tanned face.
 
 ## ANATOMY
+
+Structure before character. The vulva is a shallow curved almond set into the front of the pelvis, opening DOWN AND FORWARD on an axis about 45 degrees below horizontal and about 30 degrees toward the camera; the canal runs away and up behind the pubic bone, so from the front you see the vestibule floor and never the inside of the canal. It has a boundary at each end: the HOOD at the top, a soft fold low on the mons, and the POSTERIOR EDGE at the perineum, below and behind. The lips live inside those boundaries, run the full length of the almond, and close into both; they terminate on the posterior edge and do not pass it. The lips JUT OUT slightly at the top from under the hood and only then descend — that fixed top is what stops them reading as hanging. Lips thin sheets, wider than they are thick, 3 to 4 mm, each with a free edge, pale pink-grey and matte, barely deeper than the skin, the left longer than the right. They stand proud of the body with their own soft shadow behind them and are never flush or sunk. Outer lips closed either side as soft pads. Mons flat and unremarkable, fine even stipple stopping at the vulva's lower edge, no stipple below it and no dark patch. Shaved with a few days' regrowth: even fine stipple over the mons and inner thighs, no patchiness.
 
 Long inner labia, thin and smooth-edged, hanging past the outer lips and down between the thighs, the lower edge gathering into small soft folds rather than tapering clean. Held close, no bulk. Outer lips closed in a neat seam; inner tissue showing only in the bottom fifth of the seam, one small pale nub, oblique. Mons flat and unremarkable. Shaved with a few days' regrowth: even fine stipple over the mons and inner thighs, no patchiness, no stubble shadow.
 
@@ -110,7 +113,7 @@ TONE — PROPOSED. Playful, direct, unbothered. Not reverential, not severe.
 
 4. Load test: a hard frame with a hand in it, motion, a tight crop. Drift means the set is thin — return to 3, not to a new face.
 
-5. The 45 is built in two passes, never one. Stage one is the angle alone, nipples frozen, and it overshoots and stalls both; the correction is ten degrees per pass off the best frame, not a fresh start. Stage two is projection alone off the chosen frame. The carrier pass is the one where the near breast is edge-on, its nipple clear of the silhouette with air beyond it, and nothing clipped at either edge. Camera still throughout.
+5. The 45 is built in two passes, never one. Stage one is the angle alone, nipples frozen, and it overshoots and stalls both; the correction is ten degrees per pass off the best frame, not a fresh start. Stage two is projection alone off the chosen frame. The carrier pass is the one where the far breast is edge-on, its nipple clear of the silhouette with air beyond it, and nothing clipped at either edge. Camera still throughout.
 
 6. 1080 is a rebuild, never an upscale. Draft at 720; when a beat passes, the start frame is regenerated from the reference set and the run repeated at 1080. An upscaler invents the detail it is missing and labial edges and the seam are exactly where the invention shows. Upscaling is only for a grab wanted for inspection, never for the archive.
 
