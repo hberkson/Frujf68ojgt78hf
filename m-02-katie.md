@@ -39,13 +39,13 @@ A row that says a breast is "square to the lens" must name the ellipse of the ar
 
 ## PHYSICAL
 
-5'9", head ≈ 9.5 in, so 7.6 heads tall. Shoulders hold at 1.65 head heights (≈15.7 in), hips 1.46 (≈13.9 in), waist 1.1 (≈10.5 in flat width from the 32 in circumference). Straight soft column, minimal waist pinch. Hip to floor shortened to 3.6 heads, torso lengthened to 2.4 heads above the hip, medium neck. Slender thighs, no gap, soft not defined. Shaved. Classic upright posture, no weight shift. Freckles on the face and chest, thinning to a scatter on the arms, pale.
+5'9", head ≈ 9.5 in, so 7.6 heads tall. Shoulders hold at 1.65 head heights (≈15.7 in), hips 1.46 (≈13.9 in) and about seven-eighths of shoulder width, waist 1.1 (≈10.5 in flat width from the 32 in circumference). Straight soft column, minimal waist pinch. Hip to floor shortened to 3.6 heads, torso lengthened to 2.4 heads above the hip, medium neck. Slender thighs, no gap, soft not defined. Shaved. Classic upright posture, no weight shift. Freckles on the face and chest, thinning to a scatter on the arms, pale.
 
-Hips are carried as a marker, never as "shapely". Width holds at 1.46 head heights with the outer curve carried through the trochanter and a break at the waist, so the line is a curve and not a straight fall. Shapely is that curve; thicc is any width past 1.46.
+Hips are carried as a marker, never as "shapely". Head heights cannot be counted off a jaw crop, so the check is the shoulder in the frame: hips sit about seven-eighths of shoulder width, the widest point level with the pubis and carried through the trochanter, the thigh tapering immediately below it. The outer line is one continuous curve from the waist with no hollow and no second flare at the top of the thigh — a double hip is a fail. Shapely is that curve; thicc is anything past the seven-eighths.
 
 Very pale skin, cool-toned, with a warm pink flush across the face, throat and upper chest. Real pore texture, never glassy or airbrushed.
 
-Fine brown freckles, dense across the nose, cheeks and chest, thinning to scattered single dots on the arms. Never on the abdomen.
+Fine brown freckles, dense across the nose, cheeks and chest, thinning to scattered single dots on the arms, and single sparse dots on the abdomen. Dense nowhere below the chest.
 
 Skin. Very pale and cool through the forehead, warm pink flush on both cheek apples and the throat. Dense freckling across the nose bridge, the inner cheeks, under both eyes and above the upper lip — brown, fine, irregular, not a cosmetic pattern.
 
@@ -63,7 +63,7 @@ Jaw and chin. Long lower face. Soft but defined jaw, chin rounded with a small c
 
 Hair. Long, heavy, big loose gold curls, pale platinum running through the face-framing pieces, deep part on her left, volume collapsing forward over the forehead and both shoulders.
 
-Colouring rule. Pale skin and very light blonde are mandatory. Gold is only allowed as warm light on top of them — never as a darker blonde or a tanned face.
+Colouring rule. Pale skin is mandatory. Hair runs the range from pale platinum through soft gold to a deeper gold, all of it light, and any of the three is hers. Never paper white, never a darker blonde, never a tanned face.
 
 ## ANATOMY
 
@@ -79,7 +79,7 @@ Nipple in profile: 28 px on a 120 px projection, so about 0.23 of projection —
 
 Set is wide with a broad flat sternum plane between the breasts. C cup on that base.
 
-Nipple length has no ratio and swings between stub and spike. "Long" alone is licence and the engine will double it; "no longer than the areola is wide" alone collapses it to a stub sunk in a swollen areola. The lock is a band with a floor and a ceiling: the nipple projects between a third and a half of the areola's width. The stub frames sat under a fifth, the spikes at more than one.
+Projection is carried as an accepted fault across the set and no frame fails on it. The band is a fifth to a third of the areola's width, nothing fails under a fifth, and anything past a third is a bonus. The areola carries the ceiling instead — about a third of the breast width and no larger — so the engine cannot trade length for a swollen areola. The stub frames sat under a fifth and stand accepted; the spikes at more than one.
 
 Tone: pale pink-grey, matte, barely deeper than the skin. The interior the palest lit surface, the labia the darker contrast either side.
 
@@ -93,7 +93,7 @@ No jewellery. No watch.
 
 ## NEVER
 
-Tan skin or an all-over warm cast, platinum or white hair, dark eyes, doll face, gaunt or hollow face, heavy thigh, thick waist, tattoos, piercings, patchy stubble, full or corrugated labia, open seam, dark or large areolae, upper-pole fullness, large breasts, glossed or plastic skin, dense freckles below the chest.
+Tan skin, paper-white hair, dark eyes, doll face, gaunt or hollow face, heavy thigh, thick waist, tattoos, piercings, patchy stubble, full or corrugated labia, open seam, dark or large areolae, upper-pole fullness, large breasts, glossed or plastic skin.
 
 ## READS AS
 
@@ -115,7 +115,7 @@ TONE — PROPOSED. Playful, direct, unbothered. Not reverential, not severe.
 
 5. The 45 is built in two passes, never one. Stage one is the angle alone, nipples frozen, and it overshoots and stalls both; the correction is ten degrees per pass off the best frame, not a fresh start. Stage two is projection alone off the chosen frame. The carrier pass is the one where the far breast is edge-on, its nipple clear of the silhouette with air beyond it, and nothing clipped at either edge. Camera still throughout.
 
-6. 1080 is a rebuild, never an upscale. Draft at 720; when a beat passes, the start frame is regenerated from the reference set and the run repeated at 1080. An upscaler invents the detail it is missing and labial edges and the seam are exactly where the invention shows. Upscaling is only for a grab wanted for inspection, never for the archive.
+6. Stills are built at 4K and never at 2K, and never upscaled from a smaller build — an upscaler invents exactly at the labial edge and the seam. Resolution is necessary and not sufficient: a feature under about a fortieth of the frame's long edge cannot be got from wording, so the smallest anatomy is patched from a better reference at its own scale and composited back. 1080 remains the floor for video grabs only.
 
 ## PASS CRITERIA
 
