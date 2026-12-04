@@ -27,6 +27,7 @@ Accepted against the spec as it stood. Where the frame and the spec disagree, th
 BREAST-01 — dead-on, C cup — APPROVED — size and shape spec
 BREAST-02 — near breast edge-on, far nipple whole — ACCEPTED — profile and projection
 #6 — not applicable, her asset only
+
 5b takes the standing frame with the near breast irrelevant — the vulva centred, mons and hood and labia and grooming readable, camera fixed. 5a takes the held-open end of a run and the interior is its whole job, so the mons may go and the framing row passes without it. The 5a grab's faults are warmth and wispy hair, all inherited from the source and all retouch or grade. Fingers hold to the end, no release.
 
 5a and 5b carry anatomy only, so one pair serves every model whose spec names the same length and character and whose skin sits in the same tone band; reuse is the default across pale, slender models and is logged at both slots. A different tone band or a different character takes a pair of its own.
@@ -41,7 +42,7 @@ Hips are carried as a marker, never as "shapely". Width holds at 1.46 head heigh
 
 Very pale skin, cool-toned, with a warm pink flush across the face, throat and upper chest. Real pore texture, never glassy or airbrushed.
 
-Warm peach-gold blonde, long, loose curl, ash-gold at the root. Never platinum, never white.
+Fine brown freckles, dense across the nose, cheeks and chest, thinning to scattered single dots on the arms. Never on the abdomen.
 
 Skin. Very pale and cool through the forehead, warm pink flush on both cheek apples and the throat. Dense freckling across the nose bridge, the inner cheeks, under both eyes and above the upper lip — brown, fine, irregular, not a cosmetic pattern.
 
@@ -65,6 +66,8 @@ Colouring rule. Pale skin and very light blonde are mandatory. Gold is only allo
 
 Long inner labia, thin and smooth-edged, hanging past the outer lips and down between the thighs, the lower edge gathering into small soft folds rather than tapering clean. Held close, no bulk. Outer lips closed in a neat seam; inner tissue showing only in the bottom fifth of the seam, one small pale nub, oblique. Mons flat and unremarkable. Shaved with a few days' regrowth: even fine stipple over the mons and inner thighs, no patchiness, no stubble shadow.
 
+Accepted from the 5b source rather than corrected; the frame is the spec on this and the NEVER list reads patchy stubble only.
+
 Base is long and shallow — root-to-fold about 150 px against only 120 px of forward projection, so the breast sits low and flat rather than hemispherical. Upper pole slopes almost straight off the collarbone with no fullness; the apex sits low on the base; the lower pole is full and rounds back in a long concave sweep to the chest wall. No implant shelf, soft tissue throughout.
 
 Nipple in profile: 28 px on a 120 px projection, so about 0.23 of projection — long, cylindrical, tapered to a point, angled slightly down and out. Areola pale pink, about two-thirds the nipple length in diameter, soft-edged, no demarcation.
@@ -85,11 +88,11 @@ No jewellery. No watch.
 
 ## NEVER
 
-Tan or warm skin, platinum or white hair, dark eyes, doll face, gaunt or hollow face, heavy thigh, thick waist, moles, tattoos, piercings, patchy stubble or stubble shadow on the mons, full or corrugated labia, open seam, dark or large areolae, upper-pole fullness, large breasts, glossed or plastic skin, freckles below the chest.
+Tan skin or an all-over warm cast, platinum or white hair, dark eyes, doll face, gaunt or hollow face, heavy thigh, thick waist, tattoos, piercings, patchy stubble, full or corrugated labia, open seam, dark or large areolae, upper-pole fullness, large breasts, glossed or plastic skin, dense freckles below the chest.
 
 ## READS AS
 
-Early-2000s Penthouse — cool, pale, studio-lit, softly explicit. Warmth sits in the light and the grade, never in the skin.
+Early-2000s Penthouse — cool, pale, studio-lit, softly explicit. Warmth sits in the light, the grade and the flush, never in the base skin.
 
 VOICE — PROPOSED. Light and quick, slightly breathy, close. Short lines left to land. Moans thin and high, not low.
 
@@ -99,11 +102,15 @@ TONE — PROPOSED. Playful, direct, unbothered. Not reverential, not severe.
 
 1. Face is frozen. Every later frame derives from 000-UP-1, never from an earlier edit and never from the last frame of a chapter.
 
-2. Complete the set in slot order 2, 3, 4, 5b. Thirty candidates were run and 30 kept; the set above is the set.
+2. Complete the set in slot order 2, 3, 4, 5b, BREAST-01, BREAST-02. Thirty candidates were run and 30 kept; the set above is the set.
 
 3. Lock one background and one key light across the whole set.
 
 4. Load test: a hard frame with a hand in it, motion, a tight crop. Drift means the set is thin — return to 3, not to a new face.
+
+5. The 45 is built in two passes, never one. Stage one is the angle alone, nipples frozen, and it overshoots and stalls both; the correction is ten degrees per pass off the best frame, not a fresh start. Stage two is projection alone off the chosen frame. The carrier pass is the one where the near breast is edge-on, its nipple clear of the silhouette with air beyond it, and nothing clipped at either edge. Camera still throughout.
+
+6. 1080 is a rebuild, never an upscale. Draft at 720; when a beat passes, the start frame is regenerated from the reference set and the run repeated at 1080. An upscaler invents the detail it is missing and labial edges and the seam are exactly where the invention shows. Upscaling is only for a grab wanted for inspection, never for the archive.
 
 ## PASS CRITERIA
 
