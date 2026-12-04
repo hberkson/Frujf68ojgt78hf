@@ -1,5 +1,5 @@
-VERSION: 1.1
-HASH: m02-1.1-a
+VERSION: 1.2
+HASH: m02-1.2-a
 
 # M-02 — KATIE
 
@@ -24,8 +24,8 @@ Accepted against the spec as it stood. Where the frame and the spec disagree, th
 #4 — full body, front, feet in — EMPTY
 #5b — outer vulva — 5B-01, standing, front-on, low camera, thighs converging — FILLED — ACCEPTED — anatomy and grooming; lower-lip folds per 43
 5a — labia spread — held-open grab, front-on, fingers at the outer lips — FILLED — HELD — supplement, never replaces 5b
-BREAST-01 — dead-on, C cup — APPROVED — size and shape spec at 71 and 75, length lock at 77
-BREAST-02 — near breast edge-on, far nipple whole — ACCEPTED — profile and projection at 73, length lock at 77
+BREAST-01 — dead-on, C cup — APPROVED — base and shape at 73, set width at 77, length lock at 79
+BREAST-02 — near breast edge-on, far nipple whole — ACCEPTED — profile and projection at 75, length lock at 79
 #6 — not applicable, her asset only
 
 5b takes the standing frame with the near breast irrelevant — the vulva centred, mons and hood and labia and grooming readable, camera fixed. 5a takes the held-open end of a run and the interior is its whole job, so the mons may go and the framing row passes without it. The 5a grab's faults are warmth and wispy hair, all inherited from the source and all retouch or grade. Fingers hold to the end, no release.
@@ -104,7 +104,7 @@ TONE — PROPOSED. Playful, direct, unbothered. Not reverential, not severe.
 
 1. Face is frozen. Every later frame derives from 000-UP-1, never from an earlier edit and never from the last frame of a chapter.
 
-2. Complete the set in slot order 2, 3, 4, 5b, BREAST-01, BREAST-02. Thirty candidates were run and 30 kept; the set above is the set.
+2. Complete the set in slot order 2, 3, 4. Thirty candidates were run and 30 kept; the set above is the set.
 
 3. Lock one background and one key light across the whole set.
 
