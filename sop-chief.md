@@ -1,5 +1,5 @@
-VERSION: 1.2
-HASH: sop-1.2-a
+VERSION: 1.3
+HASH: sop-1.3-a
 SOP — CHIEF. Chief-side only. Production never reads this file; anything production must obey lives in craft.md.
 CRAFT IS UPSTREAM. This file points at craft for wording and never restates it. Where a sentence appears in both, craft's version is live.
 
@@ -17,6 +17,12 @@ A block arriving without its declaration is bounced and re-sent, not read.
 
 Contiguous lines are delivered as one block replacing the range. Where two changes sit apart, re-pasting unchanged text between them to make one range is cheaper than two deliveries.
 
+Agents cannot talk to each other. The user is the bus: every message between the chief and a production run passes through the user, and names sender and recipient in its first line. State lives in the store files — a fact not written to a file is re-asked, not recalled.
+
+Every instruction names its performer in the first line. An instruction that names none is bounced before its block is read; the same block pasted into the wrong performer's file is the failure the naming prevents.
+
+Every handoff of chief duties carries the store — repo, branch, and the link for each file in play, under one heading. A handoff without the store is bounced before its blocks are read; the incoming chief fetches what it needs and requests a paste only where a link fails. Links are read-through under 4 — the header in the file is still the identity.
+
 EDIT ADDRESS — every instruction to change a file opens with a labelled list, one field per line, in this order: File, Location, Begins, Above, Below, Blank. File is the path. Location is the line number and whether the edit replaces that line or sits after it. Begins is the first words of the target line. Above and Below are the first words of the lines either side, or NONE at a file edge. Blank is one of ABOVE, BELOW, BOTH or NEITHER, and it is the blank-line statement. The anchor words lead and the number follows; where the two disagree the anchor wins and the number is re-taken. An instruction missing a field, or carrying the list out of order, is bounced before the block is read, and the file is not touched.
 
 3. POSITION AND INSTRUMENTS
@@ -24,6 +30,8 @@ EDIT ADDRESS — every instruction to change a file opens with a labelled list, 
 Position comes from the blame page, which is never cached. Content comes from the blob page or the contents API, never from raw. Whitespace comes from the compare patch — the only instrument that shows it; base64, raw and rendered markdown all drop or add it. A line count comes from the blob page header, never from a count in chat.
 
 Line numbers are never estimated and never carried forward across a commit.
+
+A producer supplies the anchor, never the number: it quotes the line it means, and the chief takes the number from the live blame page at apply time. A number sent from production is a convenience and is re-taken; an anchor without a number is complete.
 
 4. PIN RULE
 
@@ -40,6 +48,8 @@ A file that carries a version rotates its prev slot on every bump. The prev slot
 A version moves only when production work lands. Additions that change nothing production does — register entries, subject notes — do not bump it, and the header stays where it is.
 
 5. WRITE PATH
+
+Capture before apply. Production output lands in a scratch file first, one item per block, verbatim, and stays there until the items are placed. A scratch file carries no VERSION and no HASH and is never cited as a source; it is debris once its items are landed.
 
 Paste is the write path. No automated write exists and no in-chat page has landed one. Write in blocks short enough to survive copy, each ending on a checkable line.
 
@@ -97,6 +107,8 @@ A message missing any gate-block line is returned unread, with the line named. T
 Two bounces in a row and the gate has lapsed: the whole of craft.md is re-read from the top before anything else, and the lapse is logged.
 
 11. VERSION LOG
+
+1.3 — channel and capture: agents cannot talk, the user is the bus, state in the files at 2 — S1. Performer named in the first line, unnamed instruction bounced, at 2 — S2. The store travels with the handoff at 2 — S3. The anchor is the producer's and the number the chief's at 3 — S4. Capture into a scratch file before apply, never cited, at 5 — S5. No other change.
 
 1.2 — delivery and register: the EDIT ADDRESS list at 2, naming file, line, anchor, neighbours and blank-line state before every edit. At 8, one entry per pass, a sentence to a line, and the last three words read back before commit — F-132. No other change.
 
