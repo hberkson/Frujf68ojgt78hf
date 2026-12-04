@@ -209,5 +209,13 @@ Reuse copies the frame into the model's own reference set, so the copy is hers t
 The rule is written as reuse by default where length, character and tone band match; a different band or character takes a pair of its own.
 It arrived written against a #5 parent that does not exist, so 5a and 5b were named in the rows to give it an address.
 Landed at m-02 1.1.
+F-148 — DEFECT — CLOSED (m-02 1.1). m-02 SLOTS, ANATOMY.
+BREAST-01 carried "size and shape spec" with nothing behind it; the backing text existed only in ANATOMY and the row did not reach it.
+The row now points at the base and shape paragraph and the set width.
+Landed at m-02 1.1.
+F-149 — DEFECT — CLOSED (m-02 1.1). m-02 SLOTS, ANATOMY.
+BREAST-02 carried "profile and projection" with nothing behind it, and the nipple-length lock was unreachable from the row.
+The row now points at the profile paragraph and the length lock.
+Landed at m-02 1.1.
 
 COVERAGE. Thirty-nine numbers are dead in production — F-07 F-08 F-13 F-15 F-16 F-17 and F-28 to F-60 — and five are reconstructions, F-101's tail among them. F-01 to F-08 are second-hand. The register held no store file until 1.2 and was recoverable only from a production chat session summary; it is a store file now, and it is quoted rather than a chat. F-09 to F-12 are re-confirmed or re-worded by the chief before any verbatim quote. The hole from F-101 to F-116 was closed at 1.5; F-102 to F-114 were each read back from a commit before entry, and F-115 and F-116 stand open. Corrected at F-97.
