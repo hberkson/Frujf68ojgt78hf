@@ -228,5 +228,9 @@ F-151 — DEFECT — CLOSED (m-02 1.2). m-02 SLOTS.
 F-140 named two failed frames and the store held no identity for either, so the re-judge had nothing to point at.
 The frames are Katie-Chest-02R-Primary, the #2 candidate, and Katie-Chest-02L-Reference, its back reference.
 Landed at m-02 1.2.
+F-152 — DEFECT — CLOSED (m-02 1.2). m-02 SLOTS.
+5a carried two faults, warmth and wispy hair, with no decision recorded on either.
+Both are accepted as the frame stands — no retouch, no re-render — and the light stubble shadow on the mons is accepted with them.
+The shadow already sits inside F-143 and the ANATOMY paragraph that makes the 5b frame the spec, so no sheet change follows.
 
 COVERAGE. Thirty-nine numbers are dead in production — F-07 F-08 F-13 F-15 F-16 F-17 and F-28 to F-60 — and five are reconstructions, F-101's tail among them. F-01 to F-08 are second-hand. The register held no store file until 1.2 and was recoverable only from a production chat session summary; it is a store file now, and it is quoted rather than a chat. F-09 to F-12 are re-confirmed or re-worded by the chief before any verbatim quote. The hole from F-101 to F-116 was closed at 1.5; F-102 to F-114 were each read back from a commit before entry, and F-115 and F-116 stand open. Corrected at F-97.
