@@ -1,12 +1,13 @@
-VERSION: 1.6
-HASH: reg-1.6-a
+VERSION: 1.9
+HASH: reg-1.9-a
 REGISTER — Heather project. One sequence for all performers; a performer is named in an entry only where the finding is specific to one.
 Numeric order, never renumbered, never skipped. Sort on the STATUS field.
 STATUS INDEX
-  DEFECT: F-09 F-10 F-19 F-20 F-25 F-26 F-61 F-62 F-63 F-64 F-65 F-67 F-68 F-69 F-70 F-71 F-72 F-73 F-74 F-75 F-76 F-77 F-78 F-79 F-80 F-81 F-84 F-85 F-86 F-87 F-88 F-89 F-90 F-91 F-92 F-93 F-94 F-95 F-96 F-115 F-116 F-117 F-118 F-119 F-120 F-121 F-122 F-123 F-124 F-125 F-126 F-127 F-128 F-129 F-130 F-132 F-134
+  DEFECT: F-09 F-10 F-19 F-20 F-25 F-26 F-61 F-62 F-63 F-64 F-65 F-67 F-68 F-69 F-70 F-71 F-72 F-73 F-74 F-75 F-76 F-77 F-78 F-79 F-80 F-81 F-84 F-85 F-86 F-87 F-88 F-89 F-90 F-91 F-92 F-93 F-94 F-95 F-96 F-115 F-116 F-117 F-118 F-119 F-120 F-121 F-122 F-123 F-124 F-125 F-126 F-127 F-128 F-129 F-130 F-134 F-140
   ADVISORY: F-21
   PROPOSAL: F-11 F-12
-CLOSED: F-01 F-02 F-03 F-04 F-05 F-06 F-14 F-18 F-22 F-23 F-24 F-27 F-66 F-82 F-83 F-97 F-98 F-99 F-100 F-101 F-102 F-103 F-104 F-105 F-106 F-107 F-108 F-109 F-110 F-111 F-112 F-113 F-114 F-131 F-133
+
+  CLOSED: F-01 F-02 F-03 F-04 F-05 F-06 F-14 F-18 F-22 F-23 F-24 F-27 F-66 F-82 F-83 F-97 F-98 F-99 F-100 F-101 F-102 F-103 F-104 F-105 F-106 F-107 F-108 F-109 F-110 F-111 F-112 F-113 F-114 F-131 F-133 F-135 F-136 F-137 F-138 F-139 F-141 F-142 F-143 F-144 F-145 F-146 F-147 F-148 F-149 F-150 F-151 F-152
   DEAD: F-07 F-08 F-13 F-15 F-16 F-17 F-28 F-29 F-30 F-31 F-32 F-33 F-34 F-35 F-36 F-37 F-38 F-39 F-40 F-41 F-42 F-43 F-44 F-45 F-46 F-47 F-48 F-49 F-50 F-51 F-52 F-53 F-54 F-55 F-56 F-57 F-58 F-59 F-60
 Dead numbers keep their slot and are never reused.
 RECONSTRUCTED entries may not be quoted verbatim until re-confirmed.
@@ -146,5 +147,90 @@ F-131 — DEFECT — CLOSED (1.8). B3, B7, §8. B3 fixes a cone and B7 a thread 
 F-132 — DEFECT — CLOSED (sop 1.2). sop §8. Register entries are one long line and truncate on paste, three times in one session. One entry per pass, broken at the sentence, and the last three words of the final line checked before commit. Landed at sop 1.2: the rule at §8, the EDIT ADDRESS list at §2.
 F-133 — DEFECT — CLOSED (1.8). Rebuild list. Craft calls the list the source of truth and has the assistant maintain it, but no file exists, so it lives in chat and dies with the chat. The list becomes a store file, rebuild.md, cited from craft 0 and 2B. Landed: rebuild.md created, cited at 0, 0B, 0A, 1A and 2B, with the 2B line carrying the duty to enter a pass before it runs.
 F-134 — DEFECT — OPEN. m-01, F-115. The retouch of #1 cannot close F-115 on its own; the entry says so. m-01 1.4 carries the tattoo tolerance, the forearm marks as a pass criterion, the hair settled to the frame's reading, and #1 accepted-with-fault. F-115 closes against m-01 1.4 by citation, not against the retouch.
+F-135 — DEFECT — CLOSED (sop 1.3). sop §2.
+No rule said how the chief and a production run reach each other, so handoffs assumed recall across separate chats.
+Agents cannot talk; the user is the bus, and every message names sender and recipient in its first line.
+State lives in the store files, and a fact not written to a file is re-asked.
+Landed at sop 1.3, §2.
+F-136 — DEFECT — CLOSED (sop 1.3). sop §2.
+Nothing required an instruction to name its performer, so a block could be pasted into the wrong file and read as valid.
+Every instruction names its performer in the first line; one that names none is bounced before its block is read.
+Landed at sop 1.3, §2.
+F-137 — DEFECT — CLOSED (sop 1.3). sop §2.
+A handoff omitted the store, so the incoming chief had to ask for a body a link would have served.
+Every handoff of chief duties carries repo, branch and the link for each file in play, under one heading; without it the handoff is bounced.
+Landed at sop 1.3, §2.
+F-138 — DEFECT — CLOSED (sop 1.3). sop §3.
+A number sent from production was treated as usable, though numbers drift against the file between the send and the apply.
+A producer supplies the anchor and the chief takes the number from the live blame page at apply time; a number is a convenience and is re-taken.
+Landed at sop 1.3, §3.
+F-139 — DEFECT — CLOSED (sop 1.3). sop §5.
+Production output existed only in chat, so compaction took unlanded items with it.
+Output lands in a scratch file first, one item per block, verbatim, and stays until placed; a scratch file carries no VERSION or HASH and is never cited.
+Landed at sop 1.3, §5.
+F-140 — DEFECT — OPEN. m-02 SLOTS.
+A framing row could say a breast was square to the lens and nothing else, so the verdict was unfalsifiable.
+Two frames were failed as square that stood at thirty and thirty-five degrees, areolae elliptical and half-turned away.
+The areola's shape is the check — circular is square, ellipse is turned — and the degrees are written down.
+Rule landed at m-02 1.1; the two frames still to be re-judged.
+F-141 — DEFECT — CLOSED (m-02 1.1). m-02 PHYSICAL.
+Hips were carried as "shapely", which measures nothing.
+Width holds at 1.46 head heights, the outer curve carried through the trochanter with a break at the waist, so the line is a curve and not a straight fall.
+Shapely is that curve; thicc is any width past 1.46.
+Landed at m-02 1.1.
+F-142 — DEFECT — CLOSED (m-02 1.1). m-02 SLOTS.
+Nothing said what 5b and 5a each take, so acceptance was a matter of whoever judged.
+5b takes the standing frame with the near breast irrelevant; 5a takes the held-open end of a run and the interior is its whole job, the mons permitted to go.
+Fingers hold to the end with no release.
+Landed at m-02 1.1.
+F-143 — DEFECT — CLOSED (m-02 1.1). m-02 ANATOMY, NEVER.
+Regrowth was accepted from the 5b source but nothing recorded it, and the NEVER list still forbade the stubble shadow the accepted frame carries.
+Acceptance is written at ANATOMY and the NEVER list reads patchy stubble only.
+Landed at m-02 1.1.
+F-144 — DEFECT — CLOSED (m-02 1.1). m-02 PHYSICAL.
+The spec contradicted the likeness on tone and freckling, 35 read sparse against 39's dense, and moles were forbidden on a body that carries them.
+Cool base holds; the warm flush is hers and is carried in the frame, not graded out.
+Freckles are dense on face and chest and thin to single dots on the arms, and the moles are left alone.
+NEVER drops moles and reads tan skin or an all-over warm cast.
+Landed at m-02 1.1.
+F-145 — DEFECT — CLOSED (m-02 1.1). m-02 GENERATION PLAN.
+The 45 was built in one pass, which overshoots the angle and stalls the projection together.
+Stage one is the angle alone with nipples frozen, corrected ten degrees per pass off the best frame; stage two is projection alone off the chosen frame.
+The carrier pass is named, near breast edge-on with its nipple clear of the silhouette.
+Landed at m-02 1.1, step 5.
+F-146 — DEFECT — CLOSED (m-02 1.1). m-02 GENERATION PLAN.
+1080 was reached by upscaling, which invents what it lacks exactly at the labial edge and the seam.
+1080 is a rebuild: draft at 720, and on a passing beat regenerate the start frame from the set and repeat at 1080.
+Upscaling serves inspection only, never the archive.
+Landed at m-02 1.1, step 6.
+F-147 — DEFECT — CLOSED (m-02 1.1). m-02 SLOTS.
+Nothing stated that a vulva frame carries across models, so the practice read as accidental and each new pale model would render the hard thing again.
+Reuse is already the practice — katie and valerie carry the same standing vulva frame — and a frame is rendered anew only where the anatomy differs, small inner labia being what forces it.
+Reuse copies the frame into the model's own reference set, so the copy is hers to retouch and no other model moves.
+The rule is written as reuse by default where length, character and tone band match; a different band or character takes a pair of its own.
+It arrived written against a #5 parent that does not exist, so 5a and 5b were named in the rows to give it an address.
+Landed at m-02 1.1.
+F-148 — DEFECT — CLOSED (m-02 1.2). m-02 SLOTS, ANATOMY.
+BREAST-01 carried "size and shape spec" with nothing behind it; the backing text existed only in ANATOMY and the row did not reach it.
+The row now points at the base and shape paragraph and the set width.
+Landed at m-02 1.2.
+F-149 — DEFECT — CLOSED (m-02 1.2). m-02 SLOTS, ANATOMY.
+BREAST-02 carried "profile and projection" with nothing behind it, and the nipple-length lock was unreachable from the row.
+The row now points at the profile paragraph and the length lock.
+Landed at m-02 1.2.
+F-150 — DEFECT — CLOSED (m-02 1.2). m-02 header, SLOTS, GENERATION PLAN.
+The BREAST-01 and BREAST-02 pointer edits landed without the 1.2 bump, so the header still read 1.1 and F-148 and F-149 cited a version that did not exist.
+Both rows also pointed at lines that did not carry their claims — 71 is the regrowth acceptance and 73 the base and shape; 77 is set width and the length lock is 79.
+Step 2 of the plan still listed 5b, BREAST-01 and BREAST-02 as to build after all three had landed.
+Header bumped to 1.2, the three rows repointed to 73, 75, 77 and 79, and step 2 cut to 2, 3, 4.
+Landed at m-02 1.2; class F-100.
+F-151 — DEFECT — CLOSED (m-02 1.2). m-02 SLOTS.
+F-140 named two failed frames and the store held no identity for either, so the re-judge had nothing to point at.
+The frames are Katie-Chest-02R-Primary, the #2 candidate, and Katie-Chest-02L-Reference, its back reference.
+Landed at m-02 1.2.
+F-152 — DEFECT — CLOSED (m-02 1.2). m-02 SLOTS.
+5a carried two faults, warmth and wispy hair, with no decision recorded on either.
+Both are accepted as the frame stands — no retouch, no re-render — and the light stubble shadow on the mons is accepted with them.
+The shadow already sits inside F-143 and the ANATOMY paragraph that makes the 5b frame the spec, so no sheet change follows.
 
 COVERAGE. Thirty-nine numbers are dead in production — F-07 F-08 F-13 F-15 F-16 F-17 and F-28 to F-60 — and five are reconstructions, F-101's tail among them. F-01 to F-08 are second-hand. The register held no store file until 1.2 and was recoverable only from a production chat session summary; it is a store file now, and it is quoted rather than a chat. F-09 to F-12 are re-confirmed or re-worded by the chief before any verbatim quote. The hole from F-101 to F-116 was closed at 1.5; F-102 to F-114 were each read back from a commit before entry, and F-115 and F-116 stand open. Corrected at F-97.
