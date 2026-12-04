@@ -1,5 +1,5 @@
-VERSION: 1.0
-HASH: m02-1.0-a
+VERSION: 1.1
+HASH: m02-1.1-a
 
 # M-02 — KATIE
 
