@@ -1,5 +1,5 @@
-VERSION: 1.2
-HASH: m02-1.2-a
+VERSION: 1.3
+HASH: m02-1.3-a
 
 # M-02 — KATIE
 
@@ -19,16 +19,17 @@ Accepted against the spec as it stood. Where the frame and the spec disagree, th
 
 #1 — 000-UP-1, nape knot, dead-on — FROZEN — ACCEPTED — face and hair, primary identity
 000-HAIR — hair down, loose — HELD — hair reference only, never a face source
-#2 — waist-up three-quarter — EMPTY
+#2 — oblique chest, near breast turned — 02L — FILLED — ACCEPTED — projection carried as fault
 #3 — chest close-up, collarbone to underboob — EMPTY
-#4 — full body, front, feet in — EMPTY
+#4 — full body, front, feet in — FILLED — ACCEPTED — master, head placed; projection and long-leg faults carried
 #5b — outer vulva — 5B-01, standing, front-on, low camera, thighs converging — FILLED — ACCEPTED — anatomy and grooming; lower-lip folds per 43
 5a — labia spread — held-open grab, front-on, fingers at the outer lips — FILLED — HELD — supplement, never replaces 5b
 BREAST-01 — dead-on, C cup — APPROVED — base and shape at 73, set width at 77, length lock at 79
-BREAST-02 — near breast edge-on, far nipple whole — ACCEPTED — profile and projection at 75, length lock at 79
+BREAST-02 — far breast edge-on, near breast turned, far nipple whole, nothing clipped. The carrier for profile and projection.
 #6 — not applicable, her asset only
-
-5b takes the standing frame with the near breast irrelevant — the vulva centred, mons and hood and labia and grooming readable, camera fixed. 5a takes the held-open end of a run and the interior is its whole job, so the mons may go and the framing row passes without it. The 5a grab's faults are warmth and wispy hair, all inherited from the source and all retouch or grade. Fingers hold to the end, no release.
+02R is not a #2 candidate. It is held as #3's carrier and is not judged against #2.
+5b takes the standing frame with the near breast irrelevant — the vulva centred, mons and hood and labia and grooming readable, camera fixed. 5a takes the held-open end of a run and the interior is its whole job, so the mons may go and the framing row passes without it. The 5a grab's faults are warmth and wispy hair, all inherited from the source and all retouch or grade. 
+Fingers hold to the end, no release.
 
 5a and 5b carry anatomy only, so one pair serves every model whose spec names the same length and character and whose skin sits in the same tone band.
 
@@ -38,13 +39,13 @@ A row that says a breast is "square to the lens" must name the ellipse of the ar
 
 ## PHYSICAL
 
-5'9", head ≈ 9.5 in, so 7.6 heads tall. Shoulders hold at 1.65 head heights (≈15.7 in), hips 1.46 (≈13.9 in), waist 1.1 (≈10.5 in flat width from the 32 in circumference). Straight soft column, minimal waist pinch. Hip to floor shortened to 3.6 heads, torso lengthened to 2.4 heads above the hip, medium neck. Slender thighs, no gap, soft not defined. Shaved. Classic upright posture, no weight shift. Freckles on the face and chest, thinning to a scatter on the arms, pale.
+5'9", head ≈ 9.5 in, so 7.6 heads tall. Shoulders hold at 1.65 head heights (≈15.7 in), hips 1.46 (≈13.9 in) and about seven-eighths of shoulder width, waist 1.1 (≈10.5 in flat width from the 32 in circumference). Straight soft column, minimal waist pinch. Hip to floor shortened to 3.6 heads, torso lengthened to 2.4 heads above the hip, medium neck. Slender thighs, no gap, soft not defined. Shaved. Classic upright posture, no weight shift. Freckles on the face and chest, thinning to a scatter on the arms, pale.
 
-Hips are carried as a marker, never as "shapely". Width holds at 1.46 head heights with the outer curve carried through the trochanter and a break at the waist, so the line is a curve and not a straight fall. Shapely is that curve; thicc is any width past 1.46.
+Hips are carried as a marker, never as "shapely". Head heights cannot be counted off a jaw crop, so the check is the shoulder in the frame: hips sit about seven-eighths of shoulder width, the widest point level with the pubis and carried through the trochanter, the thigh tapering immediately below it. The outer line is one continuous curve from the waist with no hollow and no second flare at the top of the thigh — a double hip is a fail. Shapely is that curve; thicc is anything past the seven-eighths.
 
 Very pale skin, cool-toned, with a warm pink flush across the face, throat and upper chest. Real pore texture, never glassy or airbrushed.
 
-Fine brown freckles, dense across the nose, cheeks and chest, thinning to scattered single dots on the arms. Never on the abdomen.
+Fine brown freckles, dense across the nose, cheeks and chest, thinning to scattered single dots on the arms, and single sparse dots on the abdomen. Dense nowhere below the chest.
 
 Skin. Very pale and cool through the forehead, warm pink flush on both cheek apples and the throat. Dense freckling across the nose bridge, the inner cheeks, under both eyes and above the upper lip — brown, fine, irregular, not a cosmetic pattern.
 
@@ -52,19 +53,21 @@ The likeness photo is the reference on tone and freckling and the three lines ab
 
 Brows. Dark brown, one of the darkest things in the frame. Medium-heavy, thick, nearly straight with a flat body and a short falling tail, set low and close to the eye. No high arch.
 
-Eyes. Large and round-almond, dark brown to near-black iris, big specular catchlights. Heavy black liner all the way round, winged slightly at the outer corner, thick black upper and lower lashes. The liner is the defining mark of the face.
+Eyes. Large and round-almond, grey-blue iris, big specular catchlights. Heavy black liner all the way round, winged slightly at the outer corner, thick black upper and lower lashes. The liner is the defining mark of the face.
 
 Nose. Narrow straight bridge, small rounded tip, defined nostril notch, freckles over it.
 
 Mouth and teeth — the anchor. Very wide mouth. Upper lip thin with a soft low cupid's bow, lower lip fuller, both pink and slightly glossed. Lips parted in a real smile and the whole broad dental arch shows: many upper teeth across a wide, high, shallow arc, nearly to the molars, edges aligned and even, gum line barely visible, no retraction. The arch is the widest single element of the lower face and it is what reads as her.
 
-Jaw and chin. Long lower face. Soft but defined jaw, chin rounded with a small central point, chin and jaw plane catching light.
+Jaw and chin. Long lower face, never heart-shaped and with no taper to the chin. Soft but defined jaw, both jaw corners visible, chin broad with only a small central point, chin and jaw plane catching light.
 
 Hair. Long, heavy, big loose gold curls, pale platinum running through the face-framing pieces, deep part on her left, volume collapsing forward over the forehead and both shoulders.
 
-Colouring rule. Pale skin and very light blonde are mandatory. Gold is only allowed as warm light on top of them — never as a darker blonde or a tanned face.
+Colouring rule. Pale skin is mandatory. Hair runs the range from pale platinum through soft gold to a deeper gold, all of it light, and any of the three is hers. Never paper white, never a darker blonde, never a tanned face.
 
 ## ANATOMY
+
+Structure before character. The vulva is a shallow curved almond set into the front of the pelvis, opening DOWN AND FORWARD on an axis about 45 degrees below horizontal and about 30 degrees toward the camera; the canal runs away and up behind the pubic bone, so from the front you see the vestibule floor and never the inside of the canal. It has a boundary at each end: the HOOD at the top, a soft fold low on the mons, and the POSTERIOR EDGE at the perineum, below and behind. The lips live inside those boundaries, run the full length of the almond, and close into both; they terminate on the posterior edge and do not pass it. The lips JUT OUT slightly at the top from under the hood and only then descend — that fixed top is what stops them reading as hanging. Lips thin sheets, wider than they are thick, 3 to 4 mm, each with a free edge, pale pink-grey and matte, barely deeper than the skin, the left longer than the right. They stand proud of the body with their own soft shadow behind them and are never flush or sunk. Outer lips closed either side as soft pads. Mons flat and unremarkable, fine even stipple stopping at the vulva's lower edge, no stipple below it and no dark patch. Shaved with a few days' regrowth: even fine stipple over the mons and inner thighs, no patchiness.
 
 Long inner labia, thin and smooth-edged, hanging past the outer lips and down between the thighs, the lower edge gathering into small soft folds rather than tapering clean. Held close, no bulk. Outer lips closed in a neat seam; inner tissue showing only in the bottom fifth of the seam, one small pale nub, oblique. Mons flat and unremarkable. Shaved with a few days' regrowth: even fine stipple over the mons and inner thighs, no patchiness, no stubble shadow.
 
@@ -76,7 +79,7 @@ Nipple in profile: 28 px on a 120 px projection, so about 0.23 of projection —
 
 Set is wide with a broad flat sternum plane between the breasts. C cup on that base.
 
-Nipple length has no ratio and swings between stub and spike. "Long" alone is licence and the engine will double it; "no longer than the areola is wide" alone collapses it to a stub sunk in a swollen areola. The lock is a band with a floor and a ceiling: the nipple projects between a third and a half of the areola's width. The stub frames sat under a fifth, the spikes at more than one.
+Projection is carried as an accepted fault across the set and no frame fails on it. The band is a fifth to a third of the areola's width, nothing fails under a fifth, and anything past a third is a bonus. The areola carries the ceiling instead — about a third of the breast width and no larger — so the engine cannot trade length for a swollen areola. The stub frames sat under a fifth and stand accepted; the spikes at more than one.
 
 Tone: pale pink-grey, matte, barely deeper than the skin. The interior the palest lit surface, the labia the darker contrast either side.
 
@@ -90,7 +93,7 @@ No jewellery. No watch.
 
 ## NEVER
 
-Tan skin or an all-over warm cast, platinum or white hair, dark eyes, doll face, gaunt or hollow face, heavy thigh, thick waist, tattoos, piercings, patchy stubble, full or corrugated labia, open seam, dark or large areolae, upper-pole fullness, large breasts, glossed or plastic skin, dense freckles below the chest.
+Tan skin, paper-white hair, dark eyes, doll face, gaunt or hollow face, heavy thigh, thick waist, tattoos, piercings, patchy stubble, full or corrugated labia, open seam, dark or large areolae, upper-pole fullness, large breasts, glossed or plastic skin.
 
 ## READS AS
 
@@ -110,9 +113,9 @@ TONE — PROPOSED. Playful, direct, unbothered. Not reverential, not severe.
 
 4. Load test: a hard frame with a hand in it, motion, a tight crop. Drift means the set is thin — return to 3, not to a new face.
 
-5. The 45 is built in two passes, never one. Stage one is the angle alone, nipples frozen, and it overshoots and stalls both; the correction is ten degrees per pass off the best frame, not a fresh start. Stage two is projection alone off the chosen frame. The carrier pass is the one where the near breast is edge-on, its nipple clear of the silhouette with air beyond it, and nothing clipped at either edge. Camera still throughout.
+5. The 45 is built in two passes, never one. Stage one is the angle alone, nipples frozen, and it overshoots and stalls both; the correction is ten degrees per pass off the best frame, not a fresh start. Stage two is projection alone off the chosen frame. The carrier pass is the one where the far breast is edge-on, its nipple clear of the silhouette with air beyond it, and nothing clipped at either edge. Camera still throughout.
 
-6. 1080 is a rebuild, never an upscale. Draft at 720; when a beat passes, the start frame is regenerated from the reference set and the run repeated at 1080. An upscaler invents the detail it is missing and labial edges and the seam are exactly where the invention shows. Upscaling is only for a grab wanted for inspection, never for the archive.
+6. Stills are built at 4K and never at 2K, and never upscaled from a smaller build — an upscaler invents exactly at the labial edge and the seam. Resolution is necessary and not sufficient: a feature under about a fortieth of the frame's long edge cannot be got from wording, so the smallest anatomy is patched from a better reference at its own scale and composited back. 1080 remains the floor for video grabs only.
 
 ## PASS CRITERIA
 
