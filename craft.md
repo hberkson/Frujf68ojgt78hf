@@ -1,5 +1,5 @@
-VERSION: 1.8
-HASH: craft-1.8
+VERSION: 1.9
+HASH: craft-1.9
 CRAFT — PART A (§0–§2)
 CRAFT ONLY. PROCESS is split out; the pin rule, the write path and verify-landed live in sop-chief.md. Nothing starts until this file is whole.
 PREVIOUS.MD RETIRED. current.md stands as the prev until the first change after this file's first expression; craftprev.md takes over from there. The header inside the file is the identity.
@@ -69,8 +69,6 @@ Full compositions are montage; one defining composition only.
 1C. CRAFT CONVENTIONS
 
 CAMERA-AS-LAW. Camera declared in a block before any action; locked or explicitly moving. Default: no cut, no second angle, no change of distance. If the shot cannot survive a locked camera, it is two shots.
-
-F-135 — DEFECT — OPEN. Pointer 1C, camera-as-law. On a rotation beat the camera travels with the subject, so the body turns under a moving lens and the near surface never comes round to the edge. Three consecutive passes stalled at thirty to forty-five degrees with the near areola still facing the lens, and the one pass where the camera was pushed over-rotated past eighty. The turn is stated against a room-locked camera: background fixed, tripod still, the subject rotating under it, and the destination named as a clock position rather than a direction.
 
 F-135 — DEFECT — OPEN. Pointer 1C, camera-as-law. On a rotation beat the camera travels with the subject, so the body turns under a moving lens and the near surface never comes round to the edge. Three consecutive passes stalled at thirty to forty-five degrees with the near areola still facing the lens, and the one pass where the camera was pushed over-rotated past eighty. The turn is stated against a room-locked camera: background fixed, tripod still, the subject rotating under it, and the destination named as a clock position rather than a direction.
 
@@ -187,6 +185,8 @@ SCALE. A feature under about a fortieth of the frame's long edge cannot be got f
 Full-length nude frames are built at 4K, never 2K, and never upscaled from a smaller build — an upscaler invents exactly at the labial edge and the seam. This supersedes the 720 draft and the 1080 rebuild for stills; 1080 remains the floor for video grabs.
 
 Resolution is necessary and not sufficient. At 4K on a neck-to-feet frame the vulva is about fifty pixels and still reads short, so the smallest anatomy is patched from a better reference at its own scale and composited back, the patch cut to the anatomy only and its own ground never carried.
+
+THE PATCH IS GENERATED AT ITS OWN FRAME AND ITS OWN SCALE AND SCALED AT COMPOSITE — never cropped by hand. A body-wide edit rebuilds the smallest anatomy rather than transferring into it, so neither the vulva nor the chest ever rides a body pass. A chest patch supplies form only, off the original and never off an edit.
 
 Crop is the second lever and the weaker one. Splitting the figure buys scale and costs a join, and the join then has to sit on a real line — the hip crease, not mid-thigh.
 
@@ -550,6 +550,8 @@ Back up to cloud before touching the timeline.
 
 11. VERSION LOG
 
+1.9 — the duplicated F-135 paragraph at 1C is cut, the second of the two verbatim copies, and logged here. 2B is made explicit: the patch is generated at its own frame and its own scale and scaled at composite, never cropped by hand; a body-wide edit rebuilds the smallest anatomy rather than transferring into it, so neither the vulva nor the chest rides a body pass; a chest patch supplies form only, off the original and never off an edit. No other craft change.
+
 1.8 — F-131 closes: B3 gains a cone proportion against her face width, B7 a thread proportion against the landed mass, and §8's taper is corrected to B1 so it runs along the flight rather than down. F-133 closes: rebuild.md is created as the store file and cited at 0, 0B, 0A, 1A and 2B, with the list entered before a pass runs. The version is dropped from the four part banners, so a bump touches the header and the log only.
 
 1.7-b — content instrument corrected at 1.0 rule 8 to the blob page or the contents API; header line 4 drops the version log from the sop list. No craft change.
@@ -564,4 +566,3 @@ Back up to cloud before touching the timeline.
 1.2 — #5 vulva slot added to 1A. Never committed; carried whole into 1.3. \[RECONSTRUCTED — baseline was never written to the store; wording set at 1.3, not verbatim.\]
 1.1 — reverts 1.0 engine inversion: 1A restored to the committed Wan 3.0 lane (fallback 2.7), exclusions named with reasons (Seedance, MiniMax, Grok ref), per-beat override widened to two triggers. §11 tail restored from the 1.0 truncation. No other change.
 1.0 — first cut. Craft half of 6.12, split for paste size. Process content moved to PROCESS (sections §0A, the rebuild protocol, the old log). Rebuild-list procedure and pin rule now referenced from PROCESS. No craft change from 6.12. \[RECONSTRUCTED — 1.0 log truncated in transit at "Rebuild-lis"; wording inferred, not verbatim.\]
-
