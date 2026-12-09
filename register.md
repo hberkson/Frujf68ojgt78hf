@@ -1,14 +1,14 @@
-VERSION: 1.10
-HASH: reg-1.10-a
+VERSION: 1.11
+HASH: reg-1.11-a
 REGISTER — Heather project. One sequence for all performers; a performer is named in an entry only where the finding is specific to one.
 Numeric order, never renumbered, never skipped. Sort on the STATUS field.
 STATUS INDEX
-  DEFECT: F-09 F-10 F-19 F-20 F-25 F-26 F-61 F-62 F-63 F-64 F-65 F-67 F-68 F-69 F-70 F-71 F-72 F-73 F-74 F-75 F-76 F-77 F-78 F-79 F-80 F-81 F-84 F-85 F-86 F-87 F-88 F-89 F-90 F-91 F-92 F-93 F-94 F-95 F-96 F-115 F-116 F-117 F-118 F-119 F-120 F-121 F-122 F-123 F-124 F-125 F-126 F-127 F-128 F-129 F-130 F-134 F-140
-  ADVISORY: F-21
-  PROPOSAL: F-11 F-12
+DEFECT: F-09 F-10 F-19 F-20 F-25 F-26 F-61 F-62 F-63 F-64 F-65 F-67 F-68 F-69 F-70 F-71 F-72 F-73 F-74 F-75 F-76 F-77 F-78 F-79 F-80 F-81 F-84 F-85 F-86 F-87 F-88 F-89 F-90 F-91 F-92 F-93 F-94 F-95 F-96 F-115 F-116 F-117 F-118 F-119 F-120 F-121 F-122 F-123 F-124 F-125 F-126 F-127 F-128 F-129 F-130 F-134 F-153 F-154 F-155 F-156 F-157 F-158 F-160 F-161 F-162
+ADVISORY: F-21
+PROPOSAL: F-11 F-12
 
-  CLOSED: F-01 F-02 F-03 F-04 F-05 F-06 F-14 F-18 F-22 F-23 F-24 F-27 F-66 F-82 F-83 F-97 F-98 F-99 F-100 F-101 F-102 F-103 F-104 F-105 F-106 F-107 F-108 F-109 F-110 F-111 F-112 F-113 F-114 F-131 F-133 F-135 F-136 F-137 F-138 F-139 F-141 F-142 F-143 F-144 F-145 F-146 F-147 F-148 F-149 F-150 F-151 F-152
-  DEAD: F-07 F-08 F-13 F-15 F-16 F-17 F-28 F-29 F-30 F-31 F-32 F-33 F-34 F-35 F-36 F-37 F-38 F-39 F-40 F-41 F-42 F-43 F-44 F-45 F-46 F-47 F-48 F-49 F-50 F-51 F-52 F-53 F-54 F-55 F-56 F-57 F-58 F-59 F-60
+CLOSED: F-01 F-02 F-03 F-04 F-05 F-06 F-14 F-18 F-22 F-23 F-24 F-27 F-66 F-82 F-83 F-97 F-98 F-99 F-100 F-101 F-102 F-103 F-104 F-105 F-106 F-107 F-108 F-109 F-110 F-111 F-112 F-113 F-114 F-131 F-133 F-135 F-136 F-137 F-138 F-139 F-140 F-141 F-142 F-143 F-144 F-145 F-146 F-147 F-148 F-149 F-150 F-151 F-152 F-159
+DEAD: F-07 F-08 F-13 F-15 F-16 F-17 F-28 F-29 F-30 F-31 F-32 F-33 F-34 F-35 F-36 F-37 F-38 F-39 F-40 F-41 F-42 F-43 F-44 F-45 F-46 F-47 F-48 F-49 F-50 F-51 F-52 F-53 F-54 F-55 F-56 F-57 F-58 F-59 F-60
 Dead numbers keep their slot and are never reused.
 RECONSTRUCTED entries may not be quoted verbatim until re-confirmed.
 
@@ -141,6 +141,7 @@ F-125 — DEFECT — OPEN. 1A #4. The slot names limb length and nothing else; t
 F-126 — DEFECT — OPEN. 1A #2. "30-45 degrees" has no failure mark at either end; a near-profile at eighty and a near-frontal at fifteen both pass as three-quarter. Outside 25-50 the frame fails the slot.
 F-127 — DEFECT — OPEN. 1A/1B. Where a face reference and a body reference disagree on skin tone, nothing says which wins, so the body reference wins by default and drags a pale-cool face warm. The face reference owns tone; the body reference owns build only and its tone is discounted.
 F-128 — DEFECT — OPEN. 1A #5. Labia length without character lets two irreconcilable frames both pass — smooth and thin against frilly and corrugated. Character is named in the intake and the performer spec names which is canonical.
+Amended at 1.11: Katie's character is named canonical — long, soft and softly frilled, per the standing frame — and the spec is the source, so the smooth-and-thin reading no longer passes on her.
 F-129 — DEFECT — OPEN. 1A. The cock is a fixed asset in every chapter with no slot, no framing, no count and no rule against a second source carrying it. His asset takes a slot: side profile, dorsal, head close-up, on the set's ground and light.
 F-130 — DEFECT — OPEN. 1A. No hands are described and no slot carries them, though the load test needs a hand and the hand rule depends on one. A hand frame is a load-test fixture.
 F-131 — DEFECT — CLOSED (1.8). B3, B7, §8. B3 fixes a cone and B7 a thread with neither carrying a proportion, and §8 wants strands tapering downward while the fluid reference tapers upward. B3 gains a cone proportion against her face width, B7 a thread proportion against the landed mass, and §8's taper is corrected to B1 so it runs along the flight rather than down.
@@ -168,11 +169,14 @@ F-139 — DEFECT — CLOSED (sop 1.3). sop §5.
 Production output existed only in chat, so compaction took unlanded items with it.
 Output lands in a scratch file first, one item per block, verbatim, and stays until placed; a scratch file carries no VERSION or HASH and is never cited.
 Landed at sop 1.3, §5.
-F-140 — DEFECT — OPEN. m-02 SLOTS.
+F-140 — DEFECT — CLOSED (m-02 1.4). m-02 SLOTS.
 A framing row could say a breast was square to the lens and nothing else, so the verdict was unfalsifiable.
 Two frames were failed as square that stood at thirty and thirty-five degrees, areolae elliptical and half-turned away.
 The areola's shape is the check — circular is square, ellipse is turned — and the degrees are written down.
-Rule landed at m-02 1.1; the two frames still to be re-judged.
+Rule landed at m-02 1.1.
+Re-judged at full size, neither verdict held as written: the near breast was square on one and turned on the other, and both were inside the band.
+02L fills #2 and 02R is held as #3's carrier. The areola's shape and the degrees are written before any fail is called.
+Closed against the re-judge, not against the rule alone.
 F-141 — DEFECT — CLOSED (m-02 1.1). m-02 PHYSICAL.
 Hips were carried as "shapely", which measures nothing.
 Width holds at 1.46 head heights, the outer curve carried through the trochanter with a break at the waist, so the line is a curve and not a straight fall.
@@ -187,6 +191,7 @@ F-143 — DEFECT — CLOSED (m-02 1.1). m-02 ANATOMY, NEVER.
 Regrowth was accepted from the 5b source but nothing recorded it, and the NEVER list still forbade the stubble shadow the accepted frame carries.
 Acceptance is written at ANATOMY and the NEVER list reads patchy stubble only.
 Landed at m-02 1.1.
+Amended at 1.11: the even-stipple promise is dropped at ANATOMY and the frame's own stubble, patchiness included, is the spec. The NEVER list still reads patchy stubble only.
 F-144 — DEFECT — CLOSED (m-02 1.1). m-02 PHYSICAL.
 The spec contradicted the likeness on tone and freckling, 35 read sparse against 39's dense, and moles were forbidden on a body that carries them.
 Cool base holds; the warm flush is hers and is carried in the frame, not graded out.
@@ -232,35 +237,46 @@ F-152 — DEFECT — CLOSED (m-02 1.2). m-02 SLOTS.
 5a carried two faults, warmth and wispy hair, with no decision recorded on either.
 Both are accepted as the frame stands — no retouch, no re-render — and the light stubble shadow on the mons is accepted with them.
 The shadow already sits inside F-143 and the ANATOMY paragraph that makes the 5b frame the spec, so no sheet change follows.
-F- — DEFECT — CLOSED (m-02 1.2). m-02 SLOTS.
-A framing row could say a breast was square to the lens and nothing else, so the verdict was unfalsifiable.
-Two frames were failed as square that stood at thirty and thirty-five degrees.
-Re-judged at full size, neither verdict held as written: the near breast was square on one and turned on the other, and both were inside the band.
-02L fills #2 and 02R is held as #3's carrier. The areola's shape and the degrees are written before any fail is called.
-Closed against the re-judge, not against the rule alone.
-F- — DEFECT — OPEN. m-02 ANATOMY.
+F-153 — DEFECT — OPEN. m-02 ANATOMY.
 The vulva paragraph was written from a standing-front view no engine could parse, and two of its clauses said detach: "hanging past the outer lips and down between the thighs" pushes the lips into air, and "gathering into small soft folds rather than tapering clean" gave them no termination. "One small pale nub" became a ball on the end.
 Rewritten structurally: an almond with a boundary at each end, the hood above and the posterior edge at the perineum, the lips inside those boundaries and terminating on the posterior edge, the jut at the top, the down-and-forward axis with the canal running back behind the pubic bone, width in millimetres.
 Landed at m-02 1.2.
-F- — DEFECT — OPEN. m-02 ANATOMY.
+F-154 — DEFECT — OPEN. m-02 ANATOMY.
 Projection was a band nothing met, so every body frame failed on it and passes were spent chasing a length no engine gives.
 Projection is carried as an accepted fault and no frame fails on it. The band reads a fifth to a third, and the areola takes the ceiling at a third of breast width so the engine cannot trade one for the other.
 Landed at m-02 1.2.
-F- — DEFECT — OPEN. m-02 PHYSICAL.
+F-155 — DEFECT — OPEN. m-02 PHYSICAL.
 Hips were held at 1.46 head heights, which cannot be counted off a jaw crop, so the number measured nothing and the engine built boyish hips.
 The check moves to the shoulder in the frame: hips about seven-eighths of shoulder width, widest at the pubis and carried through the trochanter, thigh tapering below, no hollow and no second flare. A double hip is a fail.
 Landed at m-02 1.2.
-F- — DEFECT — OPEN. m-02 NEVER, PHYSICAL.
+F-156 — DEFECT — OPEN. m-02 NEVER, PHYSICAL.
 NEVER forbade an all-over warm cast and platinum or white hair, both of which the accepted set carries: the flush reaches the throat and chest by spec, and the braids go paper white at the platinum end.
 NEVER now reads tan skin and paper-white hair. The colouring rule takes the range from pale platinum through soft and deeper gold, and dense freckles below the chest becomes sparse dots on the abdomen.
 Landed at m-02 1.2.
-F- — DEFECT — OPEN. m-02 PHYSICAL, PASS CRITERIA.
+F-157 — DEFECT — OPEN. m-02 PHYSICAL, PASS CRITERIA.
 Eye colour read dark brown to near-black against a frozen frame that is grey-blue, and eye colour is a pass criterion, so every later frame would have failed on it.
 Line rewritten to grey-blue off the frame, under the FREEZE clause that the spec moves where the frame disagrees.
 Landed at m-02 1.2.
-F- — DEFECT — OPEN. m-02 SLOTS.
+F-158 — DEFECT — OPEN. m-02 SLOTS.
 The same frames carry two names — Katie-Chest-02R-Primary in the handoff and BREAST-02 in SLOTS — so a block was issued against a row that does not exist and the writer could not find the spot.
 One name per frame across every file, and the row names the frame as the handoff does.
 Landed at m-02 1.2.
+F-159 — DEFECT — CLOSED (craft 1.9). craft 1C.
+The F-135 paragraph landed twice, verbatim, at 1C, so the second copy read as a second finding and the entry counted twice against the file.
+The second copy is cut at craft 1.9 and logged there.
+Closed at craft 1.9.
+F-160 — DEFECT — OPEN. Composite, both engines.
+A body-wide edit seals the vulva. The signature is fixed and arrives whole: the seam seals to a slit, then fills to a puffy mound, and the inner tissue is gone. Both composite attempts did it.
+The base holds the vulva, so the base is intact and the composites died. The vulva is restored at its own frame and returned at composite, and grooming waits until after the restore or it seals a third time.
+Landed at craft 1.9 and m-02 1.4.
+F-161 — DEFECT — OPEN. Chest, both engines.
+At 880 wide the chest is about eighty pixels and a body-wide edit rebuilds it rather than transferring into it — round and high, with a shelf crease. qwen and firered did it identically, so it is scale and not model.
+Both composites then overshot the areolae to half the breast width; the ceiling is a third, equal both sides, and the pair came back asymmetric both times.
+The chest patch is generated at its own frame at its own scale and scaled at composite, form only, off the original and never off an edit.
+Landed at craft 1.9 and m-02 1.4.
+F-162 — DEFECT — OPEN. m-02 SLOTS.
+The standing vulva frame is logged as the vulva source and it is a close-up with the lips closed and no fingers, so it is neither 5a nor 5b and it carries no position.
+The gap is written here rather than papered: 5b still has no standing frame of its own, and the frame's lack of position is carried until one exists.
+Landed at m-02 1.4.
 
 COVERAGE. Thirty-nine numbers are dead in production — F-07 F-08 F-13 F-15 F-16 F-17 and F-28 to F-60 — and five are reconstructions, F-101's tail among them. F-01 to F-08 are second-hand. The register held no store file until 1.2 and was recoverable only from a production chat session summary; it is a store file now, and it is quoted rather than a chat. F-09 to F-12 are re-confirmed or re-worded by the chief before any verbatim quote. The hole from F-101 to F-116 was closed at 1.5; F-102 to F-114 were each read back from a commit before entry, and F-115 and F-116 stand open. Corrected at F-97.
