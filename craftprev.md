@@ -182,6 +182,14 @@ On a 1080 pass, the dropped 720p line is reinstated WITH its 6.1 floor: the line
 
 Every 1080 pass carries a per-chapter face check against the current set. A pass that fails the face check is rebuilt; one that passes is left alone.
 
+SCALE. A feature under about a fortieth of the frame's long edge cannot be got from wording. The engine resolves a pale shape and defaults to a stub: labia come back short, dark and thick, nipples come back as nubs, and no phrasing moves either. Instance: four full-length builds at 2K returned short thick labia against every version of the sentence.
+
+Full-length nude frames are built at 4K, never 2K, and never upscaled from a smaller build — an upscaler invents exactly at the labial edge and the seam. This supersedes the 720 draft and the 1080 rebuild for stills; 1080 remains the floor for video grabs.
+
+Resolution is necessary and not sufficient. At 4K on a neck-to-feet frame the vulva is about fifty pixels and still reads short, so the smallest anatomy is patched from a better reference at its own scale and composited back, the patch cut to the anatomy only and its own ground never carried.
+
+Crop is the second lever and the weaker one. Splitting the figure buys scale and costs a join, and the join then has to sit on a real line — the hip crease, not mid-thigh.
+
 Never rebuild a whole series because one chapter failed. Rebuild the chapter.
 
 CRAFT — PART B (§3–§5A)
@@ -439,6 +447,10 @@ A3 Tone and reference trade: Tone is the brightest element stated as an absolute
 
 A4 Edit discipline — general, the vulva as its instance: edit models redraw, they do not part and they do not preserve. Every edit pass moves structure — the jaw, the eye size, the nose — so an edit is never used to create the thing being judged. Never use an edit pass for a vulva end frame; grab from a run, because a grab off a good run beat stills. On a frozen face, retouch for surface only — tone, dust, a stray hair, a mark taken out at 2A step 4 — and re-check identity at full size against the frozen face after any edit.
 
+TRANSFER BEFORE EDIT, scoped to the vulva. A component that is wrong is replaced from the best existing source, not repaired in place. Every in-place edit of the vulva produced a tube, a goitre or a ball; every transfer off a real reference produced the shape. Editing a deficient component is the fallback, never the method. The scope is the vulva — whether it generalises to the chest is untested.
+
+THE FACE IS NEVER CARRIED BY A BODY PASS. Every edit moves the jaw, the eye size and the nose, and a body pass moves them worst because the head is small and unweighted. The body is built and accepted on body terms; the face is then its own pass off the frozen face at a crop big enough to judge, scaled back, with identity re-checked at full size on jaw corners, eye size and colour, nose width, lip shape and liner weight. A body frame that arrives with a face is judged on the body and the face discarded.
+
 A5 Long labia are a reference property, never a description one: verbal builds cannot hold them. The failure signature is fixed and arrives whole — the lips run long and frill, part away from the seam, saturate pink, and read as a wad on the front — and it lands regardless of the wording, the length stated, or the model used. Description holds a compact closed vulva and nothing longer. Where the spec names long lips, the frame comes from a reference or a run grab, never from an edit chain and never from description; where no reference carries them, the frame is built once and the frame becomes the spec.
 
 THE FRAME IS SHARED, NOT PERFORMER-BOUND. #5 carries anatomy only, never face, build or chest, so one frame serves every model whose spec names the same length and character and whose skin sits in the same tone band. Reuse is the default across pale, slender models. A different tone band or a different character takes its own frame. Log the reuse at the slot so a shared frame is never read as that model's own anatomy.
@@ -552,4 +564,3 @@ Back up to cloud before touching the timeline.
 1.2 — #5 vulva slot added to 1A. Never committed; carried whole into 1.3. \[RECONSTRUCTED — baseline was never written to the store; wording set at 1.3, not verbatim.\]
 1.1 — reverts 1.0 engine inversion: 1A restored to the committed Wan 3.0 lane (fallback 2.7), exclusions named with reasons (Seedance, MiniMax, Grok ref), per-beat override widened to two triggers. §11 tail restored from the 1.0 truncation. No other change.
 1.0 — first cut. Craft half of 6.12, split for paste size. Process content moved to PROCESS (sections §0A, the rebuild protocol, the old log). Rebuild-list procedure and pin rule now referenced from PROCESS. No craft change from 6.12. \[RECONSTRUCTED — 1.0 log truncated in transit at "Rebuild-lis"; wording inferred, not verbatim.\]
-
