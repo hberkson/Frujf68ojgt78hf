@@ -51,4 +51,84 @@ Hips are carried as a marker, never as "shapely". Head heights cannot be counted
 
 Very pale skin, cool-toned, with a warm pink flush across the face, throat and upper chest. Real pore texture, never glassy or airbrushed.
 
-Fine brown freckles, dense across the nose, cheeks
+Fine brown freckles, dense across the nose, cheeks and chest, thinning to scattered single dots on the arms, and single sparse dots on the abdomen. Dense nowhere below the chest.
+
+Skin. Very pale and cool through the forehead, warm pink flush on both cheek apples and the throat. Dense freckling across the nose bridge, the inner cheeks, under both eyes and above the upper lip — brown, fine, irregular, not a cosmetic pattern.
+
+The likeness photo is the reference on tone and freckling and the three lines above follow it. The base stays cool; the warm flush across the face, throat and upper chest is hers and is carried in the frame, not graded out. Freckles are dense on the face and chest and thin to single dots on the arms. Small moles on the arms and chest are hers and are left alone.
+
+Brows. Dark brown, one of the darkest things in the frame. Medium-heavy, thick, nearly straight with a flat body and a short falling tail, set low and close to the eye. No high arch.
+
+Eyes. Large and round-almond, grey-blue iris, big specular catchlights. Heavy black liner all the way round, winged slightly at the outer corner, thick black upper and lower lashes. The liner is the defining mark of the face.
+
+Nose. Narrow straight bridge, small rounded tip, defined nostril notch, freckles over it.
+
+Mouth and teeth — the anchor. Very wide mouth. Upper lip thin with a soft low cupid's bow, lower lip fuller, both pink and slightly glossed. Lips parted in a real smile and the whole broad dental arch shows: many upper teeth across a wide, high, shallow arc, nearly to the molars, edges aligned and even, gum line barely visible, no retraction. The arch is the widest single element of the lower face and it is what reads as her.
+
+Jaw and chin. Long lower face, never heart-shaped and with no taper to the chin. Soft but defined jaw, both jaw corners visible, chin broad with only a small central point, chin and jaw plane catching light.
+
+Hair. Long, heavy, big loose gold curls, pale platinum running through the face-framing pieces, deep part on her left, volume collapsing forward over the forehead and both shoulders.
+
+Colouring rule. Pale skin is mandatory. Hair runs the range from pale platinum through soft gold to a deeper gold, all of it light, and any of the three is hers. Never paper white, never a darker blonde, never a tanned face.
+
+## ANATOMY
+
+Structure before character. The vulva is a shallow curved almond set into the front of the pelvis, opening DOWN AND FORWARD on an axis about 45 degrees below horizontal and about 30 degrees toward the camera; the canal runs away and up behind the pubic bone, so from the front you see the vestibule floor and never the inside of the canal. It has a boundary at each end: the HOOD at the top, a soft fold low on the mons, and the POSTERIOR EDGE at the perineum, below and behind. The lips live inside those boundaries, run the full length of the almond, and close into both; they terminate on the posterior edge and do not pass it. The lips JUT OUT slightly at the top from under the hood and only then descend — that fixed top is what stops them reading as hanging. Lips thin sheets, wider than they are thick, 3 to 4 mm, each with a free edge, pale pink-grey and matte, barely deeper than the skin, the left longer than the right. They stand proud of the body with their own soft shadow behind them and are never flush or sunk. Outer lips closed either side as soft pads. Mons flat and unremarkable. Shaved to the frame's stubble, which is the spec on the grooming. No stipple below the vulva's lower edge and no dark patch.
+
+Long inner labia, long, soft and softly frilled, hanging past the outer lips and down between the thighs, the lower edge gathering into small soft folds rather than tapering clean. Held close, no bulk. Outer lips closed in a neat seam; inner tissue showing only in the bottom fifth of the seam, one small pale nub, oblique. Mons flat and unremarkable. Grooming is the frame's, not a promise: a few days' regrowth as the frame carries it, stubble over the mons and inner thighs, and the frame's own patchiness is hers rather than a fault.
+
+Accepted from the 5b source rather than corrected; the frame is the spec on this, on the character and on the grooming, and the NEVER list reads patchy stubble only.
+
+Base is long and shallow — root-to-fold about 150 px against only 120 px of forward projection, so the breast sits low and flat rather than hemispherical. Upper pole slopes almost straight off the collarbone with no fullness; the apex sits low on the base; the lower pole is full and rounds back in a long concave sweep to the chest wall. No implant shelf, soft tissue throughout.
+
+Nipple in profile: 28 px on a 120 px projection, so about 0.23 of projection — long, cylindrical, tapered to a point, angled slightly down and out. Areola pale pink, about two-thirds the nipple length in diameter, soft-edged, no demarcation.
+
+Set is wide with a broad flat sternum plane between the breasts. C cup on that base.
+
+Projection is carried as an accepted fault across the set and no frame fails on it. The band is a fifth to a third of the areola's width, nothing fails under a fifth, and anything past a third is a bonus. The areola carries the ceiling instead — about a third of the breast width and no larger — so the engine cannot trade length for a swollen areola. The stub frames sat under a fifth and stand accepted; the spikes at more than one.
+
+Tone: pale pink-grey, matte, barely deeper than the skin. The interior the palest lit surface, the labia the darker contrast either side.
+
+Ground. The set's colour family, a tone darker, seamless, no junction. Named untouchable on every pass — left unnamed it returns mottled, with a junction behind the feet.
+
+## WARDROBE — BASELINE
+
+Street: jeans, plain tee, flat shoes.
+
+Underneath: plain cotton, brief-cut.
+
+No jewellery. No watch.
+
+## NEVER
+
+Tan skin, paper-white hair, dark eyes, doll face, gaunt or hollow face, heavy thigh, thick waist, tattoos, piercings, patchy stubble, full or corrugated labia, open seam, dark or large areolae, upper-pole fullness, large breasts, glossed or plastic skin.
+
+## READS AS
+
+Early-2000s Penthouse — cool, pale, studio-lit, softly explicit. Warmth sits in the light, the grade and the flush, never in the base skin.
+
+VOICE — PROPOSED. Light and quick, slightly breathy, close. Short lines left to land. Moans thin and high, not low.
+
+TONE — PROPOSED. Playful, direct, unbothered. Not reverential, not severe.
+
+## GENERATION PLAN
+
+1. Face is frozen. Every later frame derives from 000-UP-1, never from an earlier edit and never from the last frame of a chapter.
+
+2. Complete the set in slot order 2, 3, 4. Thirty candidates were run and 30 kept; the set above is the set.
+
+3. Lock one background and one key light across the whole set.
+
+4. Load test: a hard frame with a hand in it, motion, a tight crop. Drift means the set is thin — return to 3, not to a new face.
+
+5. The 45 is built in two passes, never one. Stage one is the angle alone, nipples frozen, and it overshoots and stalls both; the correction is ten degrees per pass off the best frame, not a fresh start. Stage two is projection alone off the chosen frame. The carrier pass is the one where the far breast is edge-on, its nipple clear of the silhouette with air beyond it, and nothing clipped at either edge. Camera still throughout.
+
+6. Stills are built at 4K and never at 2K, and never upscaled from a smaller build — an upscaler invents exactly at the labial edge and the seam. Resolution is necessary and not sufficient: a feature under about a fortieth of the frame's long edge cannot be got from wording, so the smallest anatomy is patched from a better reference at its own scale and composited back. 1080 remains the floor for video grabs only.
+
+7. The smallest anatomy gets its own frame at its own scale and is scaled at composite — never cropped by hand and never carried by a body pass. A body-wide edit rebuilds the chest and the vulva rather than transferring into them. A chest patch supplies form only, off the original and never off an edit.
+
+## PASS CRITERIA
+
+Full size, against this spec, on all of: bone structure, eye colour, lip shape and colour, tooth colour, hair colour and length, freckle density and placement, skin finish, bust size and shape, waist, thigh mass, labia length and character, grooming, the NEVER list.
+
+Any single miss is a fail.
