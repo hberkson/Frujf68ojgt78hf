@@ -7,7 +7,7 @@ STATUS INDEX
   ADVISORY: F-21
   PROPOSAL: F-11 F-12
 
-  CLOSED: F-01 F-02 F-03 F-04 F-05 F-06 F-14 F-18 F-22 F-23 F-24 F-27 F-66 F-82 F-83 F-97 F-98 F-99 F-100 F-101 F-102 F-103 F-104 F-105 F-106 F-107 F-108 F-109 F-110 F-111 F-112 F-113 F-114 F-131 F-133 F-135 F-136 F-137 F-138 F-139 F-140 F-141 F-142 F-143 F-144 F-145 F-146 F-147 F-148 F-149 F-150 F-151 F-152 F-159
+  CLOSED: F-01 F-02 F-03 F-04 F-05 F-06 F-14 F-18 F-22 F-23 F-24 F-27 F-66 F-82 F-83 F-97 F-98 F-99 F-100 F-101 F-102 F-103 F-104 F-105 F-106 F-107 F-108 F-109 F-110 F-111 F-112 F-113 F-114 F-131 F-133 F-135 F-136 F-137 F-138 F-139 F-140 F-141 F-142 F-143 F-144 F-145 F-146 F-147 F-148 F-149 F-150 F-151 F-152 F-159 F-167
   DEAD: F-07 F-08 F-13 F-15 F-16 F-17 F-28 F-29 F-30 F-31 F-32 F-33 F-34 F-35 F-36 F-37 F-38 F-39 F-40 F-41 F-42 F-43 F-44 F-45 F-46 F-47 F-48 F-49 F-50 F-51 F-52 F-53 F-54 F-55 F-56 F-57 F-58 F-59 F-60
 Dead numbers keep their slot and are never reused.
 RECONSTRUCTED entries may not be quoted verbatim until re-confirmed.
@@ -294,5 +294,10 @@ F-166 — DEFECT — OPEN. Appendix AA4. Ring and gloss.
 Both engines draw a ring round any areola and put a specular on any pale surface. At composite scale the ring reads as a sticker and the sheen as plastic, and both are what makes a chain drift.
 Neither is fixed by wording. The ring goes by transfer, or is blurred and desaturated at grade; the sheen is matted at grade.
 Landed at craft 1.9, AA4.
+F-167 — DEFECT — CLOSED (m-02 1.4, same revision). m-02 tail.
+The 1.4 paste truncated mid-PHYSICAL at "Fine brown freckles, dense across the nose, cheeks" — 54 lines and 5.16 KB against 121 and 12.6 KB — taking the rest of PHYSICAL, ANATOMY, WARDROBE, NEVER, READS AS, GENERATION PLAN and PASS CRITERIA. The SLOTS half landed intact, so the loss read as a whole file to anyone who did not count lines.
+Repaired whole in the same revision and read back at 134 lines and 13.4 KB. Class F-101 and F-113.
+Outstanding in the same file: two blank lines stand before PASS CRITERIA.
+Closed at m-02 1.4.
 
 COVERAGE. Thirty-nine numbers are dead in production — F-07 F-08 F-13 F-15 F-16 F-17 and F-28 to F-60 — and five are reconstructions, F-101's tail among them. F-01 to F-08 are second-hand. The register held no store file until 1.2 and was recoverable only from a production chat session summary; it is a store file now, and it is quoted rather than a chat. F-09 to F-12 are re-confirmed or re-worded by the chief before any verbatim quote. The hole from F-101 to F-116 was closed at 1.5; F-102 to F-114 were each read back from a commit before entry, and F-115 and F-116 stand open. Corrected at F-97.
