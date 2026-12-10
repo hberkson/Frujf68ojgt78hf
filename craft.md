@@ -523,8 +523,6 @@ AA6 THE VULVA ON THE SAME RULE. A standing vulva is never described into existen
 
 AA7 COUNTING. A feature that has failed three fires on wording alone changes instrument, not words. Fires are cheap and frames are not: the tenth fire on a feature that has not moved costs more than the transfer that would have ended it at the third.
 
-APPENDIX C — VIEWING
-
 CRAFT — PART D (§8–§11)
 
 Last part. Completes the file. PROCESS is split out to sop-chief.md.
