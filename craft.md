@@ -1,5 +1,7 @@
 VERSION: 1.9
 HASH: craft-1.9
+VERSION: 1.10
+HASH: craft-1.10
 CRAFT — PART A (§0–§2)
 CRAFT ONLY. PROCESS is split out; the pin rule, the write path and verify-landed live in sop-chief.md. Nothing starts until this file is whole.
 PREVIOUS.MD RETIRED. current.md stands as the prev until the first change after this file's first expression; craftprev.md takes over from there. The header inside the file is the identity.
@@ -38,7 +40,7 @@ Zone chosen from 7 and the zone's fails read first.
 
 Start frame built from the original reference set, both bodies present where the zone needs both.
 
-Money shot config chosen and the empty-mouth / pre-cum bead checked in the start frame if the chapter ends on a load. Appendices A, B and C read with it.
+Money shot config chosen and the empty-mouth / pre-cum bead checked in the start frame if the chapter ends on a load. Appendices A, B, C and AA read with it.
 
 Line budget respected — beats minus one, no line over 6 words except the reveal.
 
@@ -94,9 +96,9 @@ No chapter generates until the full set exists and passes. Seven images, each wi
 
 #1 Face + hair — PRIMARY IDENTITY. Head and shoulders. Hair silhouette included. Post-crop at the clavicle — the cut named and the frame cropped there, not asked for; nothing below the collarbones survives the crop.
 #2 Three-quarter, mid-body — build, skin tone, shoulder width. Waist up, turned 30-45 degrees. The band is 25-50 and outside it the frame fails the slot — a near-profile at eighty and a near-frontal at fifteen both read as three-quarter to a generous eye, and both are wrong.
-#3 Chest close-up — size, shape, spacing, areolae. Areola is measured relative, never by colour: areola against nipple diameter, and areola against the breast's width across. Collarbone to underboob, and that is the frame rather than a note: a frame running chin to navel fails the slot and is reshot, not cropped down and kept. Cropping costs #3 its scale — the areolae go too small to judge and the face starts competing with #1. #1 is the opposite case: the chest comes off and the head stays at full size, so there the crop is the fix.
+#3 Chest close-up — size, shape, spacing, areolae. Areola is measured relative, never by colour: areola against nipple diameter, and areola against the breast's width across. Collarbone to underboob, and that is the frame rather than a note: a frame running chin to navel fails the slot and is reshot, not cropped down and kept. Cropping costs #3 its scale — the areolae go too small to judge and the face starts competing with #1. #1 is the opposite case: the chest comes off and the head stays at full size, so there the crop is the fix. Where a reference already carries the chest, the reference is the patch and is never restated — AA.
 #4 Full body — proportion, limb length. Proportion carries marks, not a nod: hip width against shoulder width, thigh mass against calf, leg length against torso. Stance carries its own — feet at hip width or wider, weight even, front-on — and where two candidates tie on proportion, stance breaks the tie. Standing, feet in frame.
-#5 Vulva — anatomy, grooming and character. Labia are judged on length and character together: length against hang, character against the spec's named line — smooth and thin, full and corrugated, or the degree between. Either alone passes a frame the other condemns; both rows read or the slot fails and is reshot, not kept for the length. Character is read on the closed lips — on the seam's edges and the fourchette where the source is naturally open. Two scales: 5b standing or kneeling, primary; 5a close-up, supplement.
+#5 Vulva — anatomy, grooming and character. Labia are judged on length and character together: length against hang, character against the spec's named line — smooth and thin, full and corrugated, or the degree between. Either alone passes a frame the other condemns; both rows read or the slot fails and is reshot, not kept for the length. Character is read on the closed lips — on the seam's edges and the fourchette where the source is naturally open. Two scales: 5b standing or kneeling, primary; 5a close-up, supplement. A standing vulva is never described into existence — AA.
 
 5b IS THE PRIMARY — standing or kneeling, either, front-on, feet or knees apart, vulva centred and unoccluded, mons, hood, labia and grooming readable in one frame, same weight period as #1, nothing crossing it: no hand, no thigh, no strap. Knees, not seat — a seated frame reads passive. Labia closed unless the source is naturally open. 5a is a close-up supplement and never replaces 5b; a set with only 5a has no position reference. Grooming is stated in the intake and matched here, not left to the engine. #5 carries anatomy only, never the face, the build or the chest. A set with no #5 is incomplete; 5a plus a stated grooming line is the logged fallback. Where no clean 5b exists, 5a plus an explicit grab substitutes.
 
@@ -188,6 +190,8 @@ Resolution is necessary and not sufficient. At 4K on a neck-to-feet frame the vu
 
 THE PATCH IS GENERATED AT ITS OWN FRAME AND ITS OWN SCALE AND SCALED AT COMPOSITE — never cropped by hand. A body-wide edit rebuilds the smallest anatomy rather than transferring into it, so neither the vulva nor the chest ever rides a body pass. A chest patch supplies form only, off the original and never off an edit.
 
+Appendix AA governs WHICH features are transferred rather than generated, and what may be asked of an engine at all.
+
 Crop is the second lever and the weaker one. Splitting the figure buys scale and costs a join, and the join then has to sit on a real line — the hip crease, not mid-thigh.
 
 Never rebuild a whole series because one chapter failed. Rebuild the chapter.
@@ -258,7 +262,7 @@ DAUNTED COSTS ONE ACTION, NOT THREE. Held breath is the default. Half-step back 
 
 WHERE THE EXTRA WORDS GO. The reveal runs to 8 words, but only one line gets them — the look or the reaction, never both. Spend the length on the first look — the line about size or suddenness — and keep the reaction short. If the long line is the one coming back garbled, flip it: shorten the look to 4 and put the breath and the hand in the reaction instead. Never two long lines in a row, and never a long line that is only appraisal with nothing in it about the cock.
 
-CRAFT — PART C (§6–§7, Appendices A, B and C)
+CRAFT — PART C (§6–§7, Appendices A, B, C and AA)
 Parts A and B are above. Part D (§8–§11) follows.
 
 6. MONOLOGUE BANK
@@ -501,7 +505,25 @@ C8 THE CHAT RENDER IS NOT FULL SIZE. What appears in the conversation is a scale
 
 C9 FAIL STOPS THE LINE. Identity first, and an identity fail ends the read. Surface and anatomy on a different woman are wasted rows.
 
-C10 THE CONSEQUENCE. A missing verdict line is corrected before the next run, not after it. Two missing lines in a row, or two prose-only comments in a row, and the gate has lapsed — the whole set is re-read from the top.
+C10 THE CONSEQUENCE. A missing verdict line is corrected before the next run, not after it. Two missing lines in a row, or two prose-only comments in a row, and the gate has lapsed — the whole set is read from the top.
+
+APPENDIX AA — FEATURES BOTH ENGINES REFUSE
+
+AA1 THE PRIOR. Three features are refused or degraded by every still engine tried, on every project: pale skin, full round breast form, and the standing vulva. Pale skin comes back warm, flushed or glossy. A full round breast comes back either flat and deflated or swollen and domed. A standing vulva comes back sealed to a slit, filled to a mound, or stubbed. These are priors, not wording problems — ten fires at the chest moved the areola from 0.40 to 0.45 and back to 0.21 while the ring and the specular survived every one. A wording change is not the answer and is not worth a fire on its own.
+
+AA2 THE REFERENCE IS THE PATCH. Where a reference already carries the feature correctly, the reference is the patch. It is not restated, re-rendered or re-invented. Given her own chest and told to restate it, an engine built a different one: unequal, lower, ringed in red. Given her own areola and told to copy it, it produced a soft unringed areola at the right size — copying works, restating does not.
+
+AA3 WHAT MAY BE ASKED OF AN ENGINE. One small element, and only where the reference has no version of it: an areola disc, a nipple, a patch of stubble. One element per pass, on the frame, with the form around it named as must-not-change. The engine is reliable on size, height, ratio when given a band, direction, freckle density and ground. It is not reliable on form, edge or finish.
+
+AA4 RING AND GLOSS ARE THE TWO KILLERS. Both engines draw a ring around any areola and put a specular on any pale surface. At composite scale a ring reads as a sticker and a sheen as plastic, and both are what makes a chain drift. Neither is fixed by wording. The ring goes by transfer, or is blurred and desaturated at grade; the sheen is matted at grade.
+
+AA5 WHAT GOES TO GRADE. Flush, gloss, a stray jaw, a navel, framing excess — all grade or crop at composite. Nothing tonal is a reason to re-fire. A frame is judged on form and edge; if form and edge hold it is accepted with the tonal faults carried and named.
+
+AA6 THE VULVA ON THE SAME RULE. A standing vulva is never described into existence. It is built once from the best reference at its own scale, and the frame then becomes the spec (A5). Where the frame carries no position, the gap is written to the register and is not papered.
+
+AA7 COUNTING. A feature that has failed three fires on wording alone changes instrument, not words. Fires are cheap and frames are not: the tenth fire on a feature that has not moved costs more than the transfer that would have ended it at the third.
+
+APPENDIX C — VIEWING
 
 CRAFT — PART D (§8–§11)
 
@@ -549,6 +571,8 @@ Name files sequentially before import.
 Back up to cloud before touching the timeline.
 
 11. VERSION LOG
+
+1.10 — Appendix AA opens, "features both engines refuse": pale skin, full round breast form and the standing vulva are priors, not wording problems, and a wording change is not worth a fire on its own. Where a reference carries the feature the reference is the patch and is never restated; an engine is given one small element at most; the drawn areola ring and the specular are named the two killers, the ring going to transfer or blur and the sheen to grade; the tonal faults go to grade rather than to a re-fire. Pointered from 0B, 1A #3, 1A #5, the Part C banner and 2B. No other craft change.
 
 1.9 — the duplicated F-135 paragraph at 1C is cut, the second of the two verbatim copies, and logged here. 2B is made explicit: the patch is generated at its own frame and its own scale and scaled at composite, never cropped by hand; a body-wide edit rebuilds the smallest anatomy rather than transferring into it, so neither the vulva nor the chest rides a body pass; a chest patch supplies form only, off the original and never off an edit. No other craft change.
 
