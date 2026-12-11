@@ -523,6 +523,10 @@ AA6 THE VULVA ON THE SAME RULE. A standing vulva is never described into existen
 
 AA7 COUNTING. A feature that has failed three fires on wording alone changes instrument, not words. Fires are cheap and frames are not: the tenth fire on a feature that has not moved costs more than the transfer that would have ended it at the third.
 
+AA8 THE STANDING VULVA IS HANDED AS A PICTURE. Both engines refuse the aft seam being out of sight in a standing frame, so they swing the vulva round to face the lens and every standing pass returns face-on, the seam vertical at the camera and the almond hanging. The axis was described on every one of nine passes and never once held, because the axis is not what fails — the seam is. The orientation is handed over as a picture at the right angle, the rotation is forbidden by name, and the occlusion is named: high and tucked under the mons, the lower end foreshortened and lost between the closed thighs. Seat it level in the plane of the pubis and never proud as a bud; red at this size reads as a wound.
+
+AA9 THE ORDER IS FORCED. Every body-wide pass rebuilds the chest, without exception — nine observed, and both composites were burned by the next body pass, the chest twice and the vulva three times. All body-wide work comes first: skin, proportion, thigh gap, ground. Then the chest, then the vulva, then grade. A chest or a vulva done before the body is finished is wasted work.
+
 CRAFT — PART D (§8–§11)
 
 Last part. Completes the file. PROCESS is split out to sop-chief.md.
