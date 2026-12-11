@@ -3,7 +3,7 @@ HASH: reg-1.11-a
 REGISTER — Heather project. One sequence for all performers; a performer is named in an entry only where the finding is specific to one.
 Numeric order, never renumbered, never skipped. Sort on the STATUS field.
 STATUS INDEX
-  DEFECT: F-09 F-10 F-19 F-20 F-25 F-26 F-61 F-62 F-63 F-64 F-65 F-67 F-68 F-69 F-70 F-71 F-72 F-73 F-74 F-75 F-76 F-77 F-78 F-79 F-80 F-81 F-84 F-85 F-86 F-87 F-88 F-89 F-90 F-91 F-92 F-93 F-94 F-95 F-96 F-115 F-116 F-117 F-118 F-119 F-120 F-121 F-122 F-123 F-124 F-125 F-126 F-127 F-128 F-129 F-130 F-134 F-153 F-154 F-155 F-156 F-157 F-158 F-160 F-161 F-162 F-163 F-164 F-165 F-166
+ DEFECT: F-09 F-10 F-19 F-20 F-25 F-26 F-61 F-62 F-63 F-64 F-65 F-67 F-68 F-69 F-70 F-71 F-72 F-73 F-74 F-75 F-76 F-77 F-78 F-79 F-80 F-81 F-84 F-85 F-86 F-87 F-88 F-89 F-90 F-91 F-92 F-93 F-94 F-95 F-96 F-115 F-116 F-117 F-118 F-119 F-120 F-121 F-122 F-123 F-124 F-125 F-126 F-127 F-128 F-129 F-130 F-134 F-153 F-154 F-155 F-156 F-157 F-158 F-160 F-161 F-162 F-163 F-164 F-165 F-166 F-168 F-169
   ADVISORY: F-21
   PROPOSAL: F-11 F-12
 
@@ -299,5 +299,13 @@ The 1.4 paste truncated mid-PHYSICAL at "Fine brown freckles, dense across the n
 Repaired whole in the same revision and read back at 134 lines and 13.4 KB. Class F-101 and F-113.
 Outstanding in the same file: two blank lines stand before PASS CRITERIA.
 Closed at m-02 1.4.
+F-168 — DEFECT — OPEN. AA8. Standing vulva orientation.
+Both engines refuse the aft seam being out of sight in a standing frame, so they swing the vulva round to face the lens; every standing pass returns face-on, the seam vertical at the camera, the almond hanging. Nine passes, and the axis was described on every one of them.
+The axis is not what fails, the seam is. It is fixed by handing the orientation as a picture, forbidding the rotation by name, and naming the occlusion — high and tucked, the lower end foreshortened and lost between the closed thighs.
+Landed at craft 1.9, AA8 and m-02 1.4.
+F-169 — DEFECT — OPEN. AA9. Order of work.
+Every body-wide pass rebuilds the chest, without exception. Nine observed, and both composites were burned by the next body pass — the chest twice and the vulva three times.
+Order is forced: all body-wide work first, then the chest, then the vulva, then grade. A chest or vulva done early is wasted.
+Landed at craft 1.9, AA9.
 
 COVERAGE. Thirty-nine numbers are dead in production — F-07 F-08 F-13 F-15 F-16 F-17 and F-28 to F-60 — and five are reconstructions, F-101's tail among them. F-01 to F-08 are second-hand. The register held no store file until 1.2 and was recoverable only from a production chat session summary; it is a store file now, and it is quoted rather than a chat. F-09 to F-12 are re-confirmed or re-worded by the chief before any verbatim quote. The hole from F-101 to F-116 was closed at 1.5; F-102 to F-114 were each read back from a commit before entry, and F-115 and F-116 stand open. Corrected at F-97.
