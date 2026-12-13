@@ -188,6 +188,12 @@ Resolution is necessary and not sufficient. At 4K on a neck-to-feet frame the vu
 
 THE PATCH IS GENERATED AT ITS OWN FRAME AND ITS OWN SCALE AND SCALED AT COMPOSITE — never cropped by hand. A body-wide edit rebuilds the smallest anatomy rather than transferring into it, so neither the vulva nor the chest ever rides a body pass. A chest patch supplies form only, off the original and never off an edit.
 
+THE MODEL DOES NOT MAKE THE COMPOSITE. firered returns 880×1176 whatever it is fed — a 4K input and an 880 input came back at the same 880×1176 — so 4K cannot be got from the engine. The carrier and every patch are upscaled individually and every join is made in the editor at full size. A model placement is a test, never the finished composite (F-171).
+
+A BREAST-ONLY PATCH IS SCALABLE; A FULL-WIDTH BAND IS NOT. Scaling a band shrinks the ribcage and the shoulders with it, and the join lines stop meeting the carrier at the clavicle and the underboob. The chest is cut to the breast alone, scaled per side, and its four edges blended. A band is used only where the scale already matches (F-175).
+
+A LOOK-TEST IS NOT A CARRIER. A fire run only to see a feature at body scale rebuilds the body around it and cannot be chained from. The frame is marked a test, the feature is judged on it, and the frame is discarded. Nothing enters the set off a test (F-173).
+
 Appendix AA governs WHICH features are transferred rather than generated, and what may be asked of an engine at all.
 
 Crop is the second lever and the weaker one. Splitting the figure buys scale and costs a join, and the join then has to sit on a real line — the hip crease, not mid-thigh.
