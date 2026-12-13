@@ -64,6 +64,7 @@ One job each.
 State what each must NOT give.
 Never let a second source carry a face.
 A reference cannot lighten anything — colour is lifted in the editor; the tone rule is A3. Where a face reference and a body reference disagree on skin tone, the face owns tone and the body's tone is discounted — the body reference is there to carry build. Unstated, the body wins by default and drags a pale-cool face warm.
+A form reference carries its own scale. The whole master handed as a form reference inflates the breasts to suit a chest crop, because it brings its whole-body scale with its shape; a crop of the same body holds both. Hand the crop, never the body (F-177).
 Full compositions are montage; one defining composition only.
 
 1C. CRAFT CONVENTIONS
