@@ -3,7 +3,7 @@ HASH: reg-1.11-a
 REGISTER — Heather project. One sequence for all performers; a performer is named in an entry only where the finding is specific to one.
 Numeric order, never renumbered, never skipped. Sort on the STATUS field.
 STATUS INDEX
- DEFECT: F-09 F-10 F-19 F-20 F-25 F-26 F-61 F-62 F-63 F-64 F-65 F-67 F-68 F-69 F-70 F-71 F-72 F-73 F-74 F-75 F-76 F-77 F-78 F-79 F-80 F-81 F-84 F-85 F-86 F-87 F-88 F-89 F-90 F-91 F-92 F-93 F-94 F-95 F-96 F-115 F-116 F-117 F-118 F-119 F-120 F-121 F-122 F-123 F-124 F-125 F-126 F-127 F-128 F-129 F-130 F-134 F-153 F-154 F-155 F-156 F-157 F-158 F-160 F-161 F-162 F-163 F-164 F-165 F-166 F-168 F-169
+ DEFECT: F-09 F-10 F-19 F-20 F-25 F-26 F-61 F-62 F-63 F-64 F-65 F-67 F-68 F-69 F-70 F-71 F-72 F-73 F-74 F-75 F-76 F-77 F-78 F-79 F-80 F-81 F-84 F-85 F-86 F-87 F-88 F-89 F-90 F-91 F-92 F-93 F-94 F-95 F-96 F-115 F-116 F-117 F-118 F-119 F-120 F-121 F-122 F-123 F-124 F-125 F-126 F-127 F-128 F-129 F-130 F-134 F-153 F-154 F-155 F-156 F-157 F-158 F-160 F-161 F-162 F-163 F-164 F-165 F-166 F-168 F-169 F-170
   ADVISORY: F-21
   PROPOSAL: F-11 F-12
 
@@ -307,5 +307,9 @@ F-169 — DEFECT — OPEN. AA9. Order of work.
 Every body-wide pass rebuilds the chest, without exception. Nine observed, and both composites were burned by the next body pass — the chest twice and the vulva three times.
 Order is forced: all body-wide work first, then the chest, then the vulva, then grade. A chest or vulva done early is wasted.
 Landed at craft 1.9, AA9.
+F-170 — DEFECT — OPEN. Appendix C rows, AA3. Nipple length.
+Nipple length read from a frontal returns short on both master and candidate; two frames were judged short that the rotated crop shows long and cylindrical, and the human eye reads the same frames correctly. The frontal under-reads and the engine does not.
+Nipple length is judged on a profile or a rotated frame only, never a frontal; where none exists the row is CANNOT ASSESS, not FAIL.
+Pointered to C7 and AA3.
 
 COVERAGE. Thirty-nine numbers are dead in production — F-07 F-08 F-13 F-15 F-16 F-17 and F-28 to F-60 — and five are reconstructions, F-101's tail among them. F-01 to F-08 are second-hand. The register held no store file until 1.2 and was recoverable only from a production chat session summary; it is a store file now, and it is quoted rather than a chat. F-09 to F-12 are re-confirmed or re-worded by the chief before any verbatim quote. The hole from F-101 to F-116 was closed at 1.5; F-102 to F-114 were each read back from a commit before entry, and F-115 and F-116 stand open. Corrected at F-97.
