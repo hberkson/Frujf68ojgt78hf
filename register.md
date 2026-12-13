@@ -3,7 +3,7 @@ HASH: reg-1.11-a
 REGISTER — Heather project. One sequence for all performers; a performer is named in an entry only where the finding is specific to one.
 Numeric order, never renumbered, never skipped. Sort on the STATUS field.
 STATUS INDEX
- DEFECT: F-09 F-10 F-19 F-20 F-25 F-26 F-61 F-62 F-63 F-64 F-65 F-67 F-68 F-69 F-70 F-71 F-72 F-73 F-74 F-75 F-76 F-77 F-78 F-79 F-80 F-81 F-84 F-85 F-86 F-87 F-88 F-89 F-90 F-91 F-92 F-93 F-94 F-95 F-96 F-115 F-116 F-117 F-118 F-119 F-120 F-121 F-122 F-123 F-124 F-125 F-126 F-127 F-128 F-129 F-130 F-134 F-153 F-154 F-155 F-156 F-157 F-158 F-160 F-161 F-162 F-163 F-164 F-165 F-166 F-168 F-169 F-170
+ DEFECT: F-09 F-10 F-19 F-20 F-25 F-26 F-61 F-62 F-63 F-64 F-65 F-67 F-68 F-69 F-70 F-71 F-72 F-73 F-74 F-75 F-76 F-77 F-78 F-79 F-80 F-81 F-84 F-85 F-86 F-87 F-88 F-89 F-90 F-91 F-92 F-93 F-94 F-95 F-96 F-115 F-116 F-117 F-118 F-119 F-120 F-121 F-122 F-123 F-124 F-125 F-126 F-127 F-128 F-129 F-130 F-134 F-153 F-154 F-155 F-156 F-157 F-158 F-160 F-161 F-162 F-163 F-164 F-165 F-166 F-168 F-169 F-170 F-171 F-172 F-173 F-174 F-175 F-176 F-177 F-178 F-179 F-180
   ADVISORY: F-21
   PROPOSAL: F-11 F-12
 
@@ -91,7 +91,7 @@ F-76 — DEFECT — OPEN. Pointer B1 — one bead origin, named, with the spurt 
 F-77 — DEFECT — OPEN. Pointer 1.0 — frame saved the moment it is needed, its role written to the ledger.
 F-78 — DEFECT — OPEN. Pointer 0 — an unlabelled attachment is read as the last thing requested and stated back.
 F-79 — DEFECT — OPEN. Pointer 0 — one set at a time, comment before the next.
-F-80 — DEFECT — OPEN. Pointer 0 — no spend without an explicit go; a comment is not one.
+F-80 — DEFECT — OPEN. Pointer 0 — no spend without an explicit go; a comment is not one. Occurrence 2026-12-13: five consecutive fires in the Katie rebuild with no go.
 F-81 — DEFECT — OPEN. Pointer 0 — the read statement sits after the prompt, unasked.
 F-82 — DEFECT — CLOSED — already covered. Pointer 1.0.
 F-83 — DEFECT — CLOSED — already covered. Pointer 1B.
@@ -311,5 +311,35 @@ F-170 — DEFECT — OPEN. Appendix C rows, AA3. Nipple length.
 Nipple length read from a frontal returns short on both master and candidate; two frames were judged short that the rotated crop shows long and cylindrical, and the human eye reads the same frames correctly. The frontal under-reads and the engine does not.
 Nipple length is judged on a profile or a rotated frame only, never a frontal; where none exists the row is CANNOT ASSESS, not FAIL.
 Pointered to C7 and AA3.
+F-171 — DEFECT — OPEN. craft 2B, AA3. Engine output cap.
+firered returns 880×1176 whatever it is fed — a 4K input and an 880 input both came back 880×1176. 4K cannot come from the model, so the carrier and every patch are upscaled individually and every join is made in the editor. A model placement is never the composite.
+Proposed for craft 2B at the next bump.
+F-172 — DEFECT — OPEN. craft AA8, register F-168. Orientation does not survive a placement.
+A placement fire over the vulva rotates it forward even with the orientation handed over as a picture: the tucked fold came back presented, the outer lip pads receded and the labia hung central. The same fire rebuilt the chest and re-rendered the whole body. Orientation survives only in a cut-and-place.
+Extends F-168. Proposed for craft AA8 at the next bump.
+F-173 — DEFECT — OPEN. craft 2B, Appendix C. A look-test is not a carrier.
+A fire run only to see a feature at body scale rebuilds the body and cannot be chained from. The frame is marked a test and discarded, and the feature is judged on it only.
+Proposed for craft 2B at the next bump.
+F-174 — DEFECT — OPEN. craft AA7. Size is a scale operation, not a wording one.
+Breast size failed five consecutive fires, two of them with the frame handed as its own second reference. Size is not got from wording; the patch is cut breast-only and scaled per side at composite.
+Proposed for craft AA7 at the next bump.
+F-175 — DEFECT — OPEN. craft 2B. A breast-only patch is scalable, a band is not.
+Scaling a full-width band shrinks the ribcage and the shoulders with it, and the join lines stop meeting the carrier at the clavicle and the underboob. The patch is cut to the breast alone, scaled per side, and four edges are blended.
+Proposed for craft 2B at the next bump.
+F-176 — DEFECT — OPEN. craft AA3. A self-reference does not stop a rebuild.
+Handing the frame as its own second reference, to hold form while one element changes, was tested twice. The breast was rebuilt both times and the areola field changed with it.
+Proposed for craft AA3 at the next bump.
+F-177 — DEFECT — OPEN. craft 1B, AA2. A form reference carries its own scale.
+The whole master handed as a form reference inflated the breasts to suit a chest crop, because it carried its whole-body scale along with its shape. A chest crop handed instead held both. Hand the crop, never the body.
+Proposed for craft 1B at the next bump.
+F-178 — DEFECT — OPEN. Appendix C, AA5. Plate faults are judged at composite scale.
+The plate is never seen at its own size; it lands at about forty per cent. Faults that do not survive the downscale are not fired on. Only form is unfixable at grade, so form is the only plate fault worth a fire.
+Proposed for craft AA5 at the next bump.
+F-179 — DEFECT — OPEN. craft AA4, AA5. "Even" airbrushes grain.
+An evenness instruction smooths the surface unless grain is named separately and given a source to match. Two fires returned plastic skin against a "matte, real pores" instruction before the grain was given the belly as its reference.
+Proposed for craft AA4 at the next bump.
+F-180 — DEFECT — OPEN. craft AA5, AA8. The seating shadow is a composite step.
+A patch's own mons shadow does not survive placement, so nothing seats the vulva and it reads as a light patch laid on. A soft shadow is laid under the mons lip at composite, and on a pale body the labia go down in tone, not up.
+Proposed for craft AA5 at the next bump.
 
 COVERAGE. Thirty-nine numbers are dead in production — F-07 F-08 F-13 F-15 F-16 F-17 and F-28 to F-60 — and five are reconstructions, F-101's tail among them. F-01 to F-08 are second-hand. The register held no store file until 1.2 and was recoverable only from a production chat session summary; it is a store file now, and it is quoted rather than a chat. F-09 to F-12 are re-confirmed or re-worded by the chief before any verbatim quote. The hole from F-101 to F-116 was closed at 1.5; F-102 to F-114 were each read back from a commit before entry, and F-115 and F-116 stand open. Corrected at F-97.
