@@ -520,7 +520,13 @@ AA2 THE REFERENCE IS THE PATCH. Where a reference already carries the feature co
 
 AA3 WHAT MAY BE ASKED OF AN ENGINE. One small element, and only where the reference has no version of it: an areola disc, a nipple, a patch of stubble. One element per pass, on the frame, with the form around it named as must-not-change. The engine is reliable on size, height, ratio when given a band, direction, freckle density and ground. It is not reliable on form, edge or finish.
 
+A SELF-REFERENCE IS NOT A BRAKE. Handed a frame as its own reference the engine redraws from it rather than copying it, so the size the reference was handed for is not held and the form around it moves instead: the areola came back at the right third and the breast was rebuilt domed and high on the same pass, and a size failure already five fires deep did not stop on it (F-176). Size is asked as a band against a named width and settled at composite by scaling the patch (F-174, F-175). A reference is used to carry a property the engine cannot be told, not to pin one it has already got.
+
 AA4 RING AND GLOSS ARE THE TWO KILLERS. Both engines draw a ring around any areola and put a specular on any pale surface. At composite scale a ring reads as a sticker and a sheen as plastic, and both are what makes a chain drift. Neither is fixed by wording. The ring goes by transfer, or is blurred and desaturated at grade; the sheen is matted at grade.
+
+THE TRANSFER LAYS ITS OWN HALO. Clearing the engine's ring by transfer does not leave a clean edge: the transfer lays a drawn outline of its own outside the areola, brown, and at composite scale it reads as a second ring sitting further out than the first. The transfer buys the soft edge and the colour and costs the outline, and it does not hold size with either. The edge is cleaned at grade on the result, after the patch is scaled — never before, and never by a second transfer (F-181).
+
+AN EVEN SURFACE IS AN AIRBRUSHED ONE. The pass that cleared a patchy flush and a two-material grain returned both uniform and took the skin with them: pores gone, sternum and creases softened, the whole surface smooth enough to read plastic at composite scale. Tone and texture are not bought in the same pass, and a frame that has just fixed tone is not trusted for grain (F-179). Grain comes off the carrier or is laid at grade, and a patch that arrives airbrushed is graded to the carrier's grain before it is judged.
 
 AA5 WHAT GOES TO GRADE. Flush, gloss, a stray jaw, a navel, framing excess — all grade or crop at composite. Nothing tonal is a reason to re-fire. A frame is judged on form and edge; if form and edge hold it is accepted with the tonal faults carried and named.
 
