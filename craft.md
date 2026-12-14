@@ -547,6 +547,7 @@ AA8 THE STANDING VULVA IS HANDED AS A PICTURE. Both engines refuse the aft seam 
 ORIENTATION DOES NOT SURVIVE A PLACEMENT FIRE. The vulva held its axis on its own frame and lost it the moment a fire was asked to place it, and that pass rebuilt the chest, shortened both nipples and re-rendered the body around it (F-172). Orientation belongs to the patch, and placement is an editor cut. A fire is used to place only where the other features are being replaced in the same pass; otherwise the patch goes onto the body untouched.
 
 AA9 THE ORDER IS FORCED. Every body-wide pass rebuilds the chest, without exception — nine observed, and both composites were burned by the next body pass, the chest twice and the vulva three times. All body-wide work comes first: skin, proportion, thigh gap, ground. Then the chest, then the vulva, then grade. A chest or a vulva done before the body is finished is wasted work.
+
 CRAFT — PART D (§8–§11)
 
 Last part. Completes the file. PROCESS is split out to sop-chief.md.
