@@ -337,7 +337,7 @@ The plate is never seen at its own size; it lands at about forty per cent. Fault
 Landed at craft 1.10, AA5.
 F-179 — DEFECT — OPEN. craft AA4, AA5. "Even" airbrushes grain.
 An evenness instruction smooths the surface unless grain is named separately and given a source to match. Two fires returned plastic skin against a "matte, real pores" instruction before the grain was given the belly as its reference.
-Landed at craft 1.10, AA4
+Landed at craft 1.10, AA4.
 F-180 — DEFECT — OPEN. craft AA5, AA8. The seating shadow is a composite step.
 A patch's own mons shadow does not survive placement, so nothing seats the vulva and it reads as a light patch laid on. A soft shadow is laid under the mons lip at composite, and on a pale body the labia go down in tone, not up.
 Landed at craft 1.10, AA5.
