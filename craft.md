@@ -522,6 +522,8 @@ AA3 WHAT MAY BE ASKED OF AN ENGINE. One small element, and only where the refere
 
 A SELF-REFERENCE IS NOT A BRAKE. Handed a frame as its own reference the engine redraws from it rather than copying it, so the size the reference was handed for is not held and the form around it moves instead: the areola came back at the right third and the breast was rebuilt domed and high on the same pass, and a size failure already five fires deep did not stop on it (F-176). Size is asked as a band against a named width and settled at composite by scaling the patch (F-174, F-175). A reference is used to carry a property the engine cannot be told, not to pin one it has already got.
 
+A FRONTAL UNDER-READS NIPPLE LENGTH. The master's nipples are long and cylindrical and on a frontal they foreshorten to almost nothing, so the master was read short off its own frontal and the wording then shortened them on every pass that followed (F-170). Length is read on a profile or a three-quarter with air past the nipple; where the frame offers neither, the row is CANNOT ASSESS and never FAIL. A frontal closes form and spacing and cannot close length.
+
 AA4 RING AND GLOSS ARE THE TWO KILLERS. Both engines draw a ring around any areola and put a specular on any pale surface. At composite scale a ring reads as a sticker and a sheen as plastic, and both are what makes a chain drift. Neither is fixed by wording. The ring goes by transfer, or is blurred and desaturated at grade; the sheen is matted at grade.
 
 THE TRANSFER LAYS ITS OWN HALO. Clearing the engine's ring by transfer does not leave a clean edge: the transfer lays a drawn outline of its own outside the areola, brown, and at composite scale it reads as a second ring sitting further out than the first. The transfer buys the soft edge and the colour and costs the outline, and it does not hold size with either. The edge is cleaned at grade on the result, after the patch is scaled — never before, and never by a second transfer (F-181).
@@ -530,14 +532,21 @@ AN EVEN SURFACE IS AN AIRBRUSHED ONE. The pass that cleared a patchy flush and a
 
 AA5 WHAT GOES TO GRADE. Flush, gloss, a stray jaw, a navel, framing excess — all grade or crop at composite. Nothing tonal is a reason to re-fire. A frame is judged on form and edge; if form and edge hold it is accepted with the tonal faults carried and named.
 
+JUDGE AT COMPOSITE SCALE. A patch is read at the size it will sit on the body, never at its own frame. At its own frame a breast under a third of the width passes; the same breast on the body is over a cup and a half too large, and the areola with it at forty per cent (F-178). The patch is scaled first and the verdict is written on the composite. Nothing is accepted at patch scale, and a patch that only passes at its own size has not passed.
+
+A PATCH DOES NOT SEAT ITSELF. A cut and placed component arrives with no contact shadow, so it floats: the vulva sat lighter than the skin and read as laid on rather than set in, and nothing in the patch supplies the junction (F-180). The shadow is a composite step — a narrow band under the mons and along the patch's own edge, laid at grade once the scale is set, never asked of the patch and never got from an engine. A patch is not seated until the shadow is on, and seating is judged on the composite with the shadow present.
+
 AA6 THE VULVA ON THE SAME RULE. A standing vulva is never described into existence. It is built once from the best reference at its own scale, and the frame then becomes the spec (A5). Where the frame carries no position, the gap is written to the register and is not papered.
 
 AA7 COUNTING. A feature that has failed three fires on wording alone changes instrument, not words. Fires are cheap and frames are not: the tenth fire on a feature that has not moved costs more than the transfer that would have ended it at the third.
 
+SIZE IS NOT A WORDING FAILURE. A fire that returns the wrong size has not tested the wording: size is set by the scale the frame is built at and settled at composite by scaling the patch, so a size miss never counts toward the three (F-174). Five consecutive fires went at breast size and not one of them was a wording failure. The row is written FAIL and the counter is left where it is; only form, edge and finish advance it.
+
 AA8 THE STANDING VULVA IS HANDED AS A PICTURE. Both engines refuse the aft seam being out of sight in a standing frame, so they swing the vulva round to face the lens and every standing pass returns face-on, the seam vertical at the camera and the almond hanging. The axis was described on every one of nine passes and never once held, because the axis is not what fails — the seam is. The orientation is handed over as a picture at the right angle, the rotation is forbidden by name, and the occlusion is named: high and tucked under the mons, the lower end foreshortened and lost between the closed thighs. Seat it level in the plane of the pubis and never proud as a bud; red at this size reads as a wound.
 
-AA9 THE ORDER IS FORCED. Every body-wide pass rebuilds the chest, without exception — nine observed, and both composites were burned by the next body pass, the chest twice and the vulva three times. All body-wide work comes first: skin, proportion, thigh gap, ground. Then the chest, then the vulva, then grade. A chest or a vulva done before the body is finished is wasted work.
+ORIENTATION DOES NOT SURVIVE A PLACEMENT FIRE. The vulva held its axis on its own frame and lost it the moment a fire was asked to place it, and that pass rebuilt the chest, shortened both nipples and re-rendered the body around it (F-172). Orientation belongs to the patch, and placement is an editor cut. A fire is used to place only where the other features are being replaced in the same pass; otherwise the patch goes onto the body untouched.
 
+AA9 THE ORDER IS FORCED. Every body-wide pass rebuilds the chest, without exception — nine observed, and both composites were burned by the next body pass, the chest twice and the vulva three times. All body-wide work comes first: skin, proportion, thigh gap, ground. Then the chest, then the vulva, then grade. A chest or a vulva done before the body is finished is wasted work.
 CRAFT — PART D (§8–§11)
 
 Last part. Completes the file. PROCESS is split out to sop-chief.md.
