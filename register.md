@@ -313,41 +313,37 @@ Nipple length is judged on a profile or a rotated frame only, never a frontal; w
 Pointered to C7 and AA3.
 F-171 — DEFECT — OPEN. craft 2B, AA3. Engine output cap.
 firered returns 880×1176 whatever it is fed — a 4K input and an 880 input both came back 880×1176. 4K cannot come from the model, so the carrier and every patch are upscaled individually and every join is made in the editor. A model placement is never the composite.
-Proposed for craft 2B at the next bump.
+Landed at craft 1.10, 2B.
 F-172 — DEFECT — OPEN. craft AA8, register F-168. Orientation does not survive a placement.
 A placement fire over the vulva rotates it forward even with the orientation handed over as a picture: the tucked fold came back presented, the outer lip pads receded and the labia hung central. The same fire rebuilt the chest and re-rendered the whole body. Orientation survives only in a cut-and-place.
-Extends F-168. Proposed for craft AA8 at the next bump.
+Extends F-168. Landed at craft 1.10, AA8.
 F-173 — DEFECT — OPEN. craft 2B, Appendix C. A look-test is not a carrier.
 A fire run only to see a feature at body scale rebuilds the body and cannot be chained from. The frame is marked a test and discarded, and the feature is judged on it only.
-Proposed for craft 2B at the next bump.
+Landed at craft 1.10, 2B.
 F-174 — DEFECT — OPEN. craft AA7. Size is a scale operation, not a wording one.
 Breast size failed five consecutive fires, two of them with the frame handed as its own second reference. Size is not got from wording; the patch is cut breast-only and scaled per side at composite.
-Proposed for craft AA7 at the next bump.
+Landed at craft 1.10, AA7.
 F-175 — DEFECT — OPEN. craft 2B. A breast-only patch is scalable, a band is not.
 Scaling a full-width band shrinks the ribcage and the shoulders with it, and the join lines stop meeting the carrier at the clavicle and the underboob. The patch is cut to the breast alone, scaled per side, and four edges are blended.
-Proposed for craft 2B at the next bump.
+Landed at craft 1.10, 2B.
 F-176 — DEFECT — OPEN. craft AA3. A self-reference does not stop a rebuild.
 Handing the frame as its own second reference, to hold form while one element changes, was tested twice. The breast was rebuilt both times and the areola field changed with it.
-Proposed for craft AA3 at the next bump.
+Landed at craft 1.10, AA3.
 F-177 — DEFECT — OPEN. craft 1B, AA2. A form reference carries its own scale.
 The whole master handed as a form reference inflated the breasts to suit a chest crop, because it carried its whole-body scale along with its shape. A chest crop handed instead held both. Hand the crop, never the body.
-Proposed for craft 1B at the next bump.
+Landed at craft 1.10, 1B.
 F-178 — DEFECT — OPEN. Appendix C, AA5. Plate faults are judged at composite scale.
 The plate is never seen at its own size; it lands at about forty per cent. Faults that do not survive the downscale are not fired on. Only form is unfixable at grade, so form is the only plate fault worth a fire.
-Proposed for craft AA5 at the next bump.
+Landed at craft 1.10, AA5.
 F-179 — DEFECT — OPEN. craft AA4, AA5. "Even" airbrushes grain.
 An evenness instruction smooths the surface unless grain is named separately and given a source to match. Two fires returned plastic skin against a "matte, real pores" instruction before the grain was given the belly as its reference.
-Proposed for craft AA4 at the next bump.
+Landed at craft 1.10, AA4
 F-180 — DEFECT — OPEN. craft AA5, AA8. The seating shadow is a composite step.
 A patch's own mons shadow does not survive placement, so nothing seats the vulva and it reads as a light patch laid on. A soft shadow is laid under the mons lip at composite, and on a pale body the labia go down in tone, not up.
-Proposed for craft AA5 at the next bump.
-
+Landed at craft 1.10, AA5.
 F-181 — DEFECT — OPEN. craft AA4, Appendix C. The transfer lays its own halo.
-
 Clearing an engine's areola ring by transfer does not leave a clean edge: the transfer lays a drawn brown outline of its own outside the areola, and at composite scale it reads as a second ring sitting further out than the first. The transfer bought the soft edge and the colour and cost the outline, and held neither size nor tone.
-
 The edge is cleaned at grade on the scaled patch, never before and never by a second transfer. The areola comes off the reference ceiling fresh, with no corrected baseline to work from.
-
 Landed at craft 1.10, AA4.
 
 COVERAGE. Thirty-nine numbers are dead in production — F-07 F-08 F-13 F-15 F-16 F-17 and F-28 to F-60 — and five are reconstructions, F-101's tail among them. F-01 to F-08 are second-hand. The register held no store file until 1.2 and was recoverable only from a production chat session summary; it is a store file now, and it is quoted rather than a chat. F-09 to F-12 are re-confirmed or re-worded by the chief before any verbatim quote. The hole from F-101 to F-116 was closed at 1.5; F-102 to F-114 were each read back from a commit before entry, and F-115 and F-116 stand open. Corrected at F-97.
