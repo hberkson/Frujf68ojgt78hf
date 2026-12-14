@@ -12,6 +12,11 @@ FRAME — SET, SET REBUILT or LAST FRAME.
 A chapter on a superseded set is flagged and re-checked, not assumed.
 A 1080 pass is entered on the line before it runs, not after — craft 2B.
 
+TABLE — form fixed, copied from raw and never from the blob page. The header row
+and the separator carry no outer pipe; data rows carry a leading and a trailing
+pipe. One chapter per row, seven cells, never a cell left blank. A note block
+sits below the table behind one blank line or it is read as a row.
+
 CH | PERFORMER | ZONE | ENGINE | FRAME | STATUS | WAITING ON
 --- | --- | --- | --- | --- | --- | ---
 | CH-ORG-01 | VALERIE | 7.8 arch, 7.7 oversensitivity, 7.7 exhaustion, 7.7 gratitude, closer | Wan 3.0 I2V | arch start frame from the loop source, remainder from the set | BLOCKED | the retouch of #1 |
