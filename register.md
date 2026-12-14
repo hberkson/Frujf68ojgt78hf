@@ -342,4 +342,12 @@ F-180 — DEFECT — OPEN. craft AA5, AA8. The seating shadow is a composite ste
 A patch's own mons shadow does not survive placement, so nothing seats the vulva and it reads as a light patch laid on. A soft shadow is laid under the mons lip at composite, and on a pale body the labia go down in tone, not up.
 Proposed for craft AA5 at the next bump.
 
+F-181 — DEFECT — OPEN. craft AA4, Appendix C. The transfer lays its own halo.
+
+Clearing an engine's areola ring by transfer does not leave a clean edge: the transfer lays a drawn brown outline of its own outside the areola, and at composite scale it reads as a second ring sitting further out than the first. The transfer bought the soft edge and the colour and cost the outline, and held neither size nor tone.
+
+The edge is cleaned at grade on the scaled patch, never before and never by a second transfer. The areola comes off the reference ceiling fresh, with no corrected baseline to work from.
+
+Landed at craft 1.10, AA4.
+
 COVERAGE. Thirty-nine numbers are dead in production — F-07 F-08 F-13 F-15 F-16 F-17 and F-28 to F-60 — and five are reconstructions, F-101's tail among them. F-01 to F-08 are second-hand. The register held no store file until 1.2 and was recoverable only from a production chat session summary; it is a store file now, and it is quoted rather than a chat. F-09 to F-12 are re-confirmed or re-worded by the chief before any verbatim quote. The hole from F-101 to F-116 was closed at 1.5; F-102 to F-114 were each read back from a commit before entry, and F-115 and F-116 stand open. Corrected at F-97.
