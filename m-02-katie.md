@@ -109,7 +109,7 @@ Tan skin, paper-white hair, dark eyes, doll face, gaunt or hollow face, heavy th
 
 Early-2000s Penthouse — cool, pale, studio-lit, softly explicit. Warmth sits in the light, the grade and the flush, never in the base skin.
 
-VOICE — PROPOSED. Light and quick, slightly breathy, close. Short lines left to land. Moans thin and high, not low.
+VOICE — HERS, and the only voice. Female, light and quick, slightly breathy, close. Short lines left to land. Moans thin and high, never low. He does not speak.
 
 TONE — PROPOSED. Playful, direct, unbothered. Not reverential, not severe.
 
