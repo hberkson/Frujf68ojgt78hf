@@ -15,7 +15,7 @@ A 1080 pass is entered on the line before it runs, not after — craft 2B.
 TABLE — form fixed, copied from raw and never from the blob page. The header row
 and the separator carry no outer pipe; data rows carry a leading and a trailing
 pipe. One chapter per row, seven cells, never a cell left blank. A note block
-sits below the table behind one blank line or it is read as a row.
+sits below the table behind one blank line or it is read as a row. Form is checked on the compare patch, never raw; raw serves the block's content only.
 
 | CH | PERFORMER | ZONE | ENGINE | FRAME | STATUS | WAITING ON |
 | --- | --- | --- | --- | --- | --- | --- |
