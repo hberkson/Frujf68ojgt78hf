@@ -24,21 +24,24 @@ sits below the table behind one blank line or it is read as a row.
 
 W-01 — KATIE — CH-KATIE-00 — LEFT CHEST PATCH CUT
 
+Replaces the 1.1-a block. Old box closed at y=950, 274 px above the crease.
+
 Source 6, 1532x2048. Target 3, 880x1176.
-Breast outline on 6, left: outer x=40, inner x=600, superior y=470, inferior y=890. Areola x 150-245, y 655-745, dead.
+Breast outline on 6, viewer-left: outer x=36, inner x=704, superior y=574, inferior y=1224. Breast 668x650, read at native.
+Carrier breast on 3, same side: outer 323, inner 424, superior 132, crease 235. Breast 101x103.
+Areola field is dead. Covered by 7, sized to over-cover the field; edge cleaned at grade on the scaled patch.
 
-CUT BOX ON 6: x 0 to 680, y 410 to 950. Size 680x540.
-Outer margin is short at 40 px because the frame edge is there. Feather that edge at 5 px and the other three at 8 px.
+CUT BOX ON 6: x 0 to 780, y 524 to 1289. Size 780x765.
+Outer margin is the frame edge at 36 px. Inner 76, top 50, bottom 65.
+GIMP: Image > Canvas Size, X 0, Y −524. Y offset runs negative down the frame. Resize.
 
-SCALE 0.17. Output 116x92. Resample Lanczos, no sharpening, 16-bit.
-Patch breast centre inside the box, unscaled: 320 from left, 270 from top. Scaled: 54.4 from left, 45.9 from top.
-Place the box top-left on 3 at x=309, y=232.
+SCALE 0.1542. Output 120x118. LoHalo, no sharpening.
+Breast centre inside the box, scaled: 57.1 from left, 57.8 from top.
+Place the box top-left on 3 at x=316, y=127.
 
-LANDED BREAST: 95 wide x 71 tall, against the carrier's own 90 x 75. That is the closest the two forms get without distorting either; the patch breast is 560x420 and the carrier's is 90x75.
-Margins at final, all four on chest wall: outer 9, inner 17, top 8, bottom 9.
+LANDED BREAST: 103 wide x 100 tall, against the carrier's 101 x 103. Underboob on the crease at 235.
+Margins at final, all four on chest wall: outer 6, inner 12, top 8, bottom 10.
 
-AREOLA FIELD IS DEAD. Do not clean it, do not grade it, do not try to seat it. It is covered by 7 and nothing here is judged on it.
+OUT: KATIE-06ChestPatch-L-172.png. KEEP.
 
-OUT: KATIE-06ChestPatch-L-170.png
-
-CHECK: landed width 95 against the 293 third, pass. All four margins positive. Underboob join on the crease line y=315, not above it. No band edges carried.
+CHECK: landed width 103 against the 293 third, pass. Underboob on the crease, not above. All four margins positive and clear of the carrier's outline. No band edges carried.
