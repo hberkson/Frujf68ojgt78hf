@@ -193,6 +193,18 @@ THE MODEL DOES NOT MAKE THE COMPOSITE. firered returns 880×1176 whatever it is 
 
 A BREAST-ONLY PATCH IS SCALABLE; A FULL-WIDTH BAND IS NOT. Scaling a band shrinks the ribcage and the shoulders with it, and the join lines stop meeting the carrier at the clavicle and the underboob. The chest is cut to the breast alone, scaled per side, and its four edges blended. A band is used only where the scale already matches (F-175).
 
+THE CUT IS MEASURED, NEVER DRAWN. The frame's pixel dimensions are read and checked against the spec before any number is taken; a number taken on a resized copy is void. The outline is read at native on the frame itself, never estimated from a render and never carried from another frame or an earlier version — a handed number is unproven until it is re-read.
+
+The box is derived from the outline: the frame edge where the breast meets it, 50 to 76 px elsewhere, sized so all four joins land on chest wall at composite scale and none crosses the breast.
+
+Scale is set from the landed width — the patch breast lands at the carrier's own width — and the output size is computed from the box, never chosen. Scale before place.
+
+The joins are checked before the scale: box size, all four margins positive, all four clear of the carrier's own outline.
+
+Editor: GIMP's Canvas Size Y offset runs negative down the frame, and its X and Y fields are the readout; where the offsets fight, the crop tool's Position and Size fields take typed numbers and Apply.
+
+A PATCH IS A KEEPER. Every cut and every scale of one is saved under its own name.
+
 A LOOK-TEST IS NOT A CARRIER. A fire run only to see a feature at body scale rebuilds the body around it and cannot be chained from. The frame is marked a test, the feature is judged on it, and the frame is discarded. Nothing enters the set off a test (F-173).
 
 Appendix AA governs WHICH features are transferred rather than generated, and what may be asked of an engine at all.
@@ -594,6 +606,8 @@ Name files sequentially before import.
 Back up to cloud before touching the timeline.
 
 11. VERSION LOG
+
+1.9-a — 2B gains THE CUT: dimensions checked against the spec before any number is taken, the outline read at native and never carried from another frame, the box derived from the outline, scale set from the landed width and computed from the box, joins checked before the scale, patches kept under their own names. GIMP's offset sign recorded. No other craft change.
 
 1.10 — Appendix AA opens, "features both engines refuse": pale skin, full round breast form and the standing vulva are priors, not wording problems, and a wording change is not worth a fire on its own. Where a reference carries the feature the reference is the patch and is never restated; an engine is given one small element at most; the drawn areola ring and the specular are named the two killers, the ring going to transfer or blur and the sheen to grade; the tonal faults go to grade rather than to a re-fire. Pointered from 0B, 1A #3, 1A #5, the Part C banner and 2B. No other craft change.
 
