@@ -91,6 +91,10 @@ SOUND: her breathing, the wet sound of her finger, the low lamp hum. No music.
 
 PROHIBITIONS: a dark or red interior; two hanging lobes; an invented second hole; a second nipple; a face in frame.
 
+The stored prompt is superseded on two points. Motion: contact first, and the circle confined to one lip — the fingertip pressed into the left lip, the lip dimpling and rolling under it, a small circle on that one lip, never lifting off and never waving. Voice: low and close, as though handing him something private, weight on "for you," half a beat of hesitation first — not "happy and a little sexy," which reads as a caption.
+
+The start frame is the cause of the waving. Both its index fingers hover above the vulva, and a hovering frame keeps a hovering finger. Wording argues with it and does not win.
+
 ## 7. DIFFERENTLY, AND UNCERTAIN
 
 Differently: no image spawns without an explicit yes. No editor pass across a vulva. A transfer beats an edit, and a tonal fault goes to grade and is never a reason to re-fire. And nothing is fixed by a body-wide pass — AA9's order is body, chest, vulva, grade, and running it backwards burned the last four frames.
