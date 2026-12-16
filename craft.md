@@ -77,7 +77,9 @@ F-135 — DEFECT — OPEN. Pointer 1C, camera-as-law. On a rotation beat the cam
 
 ORIENTATION. Any anatomy with an axis gets an explicit orientation paragraph before the beats, naming the visible surface and the fault. Wording cannot rotate a supplied frame; it stops drift once the frame is right.
 
-HAND RULE. Where a hand does work: it never stops, state the travel path, state the pace, and "never squeezes, never holds still". Stillness reads as squeeze and kills the action.
+HAND RULE. Where a hand does work: state the travel path, the pace, and the surface's answer — which surface moves under the fingertip and how, once per pass. Contact belongs to the surface, not the finger; a path alone produces a finger that travels and does not touch, which reads as miming. It never stops, never squeezes; stillness reads as squeeze and kills the action.
+
+Name the surface, not "the skin". A prohibition against hovering removes the freeze and supplies no contact. Where the hand must move onto anatomy it did not start on, state the move as a displacement — what it leaves and what it comes onto — because a noun alone does not move a finger.
 
 1. RULE ZERO — REFERENCES ARE MANDATORY
 
