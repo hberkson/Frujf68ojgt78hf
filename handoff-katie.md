@@ -94,7 +94,9 @@ PROHIBITIONS: a dark or red interior; two hanging lobes; an invented second hole
 ## 7. DIFFERENTLY, AND UNCERTAIN
 
 Differently: no image spawns without an explicit yes. No editor pass across a vulva. A transfer beats an edit, and a tonal fault goes to grade and is never a reason to re-fire. And nothing is fixed by a body-wide pass — AA9's order is body, chest, vulva, grade, and running it backwards burned the last four frames.
-Engine: Wan 2.7 reference-to-video. 1080p has failed eight times across two frames; 720p has never bounced. Run 720. Do not state a ratio the start frame contradicts — the model derives aspect from the image and a stated conflict bounces the job.
+Engine: Wan 2.7 reference-to-video. 1080p has failed nine times across two frames; 720p has never bounced. Run 720, and check the setting says 720 and not just the prompt. Do not state a ratio the start frame contradicts — the model derives aspect from the image and a stated conflict bounces the job.
+
+The 5a job has failed nine times: five at 1080 and four at 720, across two start frames, at three references, two and one. Clip 4 at 720 with two references ran first time, so it is neither the prompt nor the reference count. The one untested variable is the size of the start frame — 2336×3504, where every frame that has run was 1320×1760 or 2160×3840. Attempt nine was lost by running it at 1080 on the large frame, both wrong at once. Resize to 2160×3240 at the same crop, 2:3 to 2:3, and fire attempt ten at 720. One failure left; then the move is the lateral frame, not another prompt.
 
 The 5a job has failed eight times: four at 1080 and four at 720, across two start frames, at three references, two and one. Clip 4 at 720 with two references ran first time, so it is neither the prompt nor the reference count. The one untested suspect is the size of the start frame — 2336×3504, where every frame that has run was 1320×1760 or 2160×3840. If it bounces again, resize to 2160×3240 at the same crop before anything else. Two more failures and the move is the lateral frame, not another prompt.
 
