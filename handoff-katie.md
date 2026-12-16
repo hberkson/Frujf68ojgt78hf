@@ -1,61 +1,71 @@
 # HANDOFF — KATIE
 
-Sheet: https://github.com/hberkson/Frujf68ojgt78hf/blob/main/m-02-katie.md (1.2, m02-1.2-a). Read it whole before any run. Do not restate it from here.
+STORE. Repo hberkson/Frujf68ojgt78hf, branch main.
+Sheet: https://github.com/hberkson/Frujf68ojgt78hf/blob/main/m-02-katie.md
+craft.md — https://github.com/hberkson/Frujf68ojgt78hf/blob/main/craft.md
+register.md — https://github.com/hberkson/Frujf68ojgt78hf/blob/main/register.md
+rebuild.md — https://github.com/hberkson/Frujf68ojgt78hf/blob/main/rebuild.md
+sop-chief.md — https://github.com/hberkson/Frujf68ojgt78hf/blob/main/sop-chief.md
+sweep-katie.md — same repo.
+Versions at writing: craft 1.9, m-02 1.4, register 1.10, rebuild 1.0. Do not trust them — take them from the contents API at apply time. craft's header sits one behind its own log.
+Read craft, the sheet and the register's open queue whole before any run. Read 1A and Appendix AA before any frame work. Do not restate the sheet from here.
 
 ## 1. LIGHT AND BACKGROUND — SET, DO NOT RE-INVENT
 
-Mid-grey seamless paper, wall and floor continuous, no horizon line, no props, no furniture. Key soft, from camera left at about forty-five degrees, broad and close, one soft catchlight in each eye, no visible falloff on the ground and no shadow thrown behind her. Fill flat from camera right so the shadow side sits two stops under the key and never black. Neutral-warm white balance. Vertical 3:4, 2K for stills.
+Exposed brick behind her, bare boards, one warm lamp at the left. Camera on the floor in front of her, tilted up, locked — no move, no zoom, no cut, no tilt change. POV, his eyeline: he kneels in front of her between her knees, stationary and silent, hands off, his cock out of frame below the bottom edge. Her head is out above the top edge and the chin is the last thing in frame — a chin sliver is correct, not a fault. The camera stays low and the top edge stays at the throat; nothing creeps up to the face.
 
-#1 is at chest height, level. 5b and 5a sit lower, lens at hip height, tilted slightly up. The 45s are at chest height with the camera still.
-
-Nothing changes between slots except the lens height and the tilt. A frame lit differently from this is failed on light alone.
+Nothing here is re-invented between clips.
 
 ## 2. REFERENCES IN PLAY
 
-000-UP-1 — the frozen face and the only face source. Every frame derives from it.
-000-HAIR — hair down, loose. Hair only, never a face source.
-5B-01 — the standing vulva frame. Anatomy and grooming; the 5b slot.
-5a grab — held-open vulva, front-on, fingers at the outer lips. Interior only.
-BREAST-01 — dead-on chest, C cup. Base, shape, set width.
-Katie-Chest-02R-Primary — near breast edge-on, far nipple whole, nothing clipped. The carrier for profile and projection.
-Katie-Chest-02L-Reference — the other side, near breast three-quarter. Spare, never substituted.
-The three upscaled labia frames — real anatomy photography for the vulva; long thin lips, folds at the free edge.
-The likeness photo — tone, freckling, eye colour, brow weight, liner, the dental arch.
+000-UP-1 — the frozen face and the only face source. Face clips only; body clips are head-out and take the braid pair instead.
+The braid pair — twin French braids, tails forward, pale ties at the collarbone. The hair state.
+KATIE-05A-F1 — the 5a start frame. Built, accepted, do not rebuild.
+The vulva reference — long thin-sheeted corrugated lips, pale interior, small clitoris, one dark canal. The drift answer and the character carrier.
+The chest crop — full round form, upper-pole fullness, single cone nipples.
+3's last frame — the pose reference and the lip length to match.
+The master — build only. Never skin: it is the mottle carrier.
+4's last frame — dead as a start. Chained from twice, mottled twice.
+
+Three references maximum, one job each, and state what each must not give. A whole frame used as a form reference drags its own scale and pulls the framing; hand a crop.
 
 ## 3. FRAMES THAT EXIST
 
-000-UP-1 — accepted, frozen. Face and hair, primary identity.
-000-HAIR — held. Hair reference.
-5B-01 — accepted. #5b, anatomy and grooming.
-5a grab — accepted, held. Supplement, never replaces 5b. Light stubble shadow on the mons accepted.
-BREAST-01 — accepted. Chest base and shape.
-Katie-Chest-02R-Primary — accepted. #3's profile carrier.
-Katie-Chest-02L-Reference — held. Spare.
-Two #2 candidates — failed, unjudged on re-read. See 4.
-Two over-rotated 5b runs and one transform run — failed, spent, deleted.
+1, 2, 3 — built, good.
+4 — built, good, and new: a cut to her face, chin up, "Actually — part of it's for me," with a subtle giggle. The first job to prove the voice fix; it came back hers.
+The old 5 — built twice, both bad, deleted. Male voice on the first, mottled legs on both.
+KATIE-05A-F1 — built, accepted. Carried faults: areolae small and dark red, skin airbrushed, grooming coarse and wide, hands large with red knuckles, braids rope-like. Grade the areolae toward pink and matte the sheen after the grab. No re-fire for any of them.
 
-## 4. #2 CANDIDATES ALREADY SPENT
+## 4. CANDIDATES ALREADY SPENT
 
-Two, both off the same lineage. Both were failed as "square to the lens" at about thirty and thirty-five degrees and have never been re-judged against the 25–50 band.
-
-What was actually in them: the near breast three-quarter with the areola elliptical and half-turned away, the far breast carrying the only true profile, the far nipple inside the frame and whole in one and clipped at the right edge in the other. Skin pale and cool on both. Nipples short and blunt on both, areolae cratered.
-
-Neither is square. Both were failed on a loose read taken before the areola was checked. Re-judge both at full size before spending a new run on #2.
+Five frame moves to get one usable frame; four were wasted, and the pattern is fixed.
+Text-only generation drifts the vulva every time — generation takes no reference images, so the anatomy was described into existence and rebuilt dark, heavy and different on every pass.
+The editor redraws everything. It read the canal axis as facing the lens and rebuilt it forward on every pass; it pulled the scale back on all three edits; it rebuilt the chest, thinned the braids and roughened the grooming.
+The frame that works came from a three-source combine at 2:3, with the vulva handed as a picture and the chest as a crop.
+Rejected and kept out of the set: the first combine (bead nipples, puffy areolae), the chest pass off a whole frame (domed breasts, canal mid-vulva, scale gone), and the 9:16 version (scale gone).
 
 ## 5. WHAT IS LEFT
 
-#2, #3, #4 — all empty. Nothing else.
+5a, 5b, and the lateral frame. Nothing else is open.
+Unlanded and owed: the sixty-five register drafts, the sheet's seven landings, the rebuild line for this chapter. The chapter is untracked, which means unbuilt until it has one.
 
-Engine behaviour to expect: on any turn the camera travels with the subject, so the near surface never reaches the edge — state the camera as room-locked and give the destination as a clock position. Uploads expire out of the thread and a run bounces at validation when the start frame has gone; upload immediately before the run and keep it until the grab is saved. Video shortens nipples on every pass, so projection is its own pass, never bundled with an angle. Skin drifts warm and moles multiply across repeated passes.
+## 6. 5a AND 5b
 
-#2 needs 25–50 degrees with the near breast coming round, not the far one. #4 needs hips at 1.46 with the trochanter curve, feet at hip width or wider, feet in frame.
+Both are steady state. No clip in this production builds to anything — the arc is across the clips, not inside one. Same pace at the last frame as the first, no acceleration, no approach, no hold.
 
-## 6. 5a
+5a: the right index circles the inner labia slowly and evenly, one circuit about three seconds, unbroken. Left fingers keep drawing the left outer lip out. Line at 4-8s, four seconds of circles ahead of it and two behind: "This is mostly for you." Cut on the hand. A light steady sheen throughout, no build, no falling.
+5b: opens on a grab of 5a's last frame, the hand already moving up. Small laps on the clitoris, "but this is for me," then a sigh.
 
-Accepted as it stands. No retouch, no re-render, no re-grade. The light stubble shadow on the mons is accepted and is spec, not a fault.
+One finger, the right index, throughout. The other right fingers stay curled clear. It never stops, never squeezes, never leaves the skin. No release — the finger holds to the last frame.
+Voice: hers, and the only voice. Female, light and quick, slightly breathy, close, thin and high. He does not speak.
 
 ## 7. DIFFERENTLY, AND UNCERTAIN
 
-Differently: the areola's shape and the degrees get written before any turn is called a failure. The start frame stays up until the grab is saved. The camera is nailed to the room on the first turn rather than the fourth.
+Differently: no image spawns without an explicit yes. No editor pass across a vulva. A transfer beats an edit, and a tonal fault goes to grade and is never a reason to re-fire. And nothing is fixed by a body-wide pass — AA9's order is body, chest, vulva, grade, and running it backwards burned the last four frames.
+Engine: Wan 2.7 reference-to-video. 1080p has failed eight times across two frames; 720p has never bounced. Run 720. Do not state a ratio the start frame contradicts — the model derives aspect from the image and a stated conflict bounces the job.
 
-Uncertain: whether the 25–50 band or the near-profile rule governs #2 when they disagree — a frame can sit inside the band and still not carry the profile. Uncertain whether the two failed #2 candidates pass on a proper read; on what was visible, the two #2 fails were probably passes.
+Uncertain: whether the grooming stays parked. Three positions stand — the old handoff says fine light stubble, the sheet at 1.4 says bare, the frames carry a dark patch. The user has parked it until the model is rebuilt with skin that survives chaining.
+Orphaned lines: "The first two inches inside" / sigh / "are the most sensitive." Written for the old single spread clip and now belonging nowhere. Do not substitute bank lines silently.
+Findings to number when the drafts land: the forward-facing canal fault, mottle transferring off a reference, an unnamed speaker taking the camera-holder's voice, the 2,500-character prompt cap, 1080 bouncing, the ratio conflict. craft 1C also prints F-135 twice and F-135 is already taken.
+
+Balance about $5.37 and 10,667 bundled credits. A failed job refunds; if the balance does not move it did not fail, it is still queued.
