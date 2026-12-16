@@ -21,7 +21,7 @@ sits below the table behind one blank line or it is read as a row. Form is check
 | --- | --- | --- | --- | --- | --- | --- |
 | CH-ORG-01 | VALERIE | 7.8 arch, 7.7 oversensitivity, 7.7 exhaustion, 7.7 gratitude, closer | Wan 3.0 I2V | arch start frame from the loop source, remainder from the set | BLOCKED | the retouch of #1 |
 | CH-KATIE-00 | KATIE | frame set, no chapter | firered, stills | SET | BLOCKED | the chest composite — left cut W-01 |
-| CH-KATIE-05A | KATIE | low POV, his eyeline, floor camera tilted up, him kneeling between her knees, head out — right index circles the inner labia | Wan 2.7 R2V | SET — KT Reveal 05a 1stF-2160 | DRAFT | attempt ten rendered, failed on the hand and the contact point; one more at 720, then lateral |
+| CH-KATIE-05A | KATIE | low POV, his eyeline, floor camera tilted up, him kneeling between her knees, head out — index runs the inner seam, lip recoiling under the pad | Wan 2.7 R2V | SET — KT Reveal 05a 1stF-2160 | DRAFT | attempt eleven failed on hover, no tissue response; attempt twelve in render with the recoil stated |
 | CH-KATIE-05B | KATIE | same zone, hand moves to the clitoris, small laps, line then a sigh on the cut | Wan 2.7 R2V | LAST FRAME — grab of 5a's last frame | BLOCKED | 5a's grab |
 
 W-01 — KATIE — CH-KATIE-00 — LEFT CHEST PATCH CUT
