@@ -87,6 +87,12 @@ Her left hand grips the left outer lip and holds it drawn out, and does not othe
 
 1. RULE ZERO — REFERENCES ARE MANDATORY
 
+CIRCULAR MOTION — contact first. The right fingertip is pressed into her left lip and stays pressed: the lip dimples under it and rolls with it, and the skin is what moves. The fingertip draws a small circle on that one lip, one circuit about two seconds, and the lip travels with it. It never lifts off, never waves, never hovers, never leaves the skin. The wrist does the work, not the fingertip alone.
+
+Her left hand grips the left outer lip and holds it drawn out, and does not otherwise move.
+
+DELIVERY NAMES THE ACT. A delivery note names what the line is doing socially — giving, admitting, instructing, conceding — and not the mood. A mood word is read as a caption and flattens: "happy and a little sexy" produced an inventory. "As though handing him something private," "half a beat of hesitation, as though admitting it," "low and close, almost confidential" hold. Emphasis is placed by quoting the word it lands on. A line that arrives flat has had its act named wrong, not its adjective.
+
 Every chapter uses a reference set. No exceptions. No chapter runs on description alone.
 
 Text description drifts. It produces doll faces, balloon chests and the wrong woman within four chapters. A reference holds identity, build, skin and proportion. Description supplements a reference; it never replaces one.
