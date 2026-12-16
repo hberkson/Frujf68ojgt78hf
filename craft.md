@@ -81,9 +81,9 @@ HAND RULE. Where a hand does work: state the travel path, the pace, and the surf
 
 Name the surface, not "the skin". A prohibition against hovering removes the freeze and supplies no contact. Where the hand must move onto anatomy it did not start on, state the move as a displacement — what it leaves and what it comes onto — because a noun alone does not move a finger.
 
-1. RULE ZERO — REFERENCES ARE MANDATORY
-
 CIRCULAR MOTION. A circle drawn by a fingertip alone is a pivot, and a pivot reads as a rub. The wrist carries the circle and the fingertip follows it, and the surface's answer is stated with it — the lip gives and rolls under the fingertip instead of being skimmed. The loop is drawn wider than the part it circles: at 720 a loop the width of the part is sub-visible and resolves as noise, so the circuit names a start point and an end point across the whole feature rather than "circles the labia." Count it — one circuit per four seconds, the count stated. "Circles" alone is read as "rub" and "never stops" alone is read as "hold." Open on a tangent, the fingertip already at a point in the path with the wrist turned, so the direction is carried by the still. Where a second hand is in frame it is a grip, stated as not otherwise moving.
+
+1. RULE ZERO — REFERENCES ARE MANDATORY
 
 Every chapter uses a reference set. No exceptions. No chapter runs on description alone.
 
