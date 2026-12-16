@@ -59,10 +59,44 @@ Both are steady state. No clip in this production builds to anything — the arc
 One finger, the right index, throughout. The other right fingers stay curled clear. It never stops, never squeezes, never leaves the skin. No release — the finger holds to the last frame.
 Voice: hers, and the only voice. Female, light and quick, slightly breathy, close, thin and high. He does not speak.
 
+The image is the start frame, not a positional reference. KATIE-05A-F1 goes in as start_frame and as the single reference; the pose is already in the frame and the prompt holds it, so nothing describes a pose to be reached. Upload it in the message immediately before the run and do not delete it until the grab is saved — uploads expire out of the thread and the job then bounces at validation. 5b takes its grab of 5a's last frame the same way.
+
+Run: wan-2-7-reference-to-video, 10s, 720p, audio on. No aspect ratio anywhere in the prompt — the model reads it from the frame and a stated ratio that disagrees bounces the job. Keep the prompt under 2,500 characters; over it the tool rejects before spending anything.
+
+5a line at 4-8s. 5b line at 2-6s, the sigh from 6s, the cut on the sigh. The sigh is SILENT-VOCAL, 2s, thin and high and quiet, finished before the cut — not a laugh.
+
+PROHIBITIONS, both clips: a dark or red interior; two hanging lobes; an invented second hole; a second nipple; a face in frame.
+
+The 5a prompt, as last run:
+
+10s, 720p. Locked low lens tilted up, POV his eyeline. No move, no zoom, no cut. NO ARC — steady state, same pace at 10s as at 0s, no acceleration.
+
+Open exactly on @Image1, already in motion. A sliver of chin at the top edge, no face.
+
+SUBJECT: one woman, exactly one head, out of frame. Two arms, two legs, two feet. Full round breasts, wide set, upper-pole fullness, single cone nipples with nothing below them. Pale, freckled on the chest and shoulders, soft dark hair on the mons only. Braids forward.
+
+VULVA: upright, hood and clitoris at the top, seam vertical. The canal is the only dark point; everything above it is the palest lit surface. Long thin-sheeted corrugated lips, pale pink-grey and matte. Never dark or red. Hold the lips at the length in @Image1 and do not lengthen them.
+
+HIS: kneeling in front of her between her knees. Still, silent, hands off. Cock out of frame.
+
+HAND: the right index circles the inner labia slowly and evenly — down the right lip, across the fourchette, up the left, over the clitoris, back — one circuit about three seconds, unbroken, the same speed throughout. Never stops, never squeezes, never leaves the skin, never presses harder. The left fingers keep drawing the left outer lip slowly out. No release; the finger holds to the last frame.
+
+MOISTURE: a light steady sheen on the interior throughout, no build, no falling, no water out of the canal.
+
+[0-4s] Silent. She circles, unbroken, even.
+[4-8s] She says, soft and warm, still circling: "This is mostly for you."
+[8-10s] Silent. The circle continues, same pace. Cut on the hand.
+
+SOUND: her breathing, the wet sound of her finger, the low lamp hum. No music.
+
+PROHIBITIONS: a dark or red interior; two hanging lobes; an invented second hole; a second nipple; a face in frame.
+
 ## 7. DIFFERENTLY, AND UNCERTAIN
 
 Differently: no image spawns without an explicit yes. No editor pass across a vulva. A transfer beats an edit, and a tonal fault goes to grade and is never a reason to re-fire. And nothing is fixed by a body-wide pass — AA9's order is body, chest, vulva, grade, and running it backwards burned the last four frames.
 Engine: Wan 2.7 reference-to-video. 1080p has failed eight times across two frames; 720p has never bounced. Run 720. Do not state a ratio the start frame contradicts — the model derives aspect from the image and a stated conflict bounces the job.
+
+The 5a job has failed eight times: four at 1080 and four at 720, across two start frames, at three references, two and one. Clip 4 at 720 with two references ran first time, so it is neither the prompt nor the reference count. The one untested suspect is the size of the start frame — 2336×3504, where every frame that has run was 1320×1760 or 2160×3840. If it bounces again, resize to 2160×3240 at the same crop before anything else. Two more failures and the move is the lateral frame, not another prompt.
 
 Uncertain: whether the grooming stays parked. Three positions stand — the old handoff says fine light stubble, the sheet at 1.4 says bare, the frames carry a dark patch. The user has parked it until the model is rebuilt with skin that survives chaining.
 Orphaned lines: "The first two inches inside" / sigh / "are the most sensitive." Written for the old single spread clip and now belonging nowhere. Do not substitute bank lines silently.
