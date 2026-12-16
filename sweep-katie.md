@@ -7,3 +7,93 @@ TARGET: FINDING
 ANCHOR: NONE
 
 Uploads expire out of the thread. A start frame that resolved for an earlier run stops resolving, and the job bounces at validation the instant start is pressed rather than failing in render — twice in one session, and both times it read as an engine fault until the id was tested. A start frame is uploaded in the message immediately before the run, and never deleted until the run has landed. Where a run has produced its grab, the run is spent and the frames can go.
+
+SWEEP — katie. Capture only. Content is applied to its targets later, in item order.
+Order as issued by katie production.
+
+STATE — 2026-12-16. Katie, created performer, frozen 2026-12-03, face 000-UP-1.
+Set complete. 1, 2, 3, 4 built and good. Old 5 deleted, bad twice.
+5a start frame KT Reveal 05a 1stF-2160, built, accepted, retained in the cloud as an
+asset and not to be deleted. Attempt fifteen in render. 5b and the lateral frame open.
+Store owed and uncommitted: rebuild line 24, handoff §5, the lateral frame's purpose,
+the contact rule below. Naming convention: KT Reveal <beat> <role>[-suffix].
+
+ITEM: 9
+PERFORMER: katie
+TARGET: FINDING
+ANCHOR: NONE
+
+START FRAME SIZE. The 5a job failed eight times across two start frames at three
+references, two and one, and the one variable never tried was the size of the start
+frame — 2336×3504, where every frame that had ever run was 1320×1760 or 2160×3840.
+Resized to 2160×3240 at the same crop, 2:3 to 2:3, the job passed validation first
+time. Oversize start frames bounce. Resize before firing, not after a bounce.
+
+ITEM: 10
+PERFORMER: katie
+TARGET: FINDING
+ANCHOR: NONE
+
+1080 AND THE RATIO. Nine failures at 1080 across two frames; 720 has never bounced.
+Check the resolution setting itself, not only the prompt line — one attempt was lost
+with 720 in the prompt and 1080 in the setting. State no aspect ratio anywhere; the
+model reads it from the frame and a stated conflict bounces.
+
+ITEM: 11
+PERFORMER: katie
+TARGET: FINDING
+ANCHOR: NONE
+
+HAND IDENTITY BY POSITION. "Right index" resolves either way and gave the left hand on
+three of five passes. The hand named by where it sits in the picture — "the hand on the
+viewer's left" — produced the right hand both times it was used. Name position, not side.
+
+ITEM: 12
+PERFORMER: katie
+TARGET: FINDING
+ANCHOR: NONE
+
+LOCATION BY PLAIN WORDS AND DISPLACEMENT. "Inner labia" lands on the outer lip every
+time, including where the anatomy is open and visible. Two parts fix it: the target as
+"between the lips, the frilled folds in the middle", and the move as a displacement —
+"leaves the outer lip, comes in past it". A noun alone does not move a finger that
+started on the lip.
+
+ITEM: 13
+PERFORMER: katie
+TARGET: FINDING
+ANCHOR: NONE
+
+THE TISSUE'S ANSWER, STATED ONCE. A path alone produces a finger that travels and
+hovers. Contact is the surface's response, one clause — "the fold moves under the
+fingertip". Compounded, it over-reads: "recoils and springs back" made the lip open and
+stay open, the superior aspect left gaping. One clause, then stop.
+
+ITEM: 14
+PERFORMER: katie
+TARGET: FINDING
+ANCHOR: NONE
+
+OVER-CONTROL CANCELS ITSELF. Six clauses and four negatives produced a finger hunting in
+the right place. The contradictions: "the pad presses into the tissue" against "never
+presses harder"; "never leaves the skin" against "stays inside the seam"; "lightly"
+against a press. Three sentences and one negative produced a correct hand. Prohibitions
+remove faults and never supply action.
+
+ITEM: 15
+PERFORMER: katie
+TARGET: FINDING
+ANCHOR: NONE
+
+VOICE IS DELIVERY, NOT MOOD. "Soft and warm" came back dejected. The sheet's voice is
+light and quick, slightly breathy, close. Give the delivery as words — "light and
+quick, close" — and leave the mood adjective out.
+
+ITEM: 16
+PERFORMER: katie
+TARGET: FINDING
+ANCHOR: NONE
+
+THE LATERAL FRAME'S PURPOSE. It exists for the penetration chapter, where face-on is
+genuinely bad. It is not a fallback for this action; the POV face-on framing holds and
+lateral would cost the chapter its one continuous angle.
