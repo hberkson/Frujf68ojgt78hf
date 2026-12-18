@@ -81,6 +81,8 @@ HAND RULE. Where a hand does work: state the travel path, the pace, and the surf
 
 Name the surface, not "the skin". A prohibition against hovering removes the freeze and supplies no contact. Where the hand must move onto anatomy it did not start on, state the move as a displacement — what it leaves and what it comes onto — because a noun alone does not move a finger.
 
+FINGER COUNT. A rub or a circle takes the pads of two fingers held together, moving as one unit — the broader contact gives the stroke something to ride and stops the finger pivoting. A single point takes one finger. Two fingers splayed apart is neither and is the failure, not the count.
+
 CIRCULAR MOTION — contact first. The right fingertip is pressed into her left lip and stays pressed: the lip dimples under it and rolls with it, and the skin is what moves. The fingertip draws a small circle on that one lip, one circuit about two seconds, and the lip travels with it. It never lifts off, never waves, never hovers, never leaves the skin. The wrist does the work, not the fingertip alone.
 
 Her left hand grips the left outer lip and holds it drawn out, and does not otherwise move.
