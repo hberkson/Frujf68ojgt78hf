@@ -11,12 +11,13 @@ Uploads expire out of the thread. A start frame that resolved for an earlier run
 SWEEP — katie. Capture only. Content is applied to its targets later, in item order.
 Order as issued by katie production.
 
-STATE — 2026-12-16. Katie, created performer, frozen 2026-12-03, face 000-UP-1.
+STATE — 2026-12-18. Katie, created performer, frozen 2026-12-03, face 000-UP-1.
 Set complete. 1, 2, 3, 4 built and good. Old 5 deleted, bad twice.
-5a start frame KT Reveal 05a 1stF-2160, built, accepted, retained in the cloud as an
-asset and not to be deleted. Attempt fifteen in render. 5b and the lateral frame open.
-Store owed and uncommitted: rebuild line 24, handoff §5, the lateral frame's purpose,
-the contact rule below. Naming convention: KT Reveal <beat> <role>[-suffix].
+No accepted frame. Thirty-two attempts spent across two chats, all on the stroke. 1stFa is
+retained as an asset; 1stFb is the working frame and KT Reveal 05a 1stFc is being cut from it.
+5b and the lateral frame open.
+Store landed: rebuild line 24, handoff §1, §2, §3, §5, §7, sweep items 17-20.
+Naming convention: KT Reveal <beat> <role>[-suffix].
 
 ITEM: 9
 PERFORMER: katie
