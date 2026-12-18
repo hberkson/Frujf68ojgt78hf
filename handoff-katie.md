@@ -47,7 +47,6 @@ Rejected and kept out of the set: the first combine (bead nipples, puffy areolae
 ## 5. WHAT IS LEFT
 
 5a, 5b, and the lateral frame. Nothing else is open.
-Unlanded and owed: the sixty-five register drafts, the sheet's seven landings, the rebuild line for this chapter. The chapter is untracked, which means unbuilt until it has one.
 Unlanded and owed: the sixty-five register drafts, the sheet's seven landings. The chapter is tracked at rebuild.md as CH-KATIE-05A, DRAFT.
 
 ## 6. 5a AND 5b
