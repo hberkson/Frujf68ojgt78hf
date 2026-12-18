@@ -43,12 +43,12 @@ Text-only generation drifts the vulva every time — generation takes no referen
 The editor redraws everything. It read the canal axis as facing the lens and rebuilt it forward on every pass; it pulled the scale back on all three edits; it rebuilt the chest, thinned the braids and roughened the grooming.
 The frame that works came from a three-source combine at 2:3, with the vulva handed as a picture and the chest as a crop.
 Rejected and kept out of the set: the first combine (bead nipples, puffy areolae), the chest pass off a whole frame (domed breasts, canal mid-vulva, scale gone), and the 9:16 version (scale gone).
-Unlanded and owed: the sixty-five register drafts, the sheet's seven landings. The chapter is tracked at rebuild.md as CH-KATIE-05A, DRAFT.
 
 ## 5. WHAT IS LEFT
 
 5a, 5b, and the lateral frame. Nothing else is open.
 Unlanded and owed: the sixty-five register drafts, the sheet's seven landings, the rebuild line for this chapter. The chapter is untracked, which means unbuilt until it has one.
+Unlanded and owed: the sixty-five register drafts, the sheet's seven landings. The chapter is tracked at rebuild.md as CH-KATIE-05A, DRAFT.
 
 ## 6. 5a AND 5b
 
