@@ -12,8 +12,6 @@ Read craft, the sheet and the register's open queue whole before any run. Read 1
 
 ## 1. LIGHT AND BACKGROUND — SET, DO NOT RE-INVENT
 
-Exposed brick behind her, bare boards, one warm lamp at the left. Camera on the floor in front of her, tilted up, locked — no move, no zoom, no cut, no tilt change. POV, his eyeline: he kneels in front of her between her knees, stationary and silent, hands off, his cock out of frame below the bottom edge. Her head is out above the top edge and the chin is the last thing in frame — a chin sliver is correct, not a fault. The camera stays low and the top edge stays at the throat; nothing creeps up to the face.
-
 Exposed brick behind her, bare boards, one warm lamp at the left. Camera on the floor in front of her, tilted up, locked but for one zoom in — no cut, no tilt change. POV, his eyeline: he kneels in front of her between her knees, stationary and silent, hands off, his cock out of frame below the bottom edge. Her head is out above the top edge and the chin is the last thing in frame — a chin sliver is correct, not a fault. The camera stays low and the top edge stays at the throat; nothing creeps up to the face.
 
 Nothing here is re-invented between clips.
