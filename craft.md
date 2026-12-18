@@ -85,6 +85,8 @@ CIRCULAR MOTION — contact first. The right fingertip is pressed into her left 
 
 Her left hand grips the left outer lip and holds it drawn out, and does not otherwise move.
 
+OUTSIDE PROMPTS. A prompt written elsewhere — another chat, another model, a character asked to recreate the scene — carries its own staging. Ask it for the motion only and take the motion sentences: the verbs, the contact, the pace. Discard its frame, its furniture, its camera and its beats, and re-state the staging from the sheet and the start frame. A transferred prompt is checked for three things before use — whether its anatomy drifts from the sheet, whether it builds where the clip is steady, and whether it has a line, because a prompt written outside this file will usually have none.
+
 1. RULE ZERO — REFERENCES ARE MANDATORY
 
 CIRCULAR MOTION — contact first. The right fingertip is pressed into her left lip and stays pressed: the lip dimples under it and rolls with it, and the skin is what moves. The fingertip draws a small circle on that one lip, one circuit about two seconds, and the lip travels with it. It never lifts off, never waves, never hovers, never leaves the skin. The wrist does the work, not the fingertip alone.
