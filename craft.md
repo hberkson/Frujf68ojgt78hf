@@ -93,8 +93,6 @@ DELIVERY NAMES THE ACT. A delivery note names what the line is doing socially �
 
 1. RULE ZERO — REFERENCES ARE MANDATORY
 
-CIRCULAR MOTION — contact first. The right fingertip is pressed into her left lip and stays pressed: the lip dimples under it and rolls with it, and the skin is what moves. The fingertip draws a small circle on that one lip, one circuit about two seconds, and the lip travels with it. It never lifts off, never waves, never hovers, never leaves the skin. The wrist does the work, not the fingertip alone.
-
 Her left hand grips the left outer lip and holds it drawn out, and does not otherwise move.
 
 Every chapter uses a reference set. No exceptions. No chapter runs on description alone.
