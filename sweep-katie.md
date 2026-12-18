@@ -97,3 +97,39 @@ ANCHOR: NONE
 THE LATERAL FRAME'S PURPOSE. It exists for the penetration chapter, where face-on is
 genuinely bad. It is not a fallback for this action; the POV face-on framing holds and
 lateral would cost the chapter its one continuous angle.
+
+ITEM: 17
+PERFORMER: katie
+TARGET: FINDING
+ANCHOR: NONE
+
+SCALE IS THE INSTRUMENT, NOT THE WORDING. Twelve failures were treated as a wording
+problem before the camera was looked at. The one run that produced a real travelling
+stroke had the vulva filling most of the frame. At distance no prompt makes the motion
+legible; get the scale first.
+
+ITEM: 18
+PERFORMER: katie
+TARGET: FINDING
+ANCHOR: NONE
+
+FRAMES COME OFF THE VULVA SOURCE. Patching edited frames accumulates damage — a rotated
+canal, a gaping seam, redder lips, a doubled anus, a second hole below the anus. Hand
+the vulva as a picture and name the anatomy as must-not-change.
+
+ITEM: 19
+PERFORMER: katie
+TARGET: FINDING
+ANCHOR: NONE
+
+CROP, DO NOT PULL BACK. Scale is restored by cropping in from both sides at a locked
+2:3 with the full height kept, then scaling back. Pulling the camera back loses the
+distance that made it work.
+
+ITEM: 20
+PERFORMER: katie
+TARGET: FINDING
+ANCHOR: NONE
+
+THE STILL COMES FIRST. Nothing fires until the frame is right. Every failure so far
+traces back to a frame that was accepted too early.
