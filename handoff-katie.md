@@ -39,8 +39,6 @@ KT Reveal 05a 1stFb — built, working, not accepted. Carried faults: areolae sm
 
 ## 4. CANDIDATES ALREADY SPENT
 
-KT Reveal 05a 1stFb — built, working, not accepted. Carried faults: areolae small and dark red, skin airbrushed, grooming coarse and wide, hands large with red knuckles, braids rope-like, a white plaster on the index finger of the hand at the viewer's right. Grade the areolae toward pink and matte the sheen after the grab. No re-fire for any of them.
-
 Five frame moves to get one usable frame; four were wasted, and the pattern is fixed.
 Text-only generation drifts the vulva every time — generation takes no reference images, so the anatomy was described into existence and rebuilt dark, heavy and different on every pass.
 The editor redraws everything. It read the canal axis as facing the lens and rebuilt it forward on every pass; it pulled the scale back on all three edits; it rebuilt the chest, thinned the braids and roughened the grooming.
