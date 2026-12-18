@@ -36,7 +36,9 @@ Three references maximum, one job each, and state what each must not give. A who
 The old 5 — built twice, both bad, deleted. Male voice on the first, mottled legs on both.
 KATIE-05A-F1 — built, accepted. Carried faults: areolae small and dark red, skin airbrushed, grooming coarse and wide, hands large with red knuckles, braids rope-like. Grade the areolae toward pink and matte the sheen after the grab. No re-fire for any of them.
 
-## 4. CANDIDATES ALREADY SPENTKT Reveal 05a 1stFb — built, working, not accepted. Carried faults: areolae small and dark red, skin airbrushed, grooming coarse and wide, hands large with red knuckles, braids rope-like, a white plaster on the index finger of the hand at the viewer's right. Grade the areolae toward pink and matte the sheen after the grab. No re-fire for any of them.
+## 4. CANDIDATES ALREADY SPENT
+
+KT Reveal 05a 1stFb — built, working, not accepted. Carried faults: areolae small and dark red, skin airbrushed, grooming coarse and wide, hands large with red knuckles, braids rope-like, a white plaster on the index finger of the hand at the viewer's right. Grade the areolae toward pink and matte the sheen after the grab. No re-fire for any of them.
 
 Five frame moves to get one usable frame; four were wasted, and the pattern is fixed.
 Text-only generation drifts the vulva every time — generation takes no reference images, so the anatomy was described into existence and rebuilt dark, heavy and different on every pass.
