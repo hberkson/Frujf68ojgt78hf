@@ -35,6 +35,8 @@ Three references maximum, one job each, and state what each must not give. A who
 4 — built, good, and new: a cut to her face, chin up, "Actually — part of it's for me," with a subtle giggle. The first job to prove the voice fix; it came back hers.
 The old 5 — built twice, both bad, deleted. Male voice on the first, mottled legs on both.
 
+KT Reveal 05a 1stFb — built, working, not accepted. Carried faults: areolae small and dark red, skin airbrushed, grooming coarse and wide, hands large with red knuckles, braids rope-like, a white plaster on the index finger of the hand at the viewer's right. Grade the areolae toward pink and matte the sheen after the grab. No re-fire for any of them.
+
 ## 4. CANDIDATES ALREADY SPENT
 
 KT Reveal 05a 1stFb — built, working, not accepted. Carried faults: areolae small and dark red, skin airbrushed, grooming coarse and wide, hands large with red knuckles, braids rope-like, a white plaster on the index finger of the hand at the viewer's right. Grade the areolae toward pink and matte the sheen after the grab. No re-fire for any of them.
