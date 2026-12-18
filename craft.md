@@ -93,8 +93,6 @@ DELIVERY NAMES THE ACT. A delivery note names what the line is doing socially â€
 
 1. RULE ZERO â€” REFERENCES ARE MANDATORY
 
-Her left hand grips the left outer lip and holds it drawn out, and does not otherwise move.
-
 Every chapter uses a reference set. No exceptions. No chapter runs on description alone.
 
 Text description drifts. It produces doll faces, balloon chests and the wrong woman within four chapters. A reference holds identity, build, skin and proportion. Description supplements a reference; it never replaces one.
