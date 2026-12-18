@@ -20,7 +20,7 @@ Nothing here is re-invented between clips.
 
 000-UP-1 — the frozen face and the only face source. Face clips only; body clips are head-out and take the braid pair instead.
 The braid pair — twin French braids, tails forward, pale ties at the collarbone. The hair state.
-KATIE-05A-F1 — the 5a start frame. Built, accepted, do not rebuild.
+KATIE-05A-F1 — a stale second name for the current 5a frame, KT Reveal 05a 1stFb. No accepted frame exists; 1stFc is cut from 1stFb and nothing is rebuilt from this name.
 The vulva reference — long thin-sheeted corrugated lips, pale interior, small clitoris, one dark canal. The drift answer and the character carrier.
 The chest crop — full round form, upper-pole fullness, single cone nipples.
 3's last frame — the pose reference and the lip length to match.
