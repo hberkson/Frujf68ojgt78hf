@@ -134,3 +134,27 @@ ANCHOR: NONE
 
 THE STILL COMES FIRST. Nothing fires until the frame is right. Every failure so far
 traces back to a frame that was accepted too early.
+
+ITEM: 21
+PERFORMER: katie
+TARGET: FINDING
+ANCHOR: NONE
+
+VOICE GOES MECHANICAL ON A MOOD ADJECTIVE PLUS A BEAT BRACKET. "Soft and warm"
+read as a caption and the timed brackets read as a script, and the pair produced a
+recital. A delivery given as words with the act named under it — "quiet and quick,
+weight on the close, half a beat of hesitation before it" — arrives off the beat
+instead of on it. Two lines in one clip must differ in pitch and pace; a uniform
+read is the mechanical signature.
+
+ITEM: 22
+PERFORMER: katie
+TARGET: FINDING
+ANCHOR: NONE
+
+THE PLATE AMENDS THE PROMPT, NOT THE OTHER WAY ROUND. Loop-a carries no chin and
+a sheen already. Three clauses followed from the frame and not from the script:
+the chin sliver came out, the entry's "down" was wrong from pads sitting low right
+and went to "inward across the opening," and a moisture-hold line went in so the
+clip cannot build and flatten the dry/damp/wet difference the three plates exist
+for.
