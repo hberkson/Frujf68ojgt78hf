@@ -196,3 +196,34 @@ prohibitions all still hold. The fault is that nothing said the skeleton yields 
 proven prompt.
 
 Generalises past katie.
+
+ITEM: 24
+PERFORMER: katie
+TARGET: FINDING
+ANCHOR: NONE
+
+BREATHING IS AUDIBLE AND THE MOAN IS OCCASIONAL. Breathing carries the middle stretch,
+close and audible, and a single short moan may come at 15–17s. It is SILENT-VOCAL, 2s
+floor, thin and high and never low, finished before the withdraw begins at 17s so the
+last frame still matches the first. The hands do not change for either — a moan pulls
+the action into a build if it is left unguarded.
+
+ITEM: 25
+PERFORMER: katie
+TARGET: FINDING
+ANCHOR: NONE
+
+LOOK PROPERLY, THEN FILTER FOR MATERIALITY. Both halves, in that order. Every frame is
+pulled and viewed at size before any row, never described from memory or from the chat
+render (C5). Then every difference is put to one test before it can be called a fault:
+would someone who is not comparing see it at viewing size, in a second, and does it
+change the read? If not, it is a note and never a reason to re-fire.
+
+Occurrence 2026-12-19: the damp plate was read as a different frame — warm against
+pale, the canal darker, both wrists off the edges, half the frame height — and the
+user's read was the same frame plus moisture. It was right. All four were notes.
+
+Material and read-changing, only these: hover against contact, hand count, the wrong
+lip, a broken seam, a dark or red interior, a face in frame, a missing line, the wrong
+voice. Not material: a shade of warmth, a degree of crop, lip colour a step pink, a
+finger's angle, the exact wording of a fold.
