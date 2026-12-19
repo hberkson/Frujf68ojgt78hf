@@ -279,3 +279,17 @@ bolder, then ONE head-on penetration attempt before any change of view, the late
 frame held in reserve behind it. The face cut follows the wetting, not the other way
 round. A cut to her face in ecstasy while she works is the next thing after this
 sequence, and the wet sound carries across the cut or the room goes dead.
+
+ITEM: 30
+PERFORMER: katie
+TARGET: FINDING
+ANCHOR: NONE
+
+BRAIDS THROUGHOUT. The chapter carries French braids forward at every beat; the nape
+knot on 000-UP-1 is retired here and the knot is not carried. 000-UP-1 supplies the
+face only and must not give hair state; the braid pair supplies hair only and must not
+give face, tone or build. Two references, one job each, which is inside the three.
+
+Braid movement is a feature, not a by-product — the tails are wanted in motion in the
+rear-mount material, and on a face beat the tails stay forward against a tipped-back
+head so the braids pull rather than fall back.
