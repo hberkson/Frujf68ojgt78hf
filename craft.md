@@ -52,7 +52,16 @@ Renders in a text-free message.
 Images and text never share a message.
 Uploads of five to ten.
 The library is authoritative; chat copies are not.
-Code blocks carry their last line declared above the block, and nothing follows until the paste is confirmed.
+7. A store edit is presented as a field list before the block: one field per line, fixed labels, fixed order, no prose, and no field left blank.
+FILE: the file's name
+LINE ABOVE: the opening words of the line above, or BOF
+LINE BELOW: the opening words of the line below, or EOF
+BLANK ABOVE: yes or no
+BLANK BELOW: yes or no
+ACTION: insert, delete or replace
+LAST LINE: the block's last line, verbatim, or NONE where the block is empty
+Then the block, and nothing follows it until the paste is confirmed. A block missing a field
+is bounced and the field is named.
 Content checks on the blob page or the contents API, never on raw; structure checks on the blob page; whitespace checks on the compare patch. Base64, raw and rendered markdown all fail on whitespace; the compare patch is the only instrument that shows it. Confirm the file's extension by reading it — never assume.
 9. A store edit states its position outside the block, and the block carries paste material only. Position is an estimated line number, the line above it, the line after it, and whether a blank line sits either side. A neighbouring line is named by its opening words, not quoted whole. The number is read off the blob page and is an estimate; the anchors are the authority and the number is re-taken at apply time (F-138). A block with no position is bounced. No intra-line edits: a changed line is replaced whole, however small the change.
 10. A replacement or a deletion is applied over a selection, never at a cursor. Select from the first character of the first line to the last character of the last line and paste onto the selection, or delete it; a paste at a cursor inserts and leaves the old tail behind. After the change, read the span back whole — the new text where the old text stood, the blank lines above and below unmoved, and no orphaned fragment under it.
