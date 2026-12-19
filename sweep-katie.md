@@ -293,3 +293,18 @@ give face, tone or build. Two references, one job each, which is inside the thre
 Braid movement is a feature, not a by-product — the tails are wanted in motion in the
 rear-mount material, and on a face beat the tails stay forward against a tipped-back
 head so the braids pull rather than fall back.
+
+ITEM: 31
+PERFORMER: katie
+TARGET: FINDING
+ANCHOR: NONE
+
+THE TEST IS ANSWERED EARLY. He comes home, finds her horny and wanting to deepen it, and
+the reveal is how she opens that. He does not merely accept her — he wants her more,
+now. From that point the chapter is her spending the answer, and the climb in boldness
+is licensed by his wanting and not by elapsed time.
+
+He stays hands-off with his cock out of frame throughout: the appetite is held in
+stillness, and the chapter changes shape the moment he touches her. Nothing solemn
+either — she is enjoying being wanted, so pleasure plays with the mouth open and the
+corners not pulled down.
