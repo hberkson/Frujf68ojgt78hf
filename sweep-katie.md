@@ -227,3 +227,39 @@ Material and read-changing, only these: hover against contact, hand count, the w
 lip, a broken seam, a dark or red interior, a face in frame, a missing line, the wrong
 voice. Not material: a shade of warmth, a degree of crop, lip colour a step pink, a
 finger's angle, the exact wording of a fold.
+
+ITEM: 26
+PERFORMER: katie
+TARGET: FINDING
+ANCHOR: NONE
+
+A QUOTED LINE SUPPRESSES THE OTHER SOUNDS. Where a clip carries a spoken line, the model
+treats the line as the whole vocal performance and drops the breathing, the non-words
+and the moan around it. Three consecutive clips, three different sounds lost, every one
+of them with a line present. Where the beat is sound rather than words, the line comes
+out and "No words at all" is stated. Sounds get their own windows and room to finish.
+
+ITEM: 27
+PERFORMER: katie
+TARGET: FINDING
+ANCHOR: NONE
+
+A PLATE'S SHEEN READS AS WET AND PRODUCES BEADS. Loop-a carries a sheen, the model
+answers with droplets, and a droplet is a thing that sits — on pale skin, unmoving beads
+read as pustules. Fix: name the first frame's sheen as not being wetness, and give
+wetness a source that travels, "only where the pads have passed, in thin smears that
+travel with them", with "nothing sits still as a droplet" attached. Visual wetness also
+lags the sound: wet sliding from the first frame is correct while the picture is dry,
+and the offset is stated or the sound pulls the look forward.
+
+ITEM: 28
+PERFORMER: katie
+TARGET: FINDING
+ANCHOR: NONE
+
+SUBMITTED IS NOT STARTED. The job call returns in_progress on acceptance, before the
+user has clicked, and there is no signal when the click happens. An agent reading that
+status as a render start reports "in flight" for jobs that are only queued, and stacks
+a second fire against one that has not begun. Say submitted, not in flight; take the
+start from the user; and where two are submitted, say so plainly rather than reporting
+a render.
