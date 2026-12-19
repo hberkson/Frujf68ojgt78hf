@@ -158,3 +158,41 @@ the chin sliver came out, the entry's "down" was wrong from pads sitting low rig
 and went to "inward across the opening," and a moisture-hold line went in so the
 clip cannot build and flatten the dry/damp/wet difference the three plates exist
 for.
+
+ITEM: 23
+PERFORMER: katie
+TARGET: FINDING
+ANCHOR: NONE
+
+A USER-SUPPLIED PROMPT THAT IS CLAIMED TO WORK GOES IN UNAMENDED. It is amended only
+as directed, or after the amendment has been put to the user and approved. The
+technique description is not the prompt and does not license additions to it.
+
+Occurrence 2026-12-19, CH-KATIE-05A. Six unrequested changes went into a working
+prompt and brought a third party's knees in from below where three prior builds on
+the same engine had none. The knees receded at the end, so the loop seam broke with
+them.
+
+Every one of the six traces to the store rather than to invention, which is why the
+fresh agent without store access did not meet it:
+- craft §3 makes [HIS POSITION] a mandatory field; it is written for two-body zones
+  and 05a is a single-anatomy macro, so filling it invented a body the frame lacks.
+- the stored 5a prompt at handoff §6 carries the same HIS block.
+- the handoff states the camera as low floor lens, level with the birth canal, against
+  the working prompt's top-down macro; the store beat a proven artefact.
+- the handoff forbids a stated ratio; the working prompt says "portrait."
+- the 2,500-character cap left no room for the additions beside the user's wording,
+  so the wording was shaved instead.
+- craft 1C's delivery-as-act, with the mechanical-voice note, added delivery adjectives
+  that were not asked for.
+
+Where the store and a proven prompt disagree, the prompt wins and the disagreement is
+named before the fire, not after. Fields the zone does not need are left out, not
+filled. The cap is met by cutting the agent's own additions first.
+
+Nothing was wrong with the store's content on the technique itself — frame layout,
+hand lock, the return line, the plate as both ends, position-not-side naming and the
+prohibitions all still hold. The fault is that nothing said the skeleton yields to a
+proven prompt.
+
+Generalises past katie.
