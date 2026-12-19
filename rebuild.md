@@ -21,7 +21,7 @@ sits below the table behind one blank line or it is read as a row. Form is check
 | --- | --- | --- | --- | --- | --- | --- |
 | CH-ORG-01 | VALERIE | 7.8 arch, 7.7 oversensitivity, 7.7 exhaustion, 7.7 gratitude, closer | Wan 3.0 I2V | arch start frame from the loop source, remainder from the set | BLOCKED | the retouch of #1 |
 | CH-KATIE-00 | KATIE | frame set, no chapter | firered, stills | SET | BLOCKED | the chest composite — left cut W-01 |
-| CH-KATIE-05A | KATIE | tight vulva close-up, dead-on, both hands in — pads travel the perimeter to the fourchette | Wan 2.7 R2V | SET — KT Reveal 05a 1stFc in cut | DRAFT | 1stFc: crop and plaster lift before any fire; 32 attempts spent across two chats, all on the stroke |
+| CH-KATIE-05A | KATIE | tight vulva close-up, low POV at his eyeline, two hands — loop plate; Hand B drags the left inner labium rightward and slides back over the top, unbroken | Wan 3.0 Prime I2V (2.7 fallback) | SET — KT Reveal 05a-loop-a / -b / -c, dry, damp, wet; each plate both ends of its own run | DRAFT | run 1 fired 2026-12-19 on loop-a, 20s 720p, voice check; loop-b and loop-c wait on a pass |
 | CH-KATIE-05B | KATIE | same zone, hand moves to the clitoris, small laps, line then a sigh on the cut | Wan 2.7 R2V | LAST FRAME — grab of 5a's last frame | BLOCKED | 5a's grab |
 
 W-01 — KATIE — CH-KATIE-00 — LEFT CHEST PATCH CUT
