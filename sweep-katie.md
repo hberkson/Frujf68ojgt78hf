@@ -263,3 +263,19 @@ status as a render start reports "in flight" for jobs that are only queued, and 
 a second fire against one that has not begun. Say submitted, not in flight; take the
 start from the user; and where two are submitted, say so plainly rather than reporting
 a render.
+
+ITEM: 29
+PERFORMER: katie
+TARGET: FINDING
+ANCHOR: NONE
+
+THE CHAPTER MUST CARRY A WHOLE WOMAN. The standing criticism of a spread passage is
+"just biology", and the answer is not in the vulva — it is that she is heard and seen
+whole, and that face beats recur through the chapter rather than arriving only at the
+end. She starts as a person and stays one.
+
+Order as issued: dry to moist (done), a couple of moist, moist to wet, wet louder and
+bolder, then ONE head-on penetration attempt before any change of view, the lateral
+frame held in reserve behind it. The face cut follows the wetting, not the other way
+round. A cut to her face in ecstasy while she works is the next thing after this
+sequence, and the wet sound carries across the cut or the room goes dead.
